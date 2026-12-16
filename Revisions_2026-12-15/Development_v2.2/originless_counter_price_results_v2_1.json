@@ -1,0 +1,1062 @@
+{
+  "candidate": "Counter marginal 3/5/8; equal tariff for same weapon, ranged opponent has more expensive delivery, cross-weapon comparison not equal budget",
+  "trials": 3840,
+  "cases": [
+    {
+      "case": "Counter1 original vs Blade Extra1 targeted",
+      "mode": "open_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        68,
+        52,
+        0
+      ],
+      "n": 120,
+      "rounds": 413,
+      "stats": {
+        "commands": 2301,
+        "moves": 1993,
+        "teleports": 0,
+        "attack:standard": 2443,
+        "attacks": 3751,
+        "dice": 6668,
+        "critical": 588,
+        "hp_removed": 14932,
+        "counter": 682,
+        "attack:counter": 682,
+        "roots": 3069,
+        "max_chain": 2,
+        "chain_hist:2": 682,
+        "extra": 626,
+        "attack:extra": 626,
+        "chain_hist:1": 2387
+      }
+    },
+    {
+      "case": "Counter1 reduced vs Blade Extra1 targeted",
+      "mode": "open_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        77,
+        43,
+        0
+      ],
+      "n": 120,
+      "rounds": 413,
+      "stats": {
+        "commands": 2357,
+        "moves": 1997,
+        "teleports": 0,
+        "attack:standard": 2570,
+        "attacks": 3909,
+        "dice": 6936,
+        "critical": 613,
+        "hp_removed": 15660,
+        "counter": 686,
+        "attack:counter": 686,
+        "roots": 3223,
+        "max_chain": 2,
+        "chain_hist:2": 686,
+        "extra": 653,
+        "attack:extra": 653,
+        "chain_hist:1": 2537
+      }
+    },
+    {
+      "case": "Counter1 original vs Rifle Extra1 targeted",
+      "mode": "open_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        0,
+        120,
+        0
+      ],
+      "n": 120,
+      "rounds": 293,
+      "stats": {
+        "commands": 1820,
+        "moves": 1326,
+        "teleports": 0,
+        "attack:standard": 2228,
+        "attacks": 3254,
+        "dice": 5443,
+        "critical": 541,
+        "roots": 3153,
+        "max_chain": 2,
+        "chain_hist:1": 3052,
+        "extra": 925,
+        "attack:extra": 925,
+        "hp_removed": 10901,
+        "counter": 101,
+        "attack:counter": 101,
+        "chain_hist:2": 101
+      }
+    },
+    {
+      "case": "Counter1 reduced vs Rifle Extra1 targeted",
+      "mode": "open_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        2,
+        118,
+        0
+      ],
+      "n": 120,
+      "rounds": 325,
+      "stats": {
+        "commands": 2016,
+        "moves": 1385,
+        "teleports": 0,
+        "attack:standard": 2556,
+        "attacks": 3720,
+        "dice": 6211,
+        "critical": 633,
+        "roots": 3592,
+        "max_chain": 2,
+        "chain_hist:1": 3464,
+        "extra": 1036,
+        "attack:extra": 1036,
+        "hp_removed": 12799,
+        "counter": 128,
+        "attack:counter": 128,
+        "chain_hist:2": 128
+      }
+    },
+    {
+      "case": "Counter1 original vs Blade Extra1 damage",
+      "mode": "open_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        57,
+        63,
+        0
+      ],
+      "n": 120,
+      "rounds": 414,
+      "stats": {
+        "commands": 2309,
+        "moves": 2026,
+        "teleports": 0,
+        "attack:standard": 2453,
+        "attacks": 3700,
+        "dice": 6563,
+        "critical": 581,
+        "hp_removed": 14770,
+        "counter": 572,
+        "attack:counter": 572,
+        "roots": 3128,
+        "max_chain": 2,
+        "chain_hist:2": 572,
+        "extra": 675,
+        "attack:extra": 675,
+        "chain_hist:1": 2556
+      }
+    },
+    {
+      "case": "Counter1 reduced vs Blade Extra1 damage",
+      "mode": "open_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        74,
+        46,
+        0
+      ],
+      "n": 120,
+      "rounds": 424,
+      "stats": {
+        "commands": 2386,
+        "moves": 2020,
+        "teleports": 0,
+        "attack:standard": 2619,
+        "attacks": 3948,
+        "dice": 6997,
+        "critical": 620,
+        "hp_removed": 15819,
+        "counter": 608,
+        "attack:counter": 608,
+        "roots": 3340,
+        "max_chain": 2,
+        "chain_hist:2": 608,
+        "extra": 721,
+        "attack:extra": 721,
+        "chain_hist:1": 2732
+      }
+    },
+    {
+      "case": "Counter1 original vs Rifle Extra1 damage",
+      "mode": "open_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        1,
+        119,
+        0
+      ],
+      "n": 120,
+      "rounds": 295,
+      "stats": {
+        "commands": 1821,
+        "moves": 1333,
+        "teleports": 0,
+        "attack:standard": 2224,
+        "attacks": 3210,
+        "dice": 5353,
+        "critical": 535,
+        "roots": 3153,
+        "max_chain": 2,
+        "chain_hist:1": 3096,
+        "extra": 929,
+        "attack:extra": 929,
+        "hp_removed": 10721,
+        "counter": 57,
+        "attack:counter": 57,
+        "chain_hist:2": 57
+      }
+    },
+    {
+      "case": "Counter1 reduced vs Rifle Extra1 damage",
+      "mode": "open_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        2,
+        118,
+        0
+      ],
+      "n": 120,
+      "rounds": 326,
+      "stats": {
+        "commands": 2021,
+        "moves": 1381,
+        "teleports": 0,
+        "attack:standard": 2570,
+        "attacks": 3697,
+        "dice": 6167,
+        "critical": 620,
+        "roots": 3612,
+        "max_chain": 2,
+        "chain_hist:1": 3527,
+        "extra": 1042,
+        "attack:extra": 1042,
+        "hp_removed": 12635,
+        "counter": 85,
+        "attack:counter": 85,
+        "chain_hist:2": 85
+      }
+    },
+    {
+      "case": "Counter3 original vs Blade Extra3 targeted",
+      "mode": "open_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        79,
+        41,
+        0
+      ],
+      "n": 120,
+      "rounds": 320,
+      "stats": {
+        "commands": 1814,
+        "moves": 1959,
+        "teleports": 0,
+        "attack:standard": 1452,
+        "attacks": 3617,
+        "dice": 6443,
+        "critical": 602,
+        "hp_removed": 14513,
+        "counter": 1165,
+        "attack:counter": 1165,
+        "roots": 2452,
+        "max_chain": 2,
+        "chain_hist:2": 1165,
+        "extra": 1000,
+        "attack:extra": 1000,
+        "chain_hist:1": 1287
+      }
+    },
+    {
+      "case": "Counter3 reduced vs Blade Extra3 targeted",
+      "mode": "open_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        113,
+        7,
+        0
+      ],
+      "n": 120,
+      "rounds": 321,
+      "stats": {
+        "commands": 1892,
+        "moves": 1896,
+        "teleports": 0,
+        "attack:standard": 1620,
+        "attacks": 4114,
+        "dice": 7319,
+        "critical": 671,
+        "hp_removed": 16952,
+        "counter": 1312,
+        "attack:counter": 1312,
+        "roots": 2802,
+        "max_chain": 2,
+        "chain_hist:2": 1312,
+        "extra": 1182,
+        "attack:extra": 1182,
+        "chain_hist:1": 1490
+      }
+    },
+    {
+      "case": "Counter3 original vs Rifle Extra3 targeted",
+      "mode": "open_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        0,
+        120,
+        0
+      ],
+      "n": 120,
+      "rounds": 233,
+      "stats": {
+        "commands": 1283,
+        "moves": 1172,
+        "teleports": 0,
+        "attack:standard": 1284,
+        "attacks": 3187,
+        "dice": 5125,
+        "critical": 535,
+        "roots": 3114,
+        "max_chain": 2,
+        "chain_hist:1": 3041,
+        "extra": 1830,
+        "attack:extra": 1830,
+        "hp_removed": 9668,
+        "counter": 73,
+        "attack:counter": 73,
+        "chain_hist:2": 73
+      }
+    },
+    {
+      "case": "Counter3 reduced vs Rifle Extra3 targeted",
+      "mode": "open_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        1,
+        119,
+        0
+      ],
+      "n": 120,
+      "rounds": 283,
+      "stats": {
+        "commands": 1751,
+        "moves": 1324,
+        "teleports": 0,
+        "attack:standard": 2052,
+        "attacks": 4798,
+        "dice": 7912,
+        "critical": 798,
+        "roots": 4650,
+        "max_chain": 2,
+        "chain_hist:1": 4502,
+        "extra": 2598,
+        "attack:extra": 2598,
+        "hp_removed": 16542,
+        "counter": 148,
+        "attack:counter": 148,
+        "chain_hist:2": 148
+      }
+    },
+    {
+      "case": "Counter3 original vs Blade Extra3 damage",
+      "mode": "open_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        41,
+        79,
+        0
+      ],
+      "n": 120,
+      "rounds": 322,
+      "stats": {
+        "commands": 1832,
+        "moves": 1986,
+        "teleports": 0,
+        "attack:standard": 1516,
+        "attacks": 3617,
+        "dice": 6457,
+        "critical": 587,
+        "hp_removed": 14672,
+        "counter": 896,
+        "attack:counter": 896,
+        "roots": 2721,
+        "max_chain": 2,
+        "chain_hist:2": 896,
+        "extra": 1205,
+        "attack:extra": 1205,
+        "chain_hist:1": 1825
+      }
+    },
+    {
+      "case": "Counter3 reduced vs Blade Extra3 damage",
+      "mode": "open_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        100,
+        20,
+        0
+      ],
+      "n": 120,
+      "rounds": 350,
+      "stats": {
+        "commands": 2021,
+        "moves": 1958,
+        "teleports": 0,
+        "attack:standard": 1834,
+        "attacks": 4494,
+        "dice": 7999,
+        "critical": 731,
+        "hp_removed": 18585,
+        "counter": 1216,
+        "attack:counter": 1216,
+        "roots": 3278,
+        "max_chain": 2,
+        "chain_hist:2": 1216,
+        "extra": 1444,
+        "attack:extra": 1444,
+        "chain_hist:1": 2062
+      }
+    },
+    {
+      "case": "Counter3 original vs Rifle Extra3 damage",
+      "mode": "open_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        0,
+        120,
+        0
+      ],
+      "n": 120,
+      "rounds": 233,
+      "stats": {
+        "commands": 1281,
+        "moves": 1165,
+        "teleports": 0,
+        "attack:standard": 1300,
+        "attacks": 3180,
+        "dice": 5097,
+        "critical": 539,
+        "roots": 3140,
+        "max_chain": 2,
+        "chain_hist:1": 3100,
+        "extra": 1840,
+        "attack:extra": 1840,
+        "hp_removed": 9549,
+        "counter": 40,
+        "attack:counter": 40,
+        "chain_hist:2": 40
+      }
+    },
+    {
+      "case": "Counter3 reduced vs Rifle Extra3 damage",
+      "mode": "open_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        0,
+        120,
+        0
+      ],
+      "n": 120,
+      "rounds": 281,
+      "stats": {
+        "commands": 1734,
+        "moves": 1307,
+        "teleports": 0,
+        "attack:standard": 2049,
+        "attacks": 4734,
+        "dice": 7792,
+        "critical": 789,
+        "roots": 4642,
+        "max_chain": 2,
+        "chain_hist:1": 4550,
+        "extra": 2593,
+        "attack:extra": 2593,
+        "hp_removed": 16303,
+        "counter": 92,
+        "attack:counter": 92,
+        "chain_hist:2": 92
+      }
+    },
+    {
+      "case": "Counter1 original vs Blade Extra1 targeted",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        68,
+        47,
+        5
+      ],
+      "n": 120,
+      "rounds": 638,
+      "stats": {
+        "commands": 3472,
+        "moves": 2898,
+        "teleports": 0,
+        "attack:standard": 2280,
+        "attacks": 3485,
+        "dice": 7198,
+        "critical": 549,
+        "roots": 2877,
+        "max_chain": 2,
+        "chain_hist:1": 2269,
+        "hp_removed": 14024,
+        "counter": 608,
+        "attack:counter": 608,
+        "chain_hist:2": 608,
+        "extra": 597,
+        "attack:extra": 597,
+        "wall_attacks": 467,
+        "walls": 172
+      }
+    },
+    {
+      "case": "Counter1 reduced vs Blade Extra1 targeted",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        80,
+        38,
+        2
+      ],
+      "n": 120,
+      "rounds": 625,
+      "stats": {
+        "commands": 3488,
+        "moves": 2901,
+        "teleports": 0,
+        "attack:standard": 2449,
+        "attacks": 3716,
+        "dice": 7494,
+        "critical": 563,
+        "roots": 3078,
+        "max_chain": 2,
+        "chain_hist:1": 2440,
+        "hp_removed": 15219,
+        "counter": 638,
+        "attack:counter": 638,
+        "chain_hist:2": 638,
+        "extra": 629,
+        "attack:extra": 629,
+        "wall_attacks": 415,
+        "walls": 154
+      }
+    },
+    {
+      "case": "Counter1 original vs Rifle Extra1 targeted",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        3,
+        116,
+        1
+      ],
+      "n": 120,
+      "rounds": 452,
+      "stats": {
+        "commands": 2627,
+        "moves": 2266,
+        "teleports": 0,
+        "attack:standard": 2485,
+        "attacks": 3729,
+        "dice": 6251,
+        "critical": 623,
+        "roots": 3579,
+        "max_chain": 2,
+        "chain_hist:1": 3429,
+        "extra": 1094,
+        "attack:extra": 1094,
+        "hp_removed": 11415,
+        "counter": 150,
+        "attack:counter": 150,
+        "chain_hist:2": 150,
+        "wall_attacks": 140,
+        "walls": 50
+      }
+    },
+    {
+      "case": "Counter1 reduced vs Rifle Extra1 targeted",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        7,
+        113,
+        0
+      ],
+      "n": 120,
+      "rounds": 507,
+      "stats": {
+        "commands": 2879,
+        "moves": 2316,
+        "teleports": 0,
+        "attack:standard": 2828,
+        "attacks": 4243,
+        "dice": 7161,
+        "critical": 711,
+        "roots": 4072,
+        "max_chain": 2,
+        "chain_hist:1": 3901,
+        "extra": 1244,
+        "attack:extra": 1244,
+        "hp_removed": 13265,
+        "counter": 171,
+        "attack:counter": 171,
+        "chain_hist:2": 171,
+        "wall_attacks": 169,
+        "walls": 67
+      }
+    },
+    {
+      "case": "Counter1 original vs Blade Extra1 damage",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        51,
+        65,
+        4
+      ],
+      "n": 120,
+      "rounds": 631,
+      "stats": {
+        "commands": 3488,
+        "moves": 2900,
+        "teleports": 0,
+        "attack:standard": 2321,
+        "attacks": 3495,
+        "dice": 7132,
+        "critical": 522,
+        "roots": 2956,
+        "max_chain": 2,
+        "chain_hist:1": 2417,
+        "hp_removed": 14022,
+        "counter": 539,
+        "attack:counter": 539,
+        "chain_hist:2": 539,
+        "extra": 635,
+        "attack:extra": 635,
+        "wall_attacks": 445,
+        "walls": 165
+      }
+    },
+    {
+      "case": "Counter1 reduced vs Blade Extra1 damage",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        61,
+        54,
+        5
+      ],
+      "n": 120,
+      "rounds": 636,
+      "stats": {
+        "commands": 3534,
+        "moves": 2895,
+        "teleports": 0,
+        "attack:standard": 2463,
+        "attacks": 3710,
+        "dice": 7546,
+        "critical": 564,
+        "roots": 3139,
+        "max_chain": 2,
+        "chain_hist:1": 2568,
+        "hp_removed": 15341,
+        "counter": 571,
+        "attack:counter": 571,
+        "chain_hist:2": 571,
+        "extra": 676,
+        "attack:extra": 676,
+        "wall_attacks": 442,
+        "walls": 168
+      }
+    },
+    {
+      "case": "Counter1 original vs Rifle Extra1 damage",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        2,
+        117,
+        1
+      ],
+      "n": 120,
+      "rounds": 458,
+      "stats": {
+        "commands": 2640,
+        "moves": 2270,
+        "teleports": 0,
+        "attack:standard": 2506,
+        "attacks": 3739,
+        "dice": 6255,
+        "critical": 616,
+        "roots": 3610,
+        "max_chain": 2,
+        "chain_hist:1": 3481,
+        "extra": 1104,
+        "attack:extra": 1104,
+        "hp_removed": 11396,
+        "counter": 129,
+        "attack:counter": 129,
+        "chain_hist:2": 129,
+        "wall_attacks": 136,
+        "walls": 50
+      }
+    },
+    {
+      "case": "Counter1 reduced vs Rifle Extra1 damage",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        8,
+        112,
+        0
+      ],
+      "n": 120,
+      "rounds": 503,
+      "stats": {
+        "commands": 2879,
+        "moves": 2309,
+        "teleports": 0,
+        "attack:standard": 2829,
+        "attacks": 4230,
+        "dice": 7112,
+        "critical": 706,
+        "roots": 4084,
+        "max_chain": 2,
+        "chain_hist:1": 3938,
+        "extra": 1255,
+        "attack:extra": 1255,
+        "hp_removed": 13148,
+        "counter": 146,
+        "attack:counter": 146,
+        "chain_hist:2": 146,
+        "wall_attacks": 164,
+        "walls": 65
+      }
+    },
+    {
+      "case": "Counter3 original vs Blade Extra3 targeted",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        81,
+        35,
+        4
+      ],
+      "n": 120,
+      "rounds": 566,
+      "stats": {
+        "commands": 2960,
+        "moves": 2772,
+        "teleports": 0,
+        "attack:standard": 1404,
+        "attacks": 3480,
+        "dice": 7075,
+        "critical": 559,
+        "roots": 2359,
+        "max_chain": 2,
+        "chain_hist:1": 1238,
+        "hp_removed": 13887,
+        "counter": 1121,
+        "attack:counter": 1121,
+        "chain_hist:2": 1121,
+        "extra": 955,
+        "attack:extra": 955,
+        "wall_attacks": 426,
+        "walls": 165
+      }
+    },
+    {
+      "case": "Counter3 reduced vs Blade Extra3 targeted",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        110,
+        8,
+        2
+      ],
+      "n": 120,
+      "rounds": 522,
+      "stats": {
+        "commands": 2962,
+        "moves": 2741,
+        "teleports": 0,
+        "attack:standard": 1603,
+        "attacks": 4066,
+        "dice": 8075,
+        "critical": 647,
+        "roots": 2793,
+        "max_chain": 2,
+        "chain_hist:1": 1520,
+        "hp_removed": 16786,
+        "counter": 1273,
+        "attack:counter": 1273,
+        "chain_hist:2": 1273,
+        "extra": 1190,
+        "attack:extra": 1190,
+        "wall_attacks": 409,
+        "walls": 149
+      }
+    },
+    {
+      "case": "Counter3 original vs Rifle Extra3 targeted",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        0,
+        120,
+        0
+      ],
+      "n": 120,
+      "rounds": 333,
+      "stats": {
+        "commands": 1911,
+        "moves": 1962,
+        "teleports": 0,
+        "attack:standard": 1513,
+        "attacks": 3832,
+        "dice": 6153,
+        "critical": 641,
+        "roots": 3658,
+        "max_chain": 2,
+        "chain_hist:1": 3484,
+        "extra": 2145,
+        "attack:extra": 2145,
+        "hp_removed": 10673,
+        "counter": 174,
+        "attack:counter": 174,
+        "chain_hist:2": 174,
+        "wall_attacks": 97,
+        "walls": 39
+      }
+    },
+    {
+      "case": "Counter3 reduced vs Rifle Extra3 targeted",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        7,
+        113,
+        0
+      ],
+      "n": 120,
+      "rounds": 428,
+      "stats": {
+        "commands": 2445,
+        "moves": 2155,
+        "teleports": 0,
+        "attack:standard": 2204,
+        "attacks": 5496,
+        "dice": 9033,
+        "critical": 906,
+        "roots": 5194,
+        "max_chain": 2,
+        "chain_hist:1": 4892,
+        "extra": 2990,
+        "attack:extra": 2990,
+        "hp_removed": 17294,
+        "wall_attacks": 150,
+        "walls": 55,
+        "counter": 302,
+        "attack:counter": 302,
+        "chain_hist:2": 302
+      }
+    },
+    {
+      "case": "Counter3 original vs Blade Extra3 damage",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        44,
+        74,
+        2
+      ],
+      "n": 120,
+      "rounds": 600,
+      "stats": {
+        "commands": 3061,
+        "moves": 2790,
+        "teleports": 0,
+        "attack:standard": 1542,
+        "attacks": 3539,
+        "dice": 7232,
+        "critical": 559,
+        "roots": 2683,
+        "max_chain": 2,
+        "chain_hist:1": 1827,
+        "hp_removed": 14154,
+        "counter": 856,
+        "attack:counter": 856,
+        "chain_hist:2": 856,
+        "extra": 1141,
+        "attack:extra": 1141,
+        "wall_attacks": 461,
+        "walls": 175
+      }
+    },
+    {
+      "case": "Counter3 reduced vs Blade Extra3 damage",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        100,
+        20,
+        0
+      ],
+      "n": 120,
+      "rounds": 548,
+      "stats": {
+        "commands": 3055,
+        "moves": 2781,
+        "teleports": 0,
+        "attack:standard": 1749,
+        "attacks": 4324,
+        "dice": 8561,
+        "critical": 668,
+        "roots": 3162,
+        "max_chain": 2,
+        "chain_hist:1": 2000,
+        "hp_removed": 18005,
+        "counter": 1162,
+        "attack:counter": 1162,
+        "chain_hist:2": 1162,
+        "extra": 1413,
+        "attack:extra": 1413,
+        "wall_attacks": 413,
+        "walls": 150
+      }
+    },
+    {
+      "case": "Counter3 original vs Rifle Extra3 damage",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        0,
+        120,
+        0
+      ],
+      "n": 120,
+      "rounds": 334,
+      "stats": {
+        "commands": 1914,
+        "moves": 1973,
+        "teleports": 0,
+        "attack:standard": 1526,
+        "attacks": 3773,
+        "dice": 6037,
+        "critical": 628,
+        "roots": 3662,
+        "max_chain": 2,
+        "chain_hist:1": 3551,
+        "extra": 2136,
+        "attack:extra": 2136,
+        "hp_removed": 10407,
+        "counter": 111,
+        "attack:counter": 111,
+        "chain_hist:2": 111,
+        "wall_attacks": 97,
+        "walls": 38
+      }
+    },
+    {
+      "case": "Counter3 reduced vs Rifle Extra3 damage",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        5,
+        115,
+        0
+      ],
+      "n": 120,
+      "rounds": 433,
+      "stats": {
+        "commands": 2483,
+        "moves": 2177,
+        "teleports": 0,
+        "attack:standard": 2249,
+        "attacks": 5540,
+        "dice": 9107,
+        "critical": 919,
+        "roots": 5294,
+        "max_chain": 2,
+        "chain_hist:1": 5048,
+        "extra": 3045,
+        "attack:extra": 3045,
+        "hp_removed": 17366,
+        "wall_attacks": 158,
+        "walls": 58,
+        "counter": 246,
+        "attack:counter": 246,
+        "chain_hist:2": 246
+      }
+    }
+  ]
+}

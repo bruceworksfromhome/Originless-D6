@@ -1,0 +1,946 @@
+{
+  "profile_prices": {
+    "Cadian": {
+      "A_highest_base": 21,
+      "B_highest_complete": 21,
+      "C_limited": 21,
+      "D_half": 11,
+      "E_third": 7,
+      "F_fifth": 5,
+      "G_component_half": 12,
+      "pending": 0
+    },
+    "Intercessor": {
+      "A_highest_base": 58,
+      "B_highest_complete": 58,
+      "C_limited": 58,
+      "D_half": 29,
+      "E_third": 20,
+      "F_fifth": 12,
+      "G_component_half": 31,
+      "pending": 0
+    },
+    "Terminator": {
+      "A_highest_base": 80,
+      "B_highest_complete": 70,
+      "C_limited": 70,
+      "D_half": 35,
+      "E_third": 24,
+      "F_fifth": 14,
+      "G_component_half": 36,
+      "pending": 2
+    },
+    "Leman Russ": {
+      "A_highest_base": 92,
+      "B_highest_complete": 84,
+      "C_limited": 84,
+      "D_half": 42,
+      "E_third": 28,
+      "F_fifth": 17,
+      "G_component_half": 43,
+      "pending": 2
+    },
+    "Zaku II": {
+      "A_highest_base": 91,
+      "B_highest_complete": 77,
+      "C_limited": 77,
+      "D_half": 39,
+      "E_third": 26,
+      "F_fifth": 16,
+      "G_component_half": 40,
+      "pending": 1
+    },
+    "RX-78-2 early": {
+      "A_highest_base": 95,
+      "B_highest_complete": 87,
+      "C_limited": 87,
+      "D_half": 44,
+      "E_third": 29,
+      "F_fifth": 18,
+      "G_component_half": 45,
+      "pending": 0
+    },
+    "RX-78-2 later": {
+      "A_highest_base": 139,
+      "B_highest_complete": 114,
+      "C_limited": 114,
+      "D_half": 57,
+      "E_third": 38,
+      "F_fifth": 23,
+      "G_component_half": 60,
+      "pending": 0
+    },
+    "Naruto finals": {
+      "A_highest_base": 41,
+      "B_highest_complete": 41,
+      "C_limited": 39,
+      "D_half": 20,
+      "E_third": 13,
+      "F_fifth": 8,
+      "G_component_half": 21,
+      "pending": 2
+    },
+    "Neji finals": {
+      "A_highest_base": 55,
+      "B_highest_complete": 50,
+      "C_limited": 50,
+      "D_half": 25,
+      "E_third": 17,
+      "F_fifth": 10,
+      "G_component_half": 28,
+      "pending": 3
+    },
+    "Naruto surge": {
+      "A_highest_base": 50,
+      "B_highest_complete": 50,
+      "C_limited": 50,
+      "D_half": 25,
+      "E_third": 17,
+      "F_fifth": 10,
+      "G_component_half": 26,
+      "pending": 1
+    },
+    "Starfleet security": {
+      "A_highest_base": 33,
+      "B_highest_complete": 33,
+      "C_limited": 33,
+      "D_half": 17,
+      "E_third": 11,
+      "F_fifth": 7,
+      "G_component_half": 18,
+      "pending": 2
+    },
+    "Worf TNG": {
+      "A_highest_base": 45,
+      "B_highest_complete": 45,
+      "C_limited": 45,
+      "D_half": 23,
+      "E_third": 15,
+      "F_fifth": 9,
+      "G_component_half": 25,
+      "pending": 2
+    },
+    "Borg initial": {
+      "A_highest_base": 25,
+      "B_highest_complete": 25,
+      "C_limited": 25,
+      "D_half": 13,
+      "E_third": 9,
+      "F_fifth": 5,
+      "G_component_half": 13,
+      "pending": 2
+    },
+    "Borg adapted": {
+      "A_highest_base": 25,
+      "B_highest_complete": 25,
+      "C_limited": 25,
+      "D_half": 13,
+      "E_third": 9,
+      "F_fifth": 5,
+      "G_component_half": 13,
+      "pending": 1
+    },
+    "Footman": {
+      "A_highest_base": 17,
+      "B_highest_complete": 17,
+      "C_limited": 17,
+      "D_half": 9,
+      "E_third": 6,
+      "F_fifth": 4,
+      "G_component_half": 9,
+      "pending": 1
+    },
+    "Grunt": {
+      "A_highest_base": 25,
+      "B_highest_complete": 25,
+      "C_limited": 25,
+      "D_half": 13,
+      "E_third": 9,
+      "F_fifth": 5,
+      "G_component_half": 13,
+      "pending": 0
+    },
+    "Knight": {
+      "A_highest_base": 34,
+      "B_highest_complete": 34,
+      "C_limited": 34,
+      "D_half": 17,
+      "E_third": 12,
+      "F_fifth": 7,
+      "G_component_half": 18,
+      "pending": 0
+    },
+    "Arthas pre-merger": {
+      "A_highest_base": 71,
+      "B_highest_complete": 70,
+      "C_limited": 70,
+      "D_half": 35,
+      "E_third": 24,
+      "F_fifth": 14,
+      "G_component_half": 37,
+      "pending": 4
+    },
+    "Illidan finale": {
+      "A_highest_base": 65,
+      "B_highest_complete": 65,
+      "C_limited": 65,
+      "D_half": 33,
+      "E_third": 22,
+      "F_fifth": 13,
+      "G_component_half": 35,
+      "pending": 3
+    },
+    "Moon early": {
+      "A_highest_base": 42,
+      "B_highest_complete": 42,
+      "C_limited": 42,
+      "D_half": 21,
+      "E_third": 14,
+      "F_fifth": 9,
+      "G_component_half": 23,
+      "pending": 0
+    },
+    "Mercury early": {
+      "A_highest_base": 20,
+      "B_highest_complete": 20,
+      "C_limited": 20,
+      "D_half": 10,
+      "E_third": 7,
+      "F_fifth": 4,
+      "G_component_half": 11,
+      "pending": 1
+    },
+    "Mars early": {
+      "A_highest_base": 42,
+      "B_highest_complete": 42,
+      "C_limited": 42,
+      "D_half": 21,
+      "E_third": 14,
+      "F_fifth": 9,
+      "G_component_half": 23,
+      "pending": 2
+    },
+    "Jadeite": {
+      "A_highest_base": 51,
+      "B_highest_complete": 51,
+      "C_limited": 51,
+      "D_half": 26,
+      "E_third": 17,
+      "F_fifth": 11,
+      "G_component_half": 28,
+      "pending": 2
+    },
+    "Yoma ordinary": {
+      "A_highest_base": 24,
+      "B_highest_complete": 24,
+      "C_limited": 24,
+      "D_half": 12,
+      "E_third": 8,
+      "F_fifth": 5,
+      "G_component_half": 13,
+      "pending": 0
+    },
+    "Clare Pieta": {
+      "A_highest_base": 49,
+      "B_highest_complete": 49,
+      "C_limited": 49,
+      "D_half": 25,
+      "E_third": 17,
+      "F_fifth": 10,
+      "G_component_half": 28,
+      "pending": 2
+    },
+    "Miria Pieta": {
+      "A_highest_base": 60,
+      "B_highest_complete": 60,
+      "C_limited": 60,
+      "D_half": 30,
+      "E_third": 20,
+      "F_fifth": 12,
+      "G_component_half": 33,
+      "pending": 1
+    },
+    "Rigaldo": {
+      "A_highest_base": 108,
+      "B_highest_complete": 108,
+      "C_limited": 108,
+      "D_half": 54,
+      "E_third": 36,
+      "F_fifth": 22,
+      "G_component_half": 56,
+      "pending": 0
+    },
+    "Clare partial": {
+      "A_highest_base": 72,
+      "B_highest_complete": 72,
+      "C_limited": 72,
+      "D_half": 36,
+      "E_third": 24,
+      "F_fifth": 15,
+      "G_component_half": 39,
+      "pending": 1
+    },
+    "Pikachu first": {
+      "A_highest_base": 35,
+      "B_highest_complete": 35,
+      "C_limited": 35,
+      "D_half": 18,
+      "E_third": 12,
+      "F_fifth": 7,
+      "G_component_half": 19,
+      "pending": 1
+    },
+    "Pikachu rematch": {
+      "A_highest_base": 41,
+      "B_highest_complete": 41,
+      "C_limited": 41,
+      "D_half": 21,
+      "E_third": 14,
+      "F_fifth": 9,
+      "G_component_half": 23,
+      "pending": 3
+    },
+    "Raichu Surge": {
+      "A_highest_base": 46,
+      "B_highest_complete": 46,
+      "C_limited": 46,
+      "D_half": 23,
+      "E_third": 16,
+      "F_fifth": 10,
+      "G_component_half": 24,
+      "pending": 2
+    }
+  },
+  "price_totals": {
+    "A_highest_base": 1652,
+    "B_highest_complete": 1581,
+    "C_limited": 1579,
+    "D_half": 797,
+    "E_third": 535,
+    "F_fifth": 325,
+    "G_component_half": 843
+  },
+  "rounding": {
+    "2": {
+      "mean_unit_relative_inflation": 0.014348545054471987,
+      "max_unit_relative_inflation": 0.058823529411764705,
+      "distinct_cost_pairs_collapsed": 3,
+      "mean_roster_inflation": 0.010704138940553906,
+      "max_roster_inflation": 0.05084745762711865
+    },
+    "3": {
+      "mean_unit_relative_inflation": 0.022327319958858102,
+      "max_unit_relative_inflation": 0.08,
+      "distinct_cost_pairs_collapsed": 6,
+      "mean_roster_inflation": 0.01801960109965251,
+      "max_roster_inflation": 0.08
+    },
+    "5": {
+      "mean_unit_relative_inflation": 0.03812597436028529,
+      "max_unit_relative_inflation": 0.19047619047619047,
+      "distinct_cost_pairs_collapsed": 15,
+      "mean_roster_inflation": 0.03087950475626933,
+      "max_roster_inflation": 0.14285714285714285
+    }
+  },
+  "availability": [
+    {
+      "opportunities": 2,
+      "targets": 1,
+      "recovery": 0,
+      "charges": 1,
+      "mean_damage": 9.718666666666667,
+      "mean_heal": 0,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 2,
+      "targets": 1,
+      "recovery": 0,
+      "charges": 2,
+      "mean_damage": 11.604666666666667,
+      "mean_heal": 0,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 1,
+      "recovery": 0,
+      "charges": 3,
+      "mean_damage": 11.604666666666667,
+      "mean_heal": 0,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 1,
+      "recovery": 0,
+      "charges": null,
+      "mean_damage": 11.604666666666667,
+      "mean_heal": 0,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 1,
+      "mean_damage": 9.718666666666667,
+      "mean_heal": 2.9076666666666666,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 2,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 2,
+      "mean_damage": 11.604666666666667,
+      "mean_heal": 5.802333333333333,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 3,
+      "mean_damage": 11.604666666666667,
+      "mean_heal": 5.802333333333333,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": null,
+      "mean_damage": 11.604666666666667,
+      "mean_heal": 5.802333333333333,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 3,
+      "recovery": 0,
+      "charges": 1,
+      "mean_damage": 21.128666666666668,
+      "mean_heal": 0,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 2,
+      "targets": 3,
+      "recovery": 0,
+      "charges": 2,
+      "mean_damage": 34.732,
+      "mean_heal": 0,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 3,
+      "recovery": 0,
+      "charges": 3,
+      "mean_damage": 34.732,
+      "mean_heal": 0,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 3,
+      "recovery": 0,
+      "charges": null,
+      "mean_damage": 34.732,
+      "mean_heal": 0,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 1,
+      "mean_damage": 21.128666666666668,
+      "mean_heal": 8.659333333333333,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 2,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 2,
+      "mean_damage": 34.732,
+      "mean_heal": 16.769666666666666,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 3,
+      "mean_damage": 34.732,
+      "mean_heal": 16.769666666666666,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 2,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": null,
+      "mean_damage": 34.732,
+      "mean_heal": 16.769666666666666,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 6,
+      "targets": 1,
+      "recovery": 0,
+      "charges": 1,
+      "mean_damage": 25.218,
+      "mean_heal": 0,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 6,
+      "targets": 1,
+      "recovery": 0,
+      "charges": 2,
+      "mean_damage": 27.104,
+      "mean_heal": 0,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 6,
+      "targets": 1,
+      "recovery": 0,
+      "charges": 3,
+      "mean_damage": 29.020666666666667,
+      "mean_heal": 0,
+      "mean_uses": 3
+    },
+    {
+      "opportunities": 6,
+      "targets": 1,
+      "recovery": 0,
+      "charges": null,
+      "mean_damage": 34.732,
+      "mean_heal": 0,
+      "mean_uses": 6
+    },
+    {
+      "opportunities": 6,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 1,
+      "mean_damage": 25.218,
+      "mean_heal": 2.9076666666666666,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 6,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 2,
+      "mean_damage": 27.104,
+      "mean_heal": 5.802333333333333,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 6,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 3,
+      "mean_damage": 29.020666666666667,
+      "mean_heal": 8.659333333333333,
+      "mean_uses": 3
+    },
+    {
+      "opportunities": 6,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": null,
+      "mean_damage": 34.732,
+      "mean_heal": 16.769666666666666,
+      "mean_uses": 6
+    },
+    {
+      "opportunities": 6,
+      "targets": 3,
+      "recovery": 0,
+      "charges": 1,
+      "mean_damage": 36.535333333333334,
+      "mean_heal": 0,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 6,
+      "targets": 3,
+      "recovery": 0,
+      "charges": 2,
+      "mean_damage": 50.138666666666666,
+      "mean_heal": 0,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 6,
+      "targets": 3,
+      "recovery": 0,
+      "charges": 3,
+      "mean_damage": 63.76533333333333,
+      "mean_heal": 0,
+      "mean_uses": 3
+    },
+    {
+      "opportunities": 6,
+      "targets": 3,
+      "recovery": 0,
+      "charges": null,
+      "mean_damage": 104.572,
+      "mean_heal": 0,
+      "mean_uses": 6
+    },
+    {
+      "opportunities": 6,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 1,
+      "mean_damage": 36.535333333333334,
+      "mean_heal": 8.659333333333333,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 6,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 2,
+      "mean_damage": 50.138666666666666,
+      "mean_heal": 16.769666666666666,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 6,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 3,
+      "mean_damage": 63.76533333333333,
+      "mean_heal": 21.538666666666668,
+      "mean_uses": 3
+    },
+    {
+      "opportunities": 6,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": null,
+      "mean_damage": 104.572,
+      "mean_heal": 23.962666666666667,
+      "mean_uses": 6
+    },
+    {
+      "opportunities": 12,
+      "targets": 1,
+      "recovery": 0,
+      "charges": 1,
+      "mean_damage": 48.459,
+      "mean_heal": 0,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 12,
+      "targets": 1,
+      "recovery": 0,
+      "charges": 2,
+      "mean_damage": 50.345,
+      "mean_heal": 0,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 12,
+      "targets": 1,
+      "recovery": 0,
+      "charges": 3,
+      "mean_damage": 52.26166666666666,
+      "mean_heal": 0,
+      "mean_uses": 3
+    },
+    {
+      "opportunities": 12,
+      "targets": 1,
+      "recovery": 0,
+      "charges": null,
+      "mean_damage": 69.47866666666667,
+      "mean_heal": 0,
+      "mean_uses": 12
+    },
+    {
+      "opportunities": 12,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 1,
+      "mean_damage": 48.459,
+      "mean_heal": 2.9076666666666666,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 12,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 2,
+      "mean_damage": 50.345,
+      "mean_heal": 5.802333333333333,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 12,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 3,
+      "mean_damage": 52.26166666666666,
+      "mean_heal": 8.659333333333333,
+      "mean_uses": 3
+    },
+    {
+      "opportunities": 12,
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": null,
+      "mean_damage": 69.47866666666667,
+      "mean_heal": 23.289,
+      "mean_uses": 12
+    },
+    {
+      "opportunities": 12,
+      "targets": 3,
+      "recovery": 0,
+      "charges": 1,
+      "mean_damage": 59.918,
+      "mean_heal": 0,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 12,
+      "targets": 3,
+      "recovery": 0,
+      "charges": 2,
+      "mean_damage": 73.52133333333333,
+      "mean_heal": 0,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 12,
+      "targets": 3,
+      "recovery": 0,
+      "charges": 3,
+      "mean_damage": 87.148,
+      "mean_heal": 0,
+      "mean_uses": 3
+    },
+    {
+      "opportunities": 12,
+      "targets": 3,
+      "recovery": 0,
+      "charges": null,
+      "mean_damage": 209.23133333333334,
+      "mean_heal": 0,
+      "mean_uses": 12
+    },
+    {
+      "opportunities": 12,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 1,
+      "mean_damage": 59.918,
+      "mean_heal": 8.659333333333333,
+      "mean_uses": 1
+    },
+    {
+      "opportunities": 12,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 2,
+      "mean_damage": 73.52133333333333,
+      "mean_heal": 16.769666666666666,
+      "mean_uses": 2
+    },
+    {
+      "opportunities": 12,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 3,
+      "mean_damage": 87.148,
+      "mean_heal": 21.538666666666668,
+      "mean_uses": 3
+    },
+    {
+      "opportunities": 12,
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": null,
+      "mean_damage": 209.23133333333334,
+      "mean_heal": 24,
+      "mean_uses": 12
+    }
+  ],
+  "duplicate_charge_exploit": {
+    "shared": {
+      "damage": 73.52133333333333,
+      "heal": 16.769666666666666,
+      "uses": 2
+    },
+    "separate": {
+      "damage": 127.95466666666667,
+      "heal": 23.962666666666667,
+      "uses": 6
+    }
+  },
+  "combination_pricing": [
+    {
+      "targets": 1,
+      "recovery": 0,
+      "charges": 1,
+      "additive_cost": 6,
+      "coupled_cost": 6,
+      "mean_damage": 25.218,
+      "mean_heal": 0
+    },
+    {
+      "targets": 1,
+      "recovery": 0,
+      "charges": 2,
+      "additive_cost": 11,
+      "coupled_cost": 11,
+      "mean_damage": 27.104,
+      "mean_heal": 0
+    },
+    {
+      "targets": 1,
+      "recovery": 0,
+      "charges": 3,
+      "additive_cost": 17,
+      "coupled_cost": 17,
+      "mean_damage": 29.020666666666667,
+      "mean_heal": 0
+    },
+    {
+      "targets": 1,
+      "recovery": 0,
+      "charges": null,
+      "additive_cost": 22,
+      "coupled_cost": 22,
+      "mean_damage": 34.732,
+      "mean_heal": 0
+    },
+    {
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 1,
+      "additive_cost": 7,
+      "coupled_cost": 7,
+      "mean_damage": 25.218,
+      "mean_heal": 2.9076666666666666
+    },
+    {
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 2,
+      "additive_cost": 13,
+      "coupled_cost": 13,
+      "mean_damage": 27.104,
+      "mean_heal": 5.802333333333333
+    },
+    {
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": 3,
+      "additive_cost": 20,
+      "coupled_cost": 20,
+      "mean_damage": 29.020666666666667,
+      "mean_heal": 8.659333333333333
+    },
+    {
+      "targets": 1,
+      "recovery": 0.5,
+      "charges": null,
+      "additive_cost": 26,
+      "coupled_cost": 26,
+      "mean_damage": 34.732,
+      "mean_heal": 16.769666666666666
+    },
+    {
+      "targets": 3,
+      "recovery": 0,
+      "charges": 1,
+      "additive_cost": 7,
+      "coupled_cost": 7,
+      "mean_damage": 36.535333333333334,
+      "mean_heal": 0
+    },
+    {
+      "targets": 3,
+      "recovery": 0,
+      "charges": 2,
+      "additive_cost": 13,
+      "coupled_cost": 13,
+      "mean_damage": 50.138666666666666,
+      "mean_heal": 0
+    },
+    {
+      "targets": 3,
+      "recovery": 0,
+      "charges": 3,
+      "additive_cost": 20,
+      "coupled_cost": 20,
+      "mean_damage": 63.76533333333333,
+      "mean_heal": 0
+    },
+    {
+      "targets": 3,
+      "recovery": 0,
+      "charges": null,
+      "additive_cost": 26,
+      "coupled_cost": 26,
+      "mean_damage": 104.572,
+      "mean_heal": 0
+    },
+    {
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 1,
+      "additive_cost": 8,
+      "coupled_cost": 9,
+      "mean_damage": 36.535333333333334,
+      "mean_heal": 8.659333333333333
+    },
+    {
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 2,
+      "additive_cost": 15,
+      "coupled_cost": 17,
+      "mean_damage": 50.138666666666666,
+      "mean_heal": 16.769666666666666
+    },
+    {
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": 3,
+      "additive_cost": 23,
+      "coupled_cost": 26,
+      "mean_damage": 63.76533333333333,
+      "mean_heal": 21.538666666666668
+    },
+    {
+      "targets": 3,
+      "recovery": 0.5,
+      "charges": null,
+      "additive_cost": 30,
+      "coupled_cost": 34,
+      "mean_damage": 104.572,
+      "mean_heal": 23.962666666666667
+    }
+  ],
+  "checks": 12,
+  "component_rows": 150,
+  "instances": 246,
+  "legacy_profiles": 37,
+  "finite_canonical_weapons": 0,
+  "trials": 150000,
+  "roster_samples": 30000,
+  "notes": "Component estimates only, missing mechanics excluded; no canonical or army victory claims. All costs provisional. Repeated action trials use fresh targets and fixed 24 missing HP; no retaliation, movement, or tactical AI."
+}

@@ -1,0 +1,24 @@
+{
+  "hive_shares_learned_frequency": "PASS",
+  "retune_bypasses_all_linked_drones": "PASS",
+  "nonlethal_control_is_alternative_to_damage": "PASS",
+  "no_extra_activation_on_conversion": "PASS",
+  "capture_protocol_live_120": {
+    "WLD": [
+      12,
+      108,
+      0
+    ],
+    "avg_rounds": 3.12,
+    "main_weapon": {
+      "phaser": 513,
+      "grapple": 152
+    },
+    "assimilation_contacts": 59,
+    "conversions": 12,
+    "retunes": 69,
+    "moves": 843
+  },
+  "control_transformation_into_borg_appearance": "NOT IMPLEMENTED",
+  "capture_battle_win_rate_is_not_fidelity_or_point_balance": true
+}

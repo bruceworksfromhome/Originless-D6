@@ -1,0 +1,741 @@
+{
+  "version": "v0.5 partial 12-root spatial doctrine and Borg Control",
+  "checks": {
+    "two_successful_borg_contacts_change_control": "PASS",
+    "converted_does_not_reactivate": "PASS",
+    "signature_specific_adaptation_and_retune": "PASS",
+    "bulwark_live_cover": "PASS"
+  },
+  "roles": {
+    "Cadian": "ranged",
+    "Intercessor": "ranged",
+    "Terminator": "assault",
+    "Leman Russ": "artillery",
+    "Zaku II": "ranged",
+    "RX-78-2 early": "assault",
+    "RX-78-2 later": "hybrid",
+    "Naruto finals": "assault",
+    "Neji finals": "assault",
+    "Naruto surge": "assault",
+    "Starfleet security": "ranged",
+    "Worf TNG": "hybrid",
+    "Borg initial": "grapple",
+    "Borg adapted": "grapple",
+    "Footman": "assault",
+    "Grunt": "assault",
+    "Knight": "assault",
+    "Arthas pre-merger": "hybrid",
+    "Illidan finale": "assault",
+    "Moon early": "ranged",
+    "Mercury early": "support",
+    "Mars early": "ranged",
+    "Jadeite": "ranged",
+    "Yoma ordinary": "grapple",
+    "Clare Pieta": "assault",
+    "Miria Pieta": "assault",
+    "Rigaldo": "assault",
+    "Clare partial": "assault",
+    "Pikachu first": "ranged",
+    "Pikachu rematch": "skirmish",
+    "Raichu Surge": "ranged",
+    "Veil Levy": "assault",
+    "Veil Spinecaster": "ranged",
+    "Veil Graft Tender": "support",
+    "Veil Ribguard": "assault",
+    "Veil Siege Husk": "artillery",
+    "Veil Bulwark Husk": "bulwark"
+  },
+  "units": {
+    "Cadian": {
+      "doctrine": "ranged",
+      "audit_state": "BASELINE_ONLY",
+      "pending": "source benchmark and integrated effects not certified",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Intercessor": {
+      "doctrine": "ranged",
+      "audit_state": "BASELINE_ONLY",
+      "pending": "source benchmark and integrated effects not certified",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Terminator": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "weapon-specific Extra Attack; deployment teleport",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Leman Russ": {
+      "doctrine": "artillery",
+      "audit_state": "INCOMPLETE",
+      "pending": "area; independent weapons",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Zaku II": {
+      "doctrine": "ranged",
+      "audit_state": "INCOMPLETE",
+      "pending": "space propulsion",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "RX-78-2 early": {
+      "doctrine": "assault",
+      "audit_state": "BASELINE_ONLY",
+      "pending": "source benchmark and integrated effects not certified",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "RX-78-2 later": {
+      "doctrine": "hybrid",
+      "audit_state": "BASELINE_ONLY",
+      "pending": "source benchmark and integrated effects not certified",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Naruto finals": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "clones; surge trigger",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Neji finals": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "ability lock; Rotation; Byakugan",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Naruto surge": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "alternate form only; no separate deployment",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Starfleet security": {
+      "doctrine": "ranged",
+      "audit_state": "INCOMPLETE",
+      "pending": "stun; retune",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Worf TNG": {
+      "doctrine": "hybrid",
+      "audit_state": "INCOMPLETE",
+      "pending": "stun; retune",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Borg initial": {
+      "doctrine": "grapple",
+      "audit_state": "INCOMPLETE",
+      "pending": "adaptation; assimilation",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Borg adapted": {
+      "doctrine": "grapple",
+      "audit_state": "INCOMPLETE",
+      "pending": "conditional DEF 5 vs learned signature; not active",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Footman": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "Defend toggle",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Grunt": {
+      "doctrine": "assault",
+      "audit_state": "BASELINE_ONLY",
+      "pending": "source benchmark and integrated effects not certified",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Knight": {
+      "doctrine": "assault",
+      "audit_state": "BASELINE_ONLY",
+      "pending": "source benchmark and integrated effects not certified",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Arthas pre-merger": {
+      "doctrine": "hybrid",
+      "audit_state": "INCOMPLETE",
+      "pending": "Death Coil target polarity; aura; Death Pact; finale spell availability",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Illidan finale": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "Mana Burn; Metamorphosis; finale spell availability",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Moon early": {
+      "doctrine": "ranged",
+      "audit_state": "BASELINE_ONLY",
+      "pending": "source benchmark and integrated effects not certified",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Mercury early": {
+      "doctrine": "support",
+      "audit_state": "INCOMPLETE",
+      "pending": "S; h; a; b; o; n;  ; S; p; r; a; y; ;;  ; u; t; i; l; i; t; y;  ; o; n; l; y; ,;  ; n; o;  ; d; a; m; a; g; e",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": false
+    },
+    "Mars early": {
+      "doctrine": "ranged",
+      "audit_state": "INCOMPLETE",
+      "pending": "area; Akuryo Taisan",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Jadeite": {
+      "doctrine": "ranged",
+      "audit_state": "INCOMPLETE",
+      "pending": "aircraft control; scene loadout verification",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Yoma ordinary": {
+      "doctrine": "grapple",
+      "audit_state": "BASELINE_ONLY",
+      "pending": "source benchmark and integrated effects not certified",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Clare Pieta": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "weapon-specific extra attack; partial awakening",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Miria Pieta": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "Phantom burst fatigue",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Rigaldo": {
+      "doctrine": "assault",
+      "audit_state": "BASELINE_ONLY",
+      "pending": "source benchmark and integrated effects not certified",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Clare partial": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "alternate form only; no separate deployment",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Pikachu first": {
+      "doctrine": "ranged",
+      "audit_state": "INCOMPLETE",
+      "pending": "electric resistance",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Pikachu rematch": {
+      "doctrine": "skirmish",
+      "audit_state": "INCOMPLETE",
+      "pending": "electric resistance; Agility; rapid approach",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Raichu Surge": {
+      "doctrine": "ranged",
+      "audit_state": "INCOMPLETE",
+      "pending": "electric resistance; displacement",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Veil Levy": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "Provisional Veil ability signatures, original sculpt/biological mechanism, objective role unvalidated",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Veil Spinecaster": {
+      "doctrine": "ranged",
+      "audit_state": "INCOMPLETE",
+      "pending": "Provisional Veil ability signatures, original sculpt/biological mechanism, objective role unvalidated",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Veil Graft Tender": {
+      "doctrine": "support",
+      "audit_state": "INCOMPLETE",
+      "pending": "Provisional Veil ability signatures, original sculpt/biological mechanism, objective role unvalidated",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Veil Ribguard": {
+      "doctrine": "assault",
+      "audit_state": "INCOMPLETE",
+      "pending": "Provisional Veil ability signatures, original sculpt/biological mechanism, objective role unvalidated",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Veil Siege Husk": {
+      "doctrine": "artillery",
+      "audit_state": "INCOMPLETE",
+      "pending": "Provisional Veil ability signatures, original sculpt/biological mechanism, objective role unvalidated",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    },
+    "Veil Bulwark Husk": {
+      "doctrine": "bulwark",
+      "audit_state": "INCOMPLETE",
+      "pending": "Provisional Veil ability signatures, original sculpt/biological mechanism, objective role unvalidated",
+      "twelve_effects": "No special skills inherited free from role. See source card and twelve-effect repair matrix.",
+      "combat_identity_testable": true
+    }
+  },
+  "comparisons": [
+    {
+      "case": "Gundam Side 7 RX vs two Zaku",
+      "mode": "open_group",
+      "doctrine": false,
+      "WLD": [
+        0,
+        19,
+        101
+      ],
+      "avg_rounds": 5.94,
+      "main_weapon": {},
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Gundam Side 7 RX vs two Zaku",
+      "mode": "open_group",
+      "doctrine": true,
+      "WLD": [
+        80,
+        6,
+        34
+      ],
+      "avg_rounds": 5.51,
+      "main_weapon": {
+        "machine gun": 1877,
+        "beam saber": 725
+      },
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 353
+    },
+    {
+      "case": "Gundam Side 7 RX vs two Zaku",
+      "mode": "strategic_group",
+      "doctrine": false,
+      "WLD": [
+        13,
+        65,
+        42
+      ],
+      "avg_rounds": 5.6,
+      "main_weapon": {},
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Gundam Side 7 RX vs two Zaku",
+      "mode": "strategic_group",
+      "doctrine": true,
+      "WLD": [
+        88,
+        3,
+        29
+      ],
+      "avg_rounds": 5.3,
+      "main_weapon": {
+        "beam saber": 728,
+        "machine gun": 1210
+      },
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 653
+    },
+    {
+      "case": "Warcraft Grunt vs Footman",
+      "mode": "open_group",
+      "doctrine": false,
+      "WLD": [
+        102,
+        17,
+        1
+      ],
+      "avg_rounds": 2.91,
+      "main_weapon": {},
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Warcraft Grunt vs Footman",
+      "mode": "open_group",
+      "doctrine": true,
+      "WLD": [
+        102,
+        17,
+        1
+      ],
+      "avg_rounds": 2.91,
+      "main_weapon": {
+        "sword": 340,
+        "axe": 373
+      },
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 480
+    },
+    {
+      "case": "Warcraft Grunt vs Footman",
+      "mode": "strategic_group",
+      "doctrine": false,
+      "WLD": [
+        59,
+        59,
+        2
+      ],
+      "avg_rounds": 6.0,
+      "main_weapon": {},
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Warcraft Grunt vs Footman",
+      "mode": "strategic_group",
+      "doctrine": true,
+      "WLD": [
+        29,
+        3,
+        88
+      ],
+      "avg_rounds": 5.43,
+      "main_weapon": {
+        "sword": 80,
+        "axe": 86
+      },
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 424
+    },
+    {
+      "case": "Naruto Neji vs Naruto",
+      "mode": "open_group",
+      "doctrine": false,
+      "WLD": [
+        106,
+        14,
+        0
+      ],
+      "avg_rounds": 2.23,
+      "main_weapon": {},
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Naruto Neji vs Naruto",
+      "mode": "open_group",
+      "doctrine": true,
+      "WLD": [
+        111,
+        9,
+        0
+      ],
+      "avg_rounds": 2.01,
+      "main_weapon": {
+        "64 Palms": 121,
+        "taijutsu": 206
+      },
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 345
+    },
+    {
+      "case": "Naruto Neji vs Naruto",
+      "mode": "strategic_group",
+      "doctrine": false,
+      "WLD": [
+        101,
+        19,
+        0
+      ],
+      "avg_rounds": 2.98,
+      "main_weapon": {},
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Naruto Neji vs Naruto",
+      "mode": "strategic_group",
+      "doctrine": true,
+      "WLD": [
+        107,
+        13,
+        0
+      ],
+      "avg_rounds": 1.98,
+      "main_weapon": {
+        "64 Palms": 128,
+        "taijutsu": 173
+      },
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 355
+    },
+    {
+      "case": "Pokemon Pikachu rematch vs Raichu",
+      "mode": "open_group",
+      "doctrine": false,
+      "WLD": [
+        7,
+        107,
+        6
+      ],
+      "avg_rounds": 2.42,
+      "main_weapon": {},
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Pokemon Pikachu rematch vs Raichu",
+      "mode": "open_group",
+      "doctrine": true,
+      "WLD": [
+        4,
+        116,
+        0
+      ],
+      "avg_rounds": 1.68,
+      "main_weapon": {
+        "Thunderbolt": 197,
+        "Quick Attack": 85
+      },
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 279
+    },
+    {
+      "case": "Pokemon Pikachu rematch vs Raichu",
+      "mode": "strategic_group",
+      "doctrine": false,
+      "WLD": [
+        14,
+        105,
+        1
+      ],
+      "avg_rounds": 2.42,
+      "main_weapon": {},
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Pokemon Pikachu rematch vs Raichu",
+      "mode": "strategic_group",
+      "doctrine": true,
+      "WLD": [
+        11,
+        108,
+        1
+      ],
+      "avg_rounds": 2.58,
+      "main_weapon": {
+        "Thunderbolt": 189,
+        "Quick Attack": 164
+      },
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 516
+    },
+    {
+      "case": "Borg pair vs Starfleet officer",
+      "mode": "open_group",
+      "doctrine": false,
+      "WLD": [
+        92,
+        28,
+        0
+      ],
+      "avg_rounds": 3.15,
+      "main_weapon": {},
+      "assimilation_contacts": 29,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Borg pair vs Starfleet officer",
+      "mode": "open_group",
+      "doctrine": true,
+      "WLD": [
+        82,
+        38,
+        0
+      ],
+      "avg_rounds": 3.15,
+      "main_weapon": {
+        "phaser": 528,
+        "grapple": 191
+      },
+      "assimilation_contacts": 26,
+      "conversions": 0,
+      "retunes": 50,
+      "moves": 874
+    },
+    {
+      "case": "Borg pair vs Starfleet officer",
+      "mode": "strategic_group",
+      "doctrine": false,
+      "WLD": [
+        64,
+        53,
+        3
+      ],
+      "avg_rounds": 5.58,
+      "main_weapon": {},
+      "assimilation_contacts": 8,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Borg pair vs Starfleet officer",
+      "mode": "strategic_group",
+      "doctrine": true,
+      "WLD": [
+        66,
+        15,
+        39
+      ],
+      "avg_rounds": 4.88,
+      "main_weapon": {
+        "phaser": 284,
+        "grapple": 112
+      },
+      "assimilation_contacts": 20,
+      "conversions": 0,
+      "retunes": 15,
+      "moves": 1134
+    },
+    {
+      "case": "Veil heavy vs basic",
+      "mode": "open_group",
+      "doctrine": false,
+      "WLD": [
+        120,
+        0,
+        0
+      ],
+      "avg_rounds": 3.08,
+      "main_weapon": {},
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Veil heavy vs basic",
+      "mode": "open_group",
+      "doctrine": true,
+      "WLD": [
+        120,
+        0,
+        0
+      ],
+      "avg_rounds": 2.99,
+      "main_weapon": {
+        "split-bone cleaver": 428,
+        "cultivated spear": 460
+      },
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 735
+    },
+    {
+      "case": "Veil heavy vs basic",
+      "mode": "strategic_group",
+      "doctrine": false,
+      "WLD": [
+        57,
+        63,
+        0
+      ],
+      "avg_rounds": 4.82,
+      "main_weapon": {},
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 0
+    },
+    {
+      "case": "Veil heavy vs basic",
+      "mode": "strategic_group",
+      "doctrine": true,
+      "WLD": [
+        87,
+        26,
+        7
+      ],
+      "avg_rounds": 4.2,
+      "main_weapon": {
+        "split-bone cleaver": 315,
+        "cultivated spear": 371
+      },
+      "assimilation_contacts": 0,
+      "conversions": 0,
+      "retunes": 0,
+      "moves": 1050
+    }
+  ],
+  "trials": 2880,
+  "source_count": 31,
+  "veils": 6,
+  "limitations": [
+    "Unchanged base stats but doctrine has role-specific tactical heuristics, not human player decisions",
+    "Original v2.0 model still lacks full 12-effect spatial timeline, true absorption rules, mental status, clone pathfinding, side-swap source-scene terrain and War command grouping",
+    "Borg assimilation rule (2 successful living grapple contacts) is illustrative, not source-scene proof or price balance; ability targeting and lethality limitations remain",
+    "Adaptation records individual drones rather than canonical network sharing; network transfer remains pending",
+    "No generic resource tracking; printed charges only. No competitive pricing claim."
+  ]
+}

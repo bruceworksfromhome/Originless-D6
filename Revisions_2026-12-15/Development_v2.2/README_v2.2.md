@@ -1,0 +1,1 @@
+Active rulebook, codex and skill ref v2.2; proposed tariff B in Pricing Audit. Historical v2.1 test report and scripts preserved, no new tests. Earlier saved codex revisions v1.2–v2.1 included. Previous first-three price controls do not impose construction caps.

@@ -1,0 +1,45 @@
+{
+  "twelve_effects": [
+    "damage",
+    "recovery",
+    "protection",
+    "redirection",
+    "movement",
+    "modification",
+    "restriction",
+    "creation",
+    "perception",
+    "persistence",
+    "control",
+    "purification"
+  ],
+  "canonical_reference_profiles": 31,
+  "deterministic_checks": {
+    "conditional_adaptation_and_retuning": "pass",
+    "purification_temporarily_suppresses_passive_regen": "pass",
+    "poison_ticks_and_cleanses": "pass",
+    "temporary_control_and_identity": "pass",
+    "creation_transform_no_free_activation": "pass",
+    "ally_cover_disappears_with_source": "pass",
+    "concealment_and_purge": "pass"
+  },
+  "phaser_conditional_accuracy": {
+    "learned=False,retuned=False": 0.651,
+    "learned=False,retuned=True": 0.651,
+    "learned=True,retuned=False": 0.15,
+    "learned=True,retuned=True": 0.651
+  },
+  "simulation_scope": "effect-state operations + reference-profile single-attack checks; NOT full terrain, in-universe narrative or War execution",
+  "full_fidelity_certified": false,
+  "remaining": [
+    "Full multi-unit 3D spatial engine integration",
+    "Defense reactions including Dodge Parry Block",
+    "Reactions and real creation activation scheduler",
+    "Source-specific source feat and ability timing review",
+    "Complete source-specific abilities across 31 profiles",
+    "Timed ability immunity and status stacking/competing effects",
+    "Objective control and War"
+  ],
+  "no_generic_resource_tracking": true,
+  "charges": "existing paid ability-use limits only"
+}

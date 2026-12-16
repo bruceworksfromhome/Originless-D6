@@ -1,0 +1,4688 @@
+{
+  "catalogue": [
+    {
+      "name": "Move",
+      "trigger": "action/passive",
+      "delivery": "self",
+      "effects": [
+        "movement",
+        "path permission"
+      ],
+      "status": "partial",
+      "notes": "Movement modes differ in permitted paths and landing/hover; Agility additionally modifies MOV when active."
+    },
+    {
+      "name": "Climb",
+      "trigger": "action/passive",
+      "delivery": "self",
+      "effects": [
+        "movement",
+        "path permission"
+      ],
+      "status": "partial",
+      "notes": "Movement modes differ in permitted paths and landing/hover; Agility additionally modifies MOV when active."
+    },
+    {
+      "name": "Swim",
+      "trigger": "action/passive",
+      "delivery": "self",
+      "effects": [
+        "movement",
+        "path permission"
+      ],
+      "status": "partial",
+      "notes": "Movement modes differ in permitted paths and landing/hover; Agility additionally modifies MOV when active."
+    },
+    {
+      "name": "Burrow",
+      "trigger": "action/passive",
+      "delivery": "self",
+      "effects": [
+        "movement",
+        "path permission"
+      ],
+      "status": "partial",
+      "notes": "Movement modes differ in permitted paths and landing/hover; Agility additionally modifies MOV when active."
+    },
+    {
+      "name": "Jump",
+      "trigger": "action/passive",
+      "delivery": "self",
+      "effects": [
+        "movement",
+        "path permission"
+      ],
+      "status": "partial",
+      "notes": "Movement modes differ in permitted paths and landing/hover; Agility additionally modifies MOV when active."
+    },
+    {
+      "name": "Flight",
+      "trigger": "action/passive",
+      "delivery": "self",
+      "effects": [
+        "movement",
+        "path permission"
+      ],
+      "status": "partial",
+      "notes": "Movement modes differ in permitted paths and landing/hover; Agility additionally modifies MOV when active."
+    },
+    {
+      "name": "Teleport",
+      "trigger": "action/passive",
+      "delivery": "self",
+      "effects": [
+        "movement",
+        "path permission"
+      ],
+      "status": "partial",
+      "notes": "Movement modes differ in permitted paths and landing/hover; Agility additionally modifies MOV when active."
+    },
+    {
+      "name": "Space propulsion",
+      "trigger": "action/passive",
+      "delivery": "self",
+      "effects": [
+        "movement",
+        "path permission"
+      ],
+      "status": "partial",
+      "notes": "Movement modes differ in permitted paths and landing/hover; Agility additionally modifies MOV when active."
+    },
+    {
+      "name": "Rapid approach",
+      "trigger": "action/passive",
+      "delivery": "self",
+      "effects": [
+        "movement",
+        "path permission"
+      ],
+      "status": "partial",
+      "notes": "Movement modes differ in permitted paths and landing/hover; Agility additionally modifies MOV when active."
+    },
+    {
+      "name": "Agility",
+      "trigger": "action/passive",
+      "delivery": "self",
+      "effects": [
+        "movement",
+        "path permission"
+      ],
+      "status": "partial",
+      "notes": "Movement modes differ in permitted paths and landing/hover; Agility additionally modifies MOV when active."
+    },
+    {
+      "name": "Attack",
+      "trigger": "action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "targeting modifier"
+      ],
+      "status": "partial",
+      "notes": "Attack delivery, eligibility, range profile or targeting modifiers; indirect/tracking/anti-air rules pending."
+    },
+    {
+      "name": "Damage",
+      "trigger": "action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "targeting modifier"
+      ],
+      "status": "partial",
+      "notes": "Attack delivery, eligibility, range profile or targeting modifiers; indirect/tracking/anti-air rules pending."
+    },
+    {
+      "name": "Precision",
+      "trigger": "action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "targeting modifier"
+      ],
+      "status": "partial",
+      "notes": "Attack delivery, eligibility, range profile or targeting modifiers; indirect/tracking/anti-air rules pending."
+    },
+    {
+      "name": "Dispersing",
+      "trigger": "action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "targeting modifier"
+      ],
+      "status": "partial",
+      "notes": "Attack delivery, eligibility, range profile or targeting modifiers; indirect/tracking/anti-air rules pending."
+    },
+    {
+      "name": "Indirect",
+      "trigger": "action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "targeting modifier"
+      ],
+      "status": "partial",
+      "notes": "Attack delivery, eligibility, range profile or targeting modifiers; indirect/tracking/anti-air rules pending."
+    },
+    {
+      "name": "Tracking",
+      "trigger": "action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "targeting modifier"
+      ],
+      "status": "partial",
+      "notes": "Attack delivery, eligibility, range profile or targeting modifiers; indirect/tracking/anti-air rules pending."
+    },
+    {
+      "name": "Anti-Air",
+      "trigger": "action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "targeting modifier"
+      ],
+      "status": "partial",
+      "notes": "Attack delivery, eligibility, range profile or targeting modifiers; indirect/tracking/anti-air rules pending."
+    },
+    {
+      "name": "Aim",
+      "trigger": "action/constraint",
+      "delivery": "self/weapon",
+      "effects": [
+        "modification",
+        "restriction"
+      ],
+      "status": "partial",
+      "notes": "Timing or eligibility metadata, not independently acting effects."
+    },
+    {
+      "name": "Prepare",
+      "trigger": "action/constraint",
+      "delivery": "self/weapon",
+      "effects": [
+        "modification",
+        "restriction"
+      ],
+      "status": "partial",
+      "notes": "Timing or eligibility metadata, not independently acting effects."
+    },
+    {
+      "name": "Setup",
+      "trigger": "action/constraint",
+      "delivery": "self/weapon",
+      "effects": [
+        "modification",
+        "restriction"
+      ],
+      "status": "partial",
+      "notes": "Timing or eligibility metadata, not independently acting effects."
+    },
+    {
+      "name": "Stationary",
+      "trigger": "action/constraint",
+      "delivery": "self/weapon",
+      "effects": [
+        "modification",
+        "restriction"
+      ],
+      "status": "partial",
+      "notes": "Timing or eligibility metadata, not independently acting effects."
+    },
+    {
+      "name": "Minimum Range",
+      "trigger": "action/constraint",
+      "delivery": "self/weapon",
+      "effects": [
+        "modification",
+        "restriction"
+      ],
+      "status": "partial",
+      "notes": "Timing or eligibility metadata, not independently acting effects."
+    },
+    {
+      "name": "Directional",
+      "trigger": "action/constraint",
+      "delivery": "self/weapon",
+      "effects": [
+        "modification",
+        "restriction"
+      ],
+      "status": "partial",
+      "notes": "Timing or eligibility metadata, not independently acting effects."
+    },
+    {
+      "name": "Single Fire",
+      "trigger": "action/constraint",
+      "delivery": "self/weapon",
+      "effects": [
+        "modification",
+        "restriction"
+      ],
+      "status": "partial",
+      "notes": "Timing or eligibility metadata, not independently acting effects."
+    },
+    {
+      "name": "Recharge",
+      "trigger": "action/constraint",
+      "delivery": "self/weapon",
+      "effects": [
+        "modification",
+        "restriction"
+      ],
+      "status": "partial",
+      "notes": "Timing or eligibility metadata, not independently acting effects."
+    },
+    {
+      "name": "Limited Use",
+      "trigger": "action/constraint",
+      "delivery": "self/weapon",
+      "effects": [
+        "modification",
+        "restriction"
+      ],
+      "status": "partial",
+      "notes": "Timing or eligibility metadata, not independently acting effects."
+    },
+    {
+      "name": "Cannot fire in melee",
+      "trigger": "action/constraint",
+      "delivery": "self/weapon",
+      "effects": [
+        "modification",
+        "restriction"
+      ],
+      "status": "partial",
+      "notes": "Timing or eligibility metadata, not independently acting effects."
+    },
+    {
+      "name": "Dodge",
+      "trigger": "reaction",
+      "delivery": "self",
+      "effects": [
+        "protection: negate on opposed success"
+      ],
+      "status": "implemented legacy",
+      "notes": ""
+    },
+    {
+      "name": "Parry",
+      "trigger": "reaction",
+      "delivery": "self",
+      "effects": [
+        "protection: negate on opposed success"
+      ],
+      "status": "implemented legacy",
+      "notes": ""
+    },
+    {
+      "name": "Block",
+      "trigger": "reaction",
+      "delivery": "self",
+      "effects": [
+        "protection: halve on opposed success"
+      ],
+      "status": "implemented legacy",
+      "notes": ""
+    },
+    {
+      "name": "Counter",
+      "trigger": "reaction/extra action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "action permission"
+      ],
+      "status": "partial",
+      "notes": "Separate independent capacity; Cleave target selection pending."
+    },
+    {
+      "name": "Overwatch",
+      "trigger": "reaction/extra action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "action permission"
+      ],
+      "status": "partial",
+      "notes": "Separate independent capacity; Cleave target selection pending."
+    },
+    {
+      "name": "Opportunity attack",
+      "trigger": "reaction/extra action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "action permission"
+      ],
+      "status": "partial",
+      "notes": "Separate independent capacity; Cleave target selection pending."
+    },
+    {
+      "name": "Extra Attack",
+      "trigger": "reaction/extra action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "action permission"
+      ],
+      "status": "partial",
+      "notes": "Separate independent capacity; Cleave target selection pending."
+    },
+    {
+      "name": "Cleave",
+      "trigger": "reaction/extra action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "action permission"
+      ],
+      "status": "partial",
+      "notes": "Separate independent capacity; Cleave target selection pending."
+    },
+    {
+      "name": "Extra Reaction",
+      "trigger": "permission",
+      "delivery": "self",
+      "effects": [
+        "modification: action/reaction allowance"
+      ],
+      "status": "partial",
+      "notes": ""
+    },
+    {
+      "name": "Extra Action",
+      "trigger": "permission",
+      "delivery": "self",
+      "effects": [
+        "modification: action/reaction allowance"
+      ],
+      "status": "partial",
+      "notes": ""
+    },
+    {
+      "name": "Piercing",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "modification: effective defense",
+        "targeting"
+      ],
+      "status": "partial",
+      "notes": "Piercing implemented; structural Breach formula pending."
+    },
+    {
+      "name": "Breach",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "modification: effective defense",
+        "targeting"
+      ],
+      "status": "partial",
+      "notes": "Piercing implemented; structural Breach formula pending."
+    },
+    {
+      "name": "Heavy Breach",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "modification: effective defense",
+        "targeting"
+      ],
+      "status": "partial",
+      "notes": "Piercing implemented; structural Breach formula pending."
+    },
+    {
+      "name": "Suppression",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "modification",
+        "optional damage"
+      ],
+      "status": "partial",
+      "notes": "Suppression legacy; resource effects only when resource exists; specific disruption pending."
+    },
+    {
+      "name": "Disruption",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "modification",
+        "optional damage"
+      ],
+      "status": "partial",
+      "notes": "Suppression legacy; resource effects only when resource exists; specific disruption pending."
+    },
+    {
+      "name": "Ability lock",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "modification",
+        "optional damage"
+      ],
+      "status": "partial",
+      "notes": "Suppression legacy; resource effects only when resource exists; specific disruption pending."
+    },
+    {
+      "name": "Mana Burn",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "modification",
+        "optional damage"
+      ],
+      "status": "partial",
+      "notes": "Suppression legacy; resource effects only when resource exists; specific disruption pending."
+    },
+    {
+      "name": "64 Palms",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "modification",
+        "optional damage"
+      ],
+      "status": "partial",
+      "notes": "Suppression legacy; resource effects only when resource exists; specific disruption pending."
+    },
+    {
+      "name": "Akuryo Taisan",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "modification",
+        "optional damage"
+      ],
+      "status": "partial",
+      "notes": "Suppression legacy; resource effects only when resource exists; specific disruption pending."
+    },
+    {
+      "name": "Gentle Fist",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "modification",
+        "optional damage"
+      ],
+      "status": "partial",
+      "notes": "Suppression legacy; resource effects only when resource exists; specific disruption pending."
+    },
+    {
+      "name": "Anti-Regeneration",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "removal",
+        "modification"
+      ],
+      "status": "pending",
+      "notes": "Assimilation requires control/ownership transition; not a generic damaging attack."
+    },
+    {
+      "name": "Purification",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "removal",
+        "modification"
+      ],
+      "status": "pending",
+      "notes": "Assimilation requires control/ownership transition; not a generic damaging attack."
+    },
+    {
+      "name": "Stun",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "removal",
+        "modification"
+      ],
+      "status": "pending",
+      "notes": "Assimilation requires control/ownership transition; not a generic damaging attack."
+    },
+    {
+      "name": "Assimilation",
+      "trigger": "on hit",
+      "delivery": "target",
+      "effects": [
+        "restriction",
+        "removal",
+        "modification"
+      ],
+      "status": "pending",
+      "notes": "Assimilation requires control/ownership transition; not a generic damaging attack."
+    },
+    {
+      "name": "Recover",
+      "trigger": "action/passive/on damage",
+      "delivery": "self/allies",
+      "effects": [
+        "recovery",
+        "optional damage",
+        "optional area"
+      ],
+      "status": "partial",
+      "notes": "Fixed healing implemented; proportional recovery/area pending battle integration."
+    },
+    {
+      "name": "Active healing",
+      "trigger": "action/passive/on damage",
+      "delivery": "self/allies",
+      "effects": [
+        "recovery",
+        "optional damage",
+        "optional area"
+      ],
+      "status": "partial",
+      "notes": "Fixed healing implemented; proportional recovery/area pending battle integration."
+    },
+    {
+      "name": "Regeneration",
+      "trigger": "action/passive/on damage",
+      "delivery": "self/allies",
+      "effects": [
+        "recovery",
+        "optional damage",
+        "optional area"
+      ],
+      "status": "partial",
+      "notes": "Fixed healing implemented; proportional recovery/area pending battle integration."
+    },
+    {
+      "name": "Life leech",
+      "trigger": "action/passive/on damage",
+      "delivery": "self/allies",
+      "effects": [
+        "recovery",
+        "optional damage",
+        "optional area"
+      ],
+      "status": "partial",
+      "notes": "Fixed healing implemented; proportional recovery/area pending battle integration."
+    },
+    {
+      "name": "Soul Reaver",
+      "trigger": "action/passive/on damage",
+      "delivery": "self/allies",
+      "effects": [
+        "recovery",
+        "optional damage",
+        "optional area"
+      ],
+      "status": "partial",
+      "notes": "Fixed healing implemented; proportional recovery/area pending battle integration."
+    },
+    {
+      "name": "Death Nova",
+      "trigger": "action/passive/on damage",
+      "delivery": "self/allies",
+      "effects": [
+        "recovery",
+        "optional damage",
+        "optional area"
+      ],
+      "status": "partial",
+      "notes": "Fixed healing implemented; proportional recovery/area pending battle integration."
+    },
+    {
+      "name": "Substitution",
+      "trigger": "reaction",
+      "delivery": "self/dummy",
+      "effects": [
+        "dodge trigger",
+        "movement",
+        "teleport path",
+        "creation: free damage dummy",
+        "redirection"
+      ],
+      "status": "partial",
+      "notes": "New free dummy version tested in isolated resolver; old prepared-decoy engine not migrated."
+    },
+    {
+      "name": "Warp Replacement",
+      "trigger": "reaction",
+      "delivery": "self/dummy",
+      "effects": [
+        "dodge trigger",
+        "movement",
+        "teleport path",
+        "creation: free damage dummy",
+        "redirection"
+      ],
+      "status": "partial",
+      "notes": "New free dummy version tested in isolated resolver; old prepared-decoy engine not migrated."
+    },
+    {
+      "name": "Blink",
+      "trigger": "reaction",
+      "delivery": "self/other",
+      "effects": [
+        "protection",
+        "optional movement",
+        "optional redirection",
+        "optional dummy"
+      ],
+      "status": "pending",
+      "notes": "Components selected per profile; no default free extra reaction."
+    },
+    {
+      "name": "Evasive maneuver",
+      "trigger": "reaction",
+      "delivery": "self/other",
+      "effects": [
+        "protection",
+        "optional movement",
+        "optional redirection",
+        "optional dummy"
+      ],
+      "status": "pending",
+      "notes": "Components selected per profile; no default free extra reaction."
+    },
+    {
+      "name": "Bodyguard",
+      "trigger": "reaction",
+      "delivery": "self/other",
+      "effects": [
+        "protection",
+        "optional movement",
+        "optional redirection",
+        "optional dummy"
+      ],
+      "status": "pending",
+      "notes": "Components selected per profile; no default free extra reaction."
+    },
+    {
+      "name": "Spatial exchange",
+      "trigger": "reaction",
+      "delivery": "self/other",
+      "effects": [
+        "protection",
+        "optional movement",
+        "optional redirection",
+        "optional dummy"
+      ],
+      "status": "pending",
+      "notes": "Components selected per profile; no default free extra reaction."
+    },
+    {
+      "name": "Illusionary defense",
+      "trigger": "reaction",
+      "delivery": "self/other",
+      "effects": [
+        "protection",
+        "optional movement",
+        "optional redirection",
+        "optional dummy"
+      ],
+      "status": "pending",
+      "notes": "Components selected per profile; no default free extra reaction."
+    },
+    {
+      "name": "Reflective barrier",
+      "trigger": "reaction",
+      "delivery": "self/other",
+      "effects": [
+        "protection",
+        "optional movement",
+        "optional redirection",
+        "optional dummy"
+      ],
+      "status": "pending",
+      "notes": "Components selected per profile; no default free extra reaction."
+    },
+    {
+      "name": "Knockback",
+      "trigger": "action/on hit",
+      "delivery": "target",
+      "effects": [
+        "movement: forced",
+        "optional damage"
+      ],
+      "status": "pending",
+      "notes": "Rasengan/Body Slam damage exists in profiles, displacement pending."
+    },
+    {
+      "name": "Pull",
+      "trigger": "action/on hit",
+      "delivery": "target",
+      "effects": [
+        "movement: forced",
+        "optional damage"
+      ],
+      "status": "pending",
+      "notes": "Rasengan/Body Slam damage exists in profiles, displacement pending."
+    },
+    {
+      "name": "Launch",
+      "trigger": "action/on hit",
+      "delivery": "target",
+      "effects": [
+        "movement: forced",
+        "optional damage"
+      ],
+      "status": "pending",
+      "notes": "Rasengan/Body Slam damage exists in profiles, displacement pending."
+    },
+    {
+      "name": "Displacement",
+      "trigger": "action/on hit",
+      "delivery": "target",
+      "effects": [
+        "movement: forced",
+        "optional damage"
+      ],
+      "status": "pending",
+      "notes": "Rasengan/Body Slam damage exists in profiles, displacement pending."
+    },
+    {
+      "name": "Telekinesis",
+      "trigger": "action/on hit",
+      "delivery": "target",
+      "effects": [
+        "movement: forced",
+        "optional damage"
+      ],
+      "status": "pending",
+      "notes": "Rasengan/Body Slam damage exists in profiles, displacement pending."
+    },
+    {
+      "name": "Rasengan",
+      "trigger": "action/on hit",
+      "delivery": "target",
+      "effects": [
+        "movement: forced",
+        "optional damage"
+      ],
+      "status": "pending",
+      "notes": "Rasengan/Body Slam damage exists in profiles, displacement pending."
+    },
+    {
+      "name": "Body Slam",
+      "trigger": "action/on hit",
+      "delivery": "target",
+      "effects": [
+        "movement: forced",
+        "optional damage"
+      ],
+      "status": "pending",
+      "notes": "Rasengan/Body Slam damage exists in profiles, displacement pending."
+    },
+    {
+      "name": "Area attack",
+      "trigger": "action",
+      "delivery": "area",
+      "effects": [
+        "damage",
+        "optional movement"
+      ],
+      "status": "pending",
+      "notes": "Area delivery, not a separate damage effect; Dragon descent also uses flight movement."
+    },
+    {
+      "name": "Sweeping",
+      "trigger": "action",
+      "delivery": "area",
+      "effects": [
+        "damage",
+        "optional movement"
+      ],
+      "status": "pending",
+      "notes": "Area delivery, not a separate damage effect; Dragon descent also uses flight movement."
+    },
+    {
+      "name": "Fireball",
+      "trigger": "action",
+      "delivery": "area",
+      "effects": [
+        "damage",
+        "optional movement"
+      ],
+      "status": "pending",
+      "notes": "Area delivery, not a separate damage effect; Dragon descent also uses flight movement."
+    },
+    {
+      "name": "Rasenshuriken",
+      "trigger": "action",
+      "delivery": "area",
+      "effects": [
+        "damage",
+        "optional movement"
+      ],
+      "status": "pending",
+      "notes": "Area delivery, not a separate damage effect; Dragon descent also uses flight movement."
+    },
+    {
+      "name": "Fire Soul",
+      "trigger": "action",
+      "delivery": "area",
+      "effects": [
+        "damage",
+        "optional movement"
+      ],
+      "status": "pending",
+      "notes": "Area delivery, not a separate damage effect; Dragon descent also uses flight movement."
+    },
+    {
+      "name": "Battle cannon area",
+      "trigger": "action",
+      "delivery": "area",
+      "effects": [
+        "damage",
+        "optional movement"
+      ],
+      "status": "pending",
+      "notes": "Area delivery, not a separate damage effect; Dragon descent also uses flight movement."
+    },
+    {
+      "name": "Dragon\u2019s Descent",
+      "trigger": "action",
+      "delivery": "area",
+      "effects": [
+        "damage",
+        "optional movement"
+      ],
+      "status": "pending",
+      "notes": "Area delivery, not a separate damage effect; Dragon descent also uses flight movement."
+    },
+    {
+      "name": "Poison",
+      "trigger": "on hit/recurring",
+      "delivery": "target",
+      "effects": [
+        "damage",
+        "duration"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Burning",
+      "trigger": "on hit/recurring",
+      "delivery": "target",
+      "effects": [
+        "damage",
+        "duration"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Amaterasu",
+      "trigger": "on hit/recurring",
+      "delivery": "target",
+      "effects": [
+        "damage",
+        "duration"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Persistent damage",
+      "trigger": "on hit/recurring",
+      "delivery": "target",
+      "effects": [
+        "damage",
+        "duration"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Concealment",
+      "trigger": "action/passive",
+      "delivery": "area/target",
+      "effects": [
+        "perception",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": "Legacy genjutsu is damage/suppression placeholder only."
+    },
+    {
+      "name": "Shabon Spray",
+      "trigger": "action/passive",
+      "delivery": "area/target",
+      "effects": [
+        "perception",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": "Legacy genjutsu is damage/suppression placeholder only."
+    },
+    {
+      "name": "Genjutsu",
+      "trigger": "action/passive",
+      "delivery": "area/target",
+      "effects": [
+        "perception",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": "Legacy genjutsu is damage/suppression placeholder only."
+    },
+    {
+      "name": "Byakugan",
+      "trigger": "action/passive",
+      "delivery": "area/target",
+      "effects": [
+        "perception",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": "Legacy genjutsu is damage/suppression placeholder only."
+    },
+    {
+      "name": "Illusion",
+      "trigger": "action/passive",
+      "delivery": "area/target",
+      "effects": [
+        "perception",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": "Legacy genjutsu is damage/suppression placeholder only."
+    },
+    {
+      "name": "Enhanced perception",
+      "trigger": "action/passive",
+      "delivery": "area/target",
+      "effects": [
+        "perception",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": "Legacy genjutsu is damage/suppression placeholder only."
+    },
+    {
+      "name": "Shadow Clone",
+      "trigger": "action",
+      "delivery": "placement",
+      "effects": [
+        "creation: functional entity"
+      ],
+      "status": "pending",
+      "notes": "Independent capacity and recursion limits required."
+    },
+    {
+      "name": "Shadow clones",
+      "trigger": "action",
+      "delivery": "placement",
+      "effects": [
+        "creation: functional entity"
+      ],
+      "status": "pending",
+      "notes": "Independent capacity and recursion limits required."
+    },
+    {
+      "name": "Clones",
+      "trigger": "action",
+      "delivery": "placement",
+      "effects": [
+        "creation: functional entity"
+      ],
+      "status": "pending",
+      "notes": "Independent capacity and recursion limits required."
+    },
+    {
+      "name": "Phantom Legion",
+      "trigger": "action",
+      "delivery": "placement",
+      "effects": [
+        "creation: functional entity"
+      ],
+      "status": "pending",
+      "notes": "Independent capacity and recursion limits required."
+    },
+    {
+      "name": "Summon",
+      "trigger": "action",
+      "delivery": "placement",
+      "effects": [
+        "creation: functional entity"
+      ],
+      "status": "pending",
+      "notes": "Independent capacity and recursion limits required."
+    },
+    {
+      "name": "Duplication",
+      "trigger": "action",
+      "delivery": "placement",
+      "effects": [
+        "creation: functional entity"
+      ],
+      "status": "pending",
+      "notes": "Independent capacity and recursion limits required."
+    },
+    {
+      "name": "Damage dummy",
+      "trigger": "reaction/action",
+      "delivery": "placement",
+      "effects": [
+        "creation: nonacting damage recipient"
+      ],
+      "status": "partial",
+      "notes": "Free only inside bounded substitution; independent decoys need separate profile."
+    },
+    {
+      "name": "Decoy",
+      "trigger": "reaction/action",
+      "delivery": "placement",
+      "effects": [
+        "creation: nonacting damage recipient"
+      ],
+      "status": "partial",
+      "notes": "Free only inside bounded substitution; independent decoys need separate profile."
+    },
+    {
+      "name": "Transformation",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Alternate profile",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Naruto surge",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Chakra surge",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Metamorphosis",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Partial awakening",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Awakened Clare",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Eight Gates",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Sage Mode",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Curse Mark",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Susanoo",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Tailed Beast transformation",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Sharingan activation",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Draconic Awakening",
+      "trigger": "conditional/action",
+      "delivery": "self",
+      "effects": [
+        "modification: fixed profile",
+        "optional recovery",
+        "optional creation"
+      ],
+      "status": "pending",
+      "notes": "No repeated free HP; no independently deployed alternate state."
+    },
+    {
+      "name": "Adaptation",
+      "trigger": "conditional/action/reaction",
+      "delivery": "self/area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Conditional defense capped; no immunity to eligible natural-six attacks."
+    },
+    {
+      "name": "Borg adaptation",
+      "trigger": "conditional/action/reaction",
+      "delivery": "self/area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Conditional defense capped; no immunity to eligible natural-six attacks."
+    },
+    {
+      "name": "Electric resistance",
+      "trigger": "conditional/action/reaction",
+      "delivery": "self/area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Conditional defense capped; no immunity to eligible natural-six attacks."
+    },
+    {
+      "name": "Conditional resistance",
+      "trigger": "conditional/action/reaction",
+      "delivery": "self/area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Conditional defense capped; no immunity to eligible natural-six attacks."
+    },
+    {
+      "name": "Retune",
+      "trigger": "conditional/action/reaction",
+      "delivery": "self/area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Conditional defense capped; no immunity to eligible natural-six attacks."
+    },
+    {
+      "name": "Defend toggle",
+      "trigger": "conditional/action/reaction",
+      "delivery": "self/area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Conditional defense capped; no immunity to eligible natural-six attacks."
+    },
+    {
+      "name": "Defend",
+      "trigger": "conditional/action/reaction",
+      "delivery": "self/area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Conditional defense capped; no immunity to eligible natural-six attacks."
+    },
+    {
+      "name": "Rotation",
+      "trigger": "conditional/action/reaction",
+      "delivery": "self/area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Conditional defense capped; no immunity to eligible natural-six attacks."
+    },
+    {
+      "name": "Protective aura",
+      "trigger": "conditional/action/reaction",
+      "delivery": "self/area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Conditional defense capped; no immunity to eligible natural-six attacks."
+    },
+    {
+      "name": "Death Coil",
+      "trigger": "action",
+      "delivery": "target/range",
+      "effects": [
+        "alternative: damage living OR recovery undead"
+      ],
+      "status": "pending",
+      "notes": "Warcraft III variant; generic damage+area+proportional recovery is a different valid build."
+    },
+    {
+      "name": "Death Pact",
+      "trigger": "action",
+      "delivery": "ally/self",
+      "effects": [
+        "damage or sacrifice ally",
+        "recovery self"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Unholy Aura",
+      "trigger": "passive",
+      "delivery": "aura",
+      "effects": [
+        "modification",
+        "optional recovery"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Passive support",
+      "trigger": "passive",
+      "delivery": "aura",
+      "effects": [
+        "modification",
+        "optional recovery"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Quick Sword",
+      "trigger": "extra action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "action permission"
+      ],
+      "status": "pending",
+      "notes": "Price independently; not discounted by action maximum."
+    },
+    {
+      "name": "Weapon-specific Extra Attack",
+      "trigger": "extra action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "action permission"
+      ],
+      "status": "pending",
+      "notes": "Price independently; not discounted by action maximum."
+    },
+    {
+      "name": "Independent weapon operation",
+      "trigger": "extra action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "action permission"
+      ],
+      "status": "pending",
+      "notes": "Price independently; not discounted by action maximum."
+    },
+    {
+      "name": "Independent weapons",
+      "trigger": "extra action",
+      "delivery": "weapon",
+      "effects": [
+        "damage",
+        "action permission"
+      ],
+      "status": "pending",
+      "notes": "Price independently; not discounted by action maximum."
+    },
+    {
+      "name": "Deployment teleport",
+      "trigger": "scenario trigger",
+      "delivery": "deployment",
+      "effects": [
+        "creation/deployment",
+        "movement"
+      ],
+      "status": "pending",
+      "notes": "Existing reserve must be paid; not a free summoned unit."
+    },
+    {
+      "name": "Terminator teleport",
+      "trigger": "scenario trigger",
+      "delivery": "deployment",
+      "effects": [
+        "creation/deployment",
+        "movement"
+      ],
+      "status": "pending",
+      "notes": "Existing reserve must be paid; not a free summoned unit."
+    },
+    {
+      "name": "Last Signal",
+      "trigger": "scenario trigger",
+      "delivery": "deployment",
+      "effects": [
+        "creation/deployment",
+        "movement"
+      ],
+      "status": "pending",
+      "notes": "Existing reserve must be paid; not a free summoned unit."
+    },
+    {
+      "name": "Hidden Reserve",
+      "trigger": "scenario trigger",
+      "delivery": "deployment",
+      "effects": [
+        "creation/deployment",
+        "movement"
+      ],
+      "status": "pending",
+      "notes": "Existing reserve must be paid; not a free summoned unit."
+    },
+    {
+      "name": "Ascension",
+      "trigger": "conditional",
+      "delivery": "self/area",
+      "effects": [
+        "modification",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Last Stand",
+      "trigger": "conditional",
+      "delivery": "self/area",
+      "effects": [
+        "modification",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Concentrated Assault",
+      "trigger": "conditional",
+      "delivery": "self/area",
+      "effects": [
+        "modification",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Prepared Position",
+      "trigger": "conditional",
+      "delivery": "self/area",
+      "effects": [
+        "modification",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Phantom burst fatigue",
+      "trigger": "conditional",
+      "delivery": "self/area",
+      "effects": [
+        "modification",
+        "optional restriction"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Interact",
+      "trigger": "action",
+      "delivery": "object",
+      "effects": [
+        "modification",
+        "movement",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Explicit scenario-defined result; no implicit control of units."
+    },
+    {
+      "name": "Aircraft control",
+      "trigger": "action",
+      "delivery": "object",
+      "effects": [
+        "modification",
+        "movement",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Explicit scenario-defined result; no implicit control of units."
+    },
+    {
+      "name": "Environmental interaction",
+      "trigger": "action",
+      "delivery": "object",
+      "effects": [
+        "modification",
+        "movement",
+        "restriction"
+      ],
+      "status": "pending",
+      "notes": "Explicit scenario-defined result; no implicit control of units."
+    },
+    {
+      "name": "Chidori",
+      "trigger": "action",
+      "delivery": "melee",
+      "effects": [
+        "damage",
+        "modification: piercing"
+      ],
+      "status": "partial",
+      "notes": ""
+    },
+    {
+      "name": "Primary Lotus",
+      "trigger": "action",
+      "delivery": "melee",
+      "effects": [
+        "damage",
+        "forced movement",
+        "self damage"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Shinra Tensei",
+      "trigger": "action",
+      "delivery": "area",
+      "effects": [
+        "forced movement",
+        "recharge"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Flying Thunder God",
+      "trigger": "action",
+      "delivery": "marked target",
+      "effects": [
+        "movement",
+        "teleport",
+        "targeting restriction"
+      ],
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "name": "Mental targeting",
+      "trigger": "delivery",
+      "delivery": "target",
+      "effects": [
+        "targeting: Resolve instead of DEF"
+      ],
+      "status": "implemented legacy",
+      "notes": ""
+    },
+    {
+      "name": "Cover",
+      "trigger": "environment",
+      "delivery": "area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction",
+        "damage"
+      ],
+      "status": "partial",
+      "notes": ""
+    },
+    {
+      "name": "Elevation",
+      "trigger": "environment",
+      "delivery": "area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction",
+        "damage"
+      ],
+      "status": "partial",
+      "notes": ""
+    },
+    {
+      "name": "Destructible terrain",
+      "trigger": "environment",
+      "delivery": "area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction",
+        "damage"
+      ],
+      "status": "partial",
+      "notes": ""
+    },
+    {
+      "name": "Difficult terrain",
+      "trigger": "environment",
+      "delivery": "area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction",
+        "damage"
+      ],
+      "status": "partial",
+      "notes": ""
+    },
+    {
+      "name": "Hazardous terrain",
+      "trigger": "environment",
+      "delivery": "area",
+      "effects": [
+        "protection",
+        "modification",
+        "restriction",
+        "damage"
+      ],
+      "status": "partial",
+      "notes": ""
+    }
+  ],
+  "instances": [
+    {
+      "profile": "Cadian",
+      "source": "canonical",
+      "name": "lasgun",
+      "trigger": "action",
+      "range": 24,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Cadian",
+      "source": "canonical",
+      "name": "bayonet",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 0,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Intercessor",
+      "source": "canonical",
+      "name": "bolt rifle",
+      "trigger": "action",
+      "range": 24,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Intercessor",
+      "source": "canonical",
+      "name": "bolt pistol",
+      "trigger": "action",
+      "range": 12,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Intercessor",
+      "source": "canonical",
+      "name": "knife",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Intercessor",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Intercessor",
+      "source": "canonical",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Intercessor",
+      "source": "canonical",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Terminator",
+      "source": "canonical",
+      "name": "storm bolter",
+      "trigger": "action",
+      "range": 24,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Terminator",
+      "source": "canonical",
+      "name": "power fist",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 5,
+          "multiplier": 2
+        },
+        {
+          "type": "modification",
+          "piercing": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Terminator",
+      "source": "canonical",
+      "name": "block",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Terminator",
+      "source": "canonical",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Terminator",
+      "source": "canonical",
+      "name": "weapon-specific Extra Attack",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "action permission",
+        "damage"
+      ]
+    },
+    {
+      "profile": "Terminator",
+      "source": "canonical",
+      "name": "deployment teleport",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "movement",
+        "teleport path",
+        "reserve deployment"
+      ]
+    },
+    {
+      "profile": "Leman Russ",
+      "source": "canonical",
+      "name": "battle cannon",
+      "trigger": "action",
+      "range": 36,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 5,
+          "multiplier": 3
+        }
+      ],
+      "uses": null,
+      "single": true
+    },
+    {
+      "profile": "Leman Russ",
+      "source": "canonical",
+      "name": "heavy bolter",
+      "trigger": "action",
+      "range": 24,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 2
+        },
+        {
+          "type": "restriction",
+          "kind": "suppression"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Leman Russ",
+      "source": "canonical",
+      "name": "area",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "area delivery"
+      ]
+    },
+    {
+      "profile": "Leman Russ",
+      "source": "canonical",
+      "name": "independent weapons",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "action permission",
+        "damage"
+      ]
+    },
+    {
+      "profile": "Zaku II",
+      "source": "canonical",
+      "name": "machine gun",
+      "trigger": "action",
+      "range": 36,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 2
+        },
+        {
+          "type": "restriction",
+          "kind": "suppression"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Zaku II",
+      "source": "canonical",
+      "name": "heat hawk",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 3
+        },
+        {
+          "type": "modification",
+          "piercing": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Zaku II",
+      "source": "canonical",
+      "name": "jump",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "Zaku II",
+      "source": "canonical",
+      "name": "block",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Zaku II",
+      "source": "canonical",
+      "name": "space propulsion",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "movement",
+        "environmental eligibility"
+      ]
+    },
+    {
+      "profile": "RX-78-2 early",
+      "source": "canonical",
+      "name": "beam saber",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 6,
+          "multiplier": 4
+        },
+        {
+          "type": "modification",
+          "piercing": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "RX-78-2 early",
+      "source": "canonical",
+      "name": "vulcans",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 2
+        },
+        {
+          "type": "restriction",
+          "kind": "suppression"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "RX-78-2 early",
+      "source": "canonical",
+      "name": "jump",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "RX-78-2 later",
+      "source": "canonical",
+      "name": "beam saber",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 5,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 6,
+          "multiplier": 4
+        },
+        {
+          "type": "modification",
+          "piercing": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "RX-78-2 later",
+      "source": "canonical",
+      "name": "vulcans",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 2
+        },
+        {
+          "type": "restriction",
+          "kind": "suppression"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "RX-78-2 later",
+      "source": "canonical",
+      "name": "beam rifle",
+      "trigger": "action",
+      "range": 36,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 6,
+          "multiplier": 4
+        },
+        {
+          "type": "modification",
+          "piercing": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "RX-78-2 later",
+      "source": "canonical",
+      "name": "jump",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "RX-78-2 later",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "RX-78-2 later",
+      "source": "canonical",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Naruto finals",
+      "source": "canonical",
+      "name": "taijutsu",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Naruto finals",
+      "source": "canonical",
+      "name": "kunai",
+      "trigger": "action",
+      "range": 12,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Naruto finals",
+      "source": "canonical",
+      "name": "sub",
+      "trigger": "reaction",
+      "effects": [
+        "dodge trigger",
+        "movement",
+        "teleport path",
+        "free damage dummy",
+        "redirection"
+      ],
+      "value": 1
+    },
+    {
+      "profile": "Naruto finals",
+      "source": "canonical",
+      "name": "jump",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "Naruto finals",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Naruto finals",
+      "source": "canonical",
+      "name": "clones",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "creation: functional entity"
+      ]
+    },
+    {
+      "profile": "Naruto finals",
+      "source": "canonical",
+      "name": "surge trigger",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "conditional modification"
+      ]
+    },
+    {
+      "profile": "Neji finals",
+      "source": "canonical",
+      "name": "Gentle Fist",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        },
+        {
+          "type": "modification",
+          "piercing": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Neji finals",
+      "source": "canonical",
+      "name": "64 Palms",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 5,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": true
+    },
+    {
+      "profile": "Neji finals",
+      "source": "canonical",
+      "name": "jump",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "Neji finals",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Neji finals",
+      "source": "canonical",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "protection"
+    },
+    {
+      "profile": "Neji finals",
+      "source": "canonical",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Neji finals",
+      "source": "canonical",
+      "name": "ability lock",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "restriction"
+      ]
+    },
+    {
+      "profile": "Neji finals",
+      "source": "canonical",
+      "name": "Rotation",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "protection",
+        "area delivery"
+      ]
+    },
+    {
+      "profile": "Neji finals",
+      "source": "canonical",
+      "name": "Byakugan",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "perception"
+      ]
+    },
+    {
+      "profile": "Naruto surge",
+      "source": "canonical",
+      "name": "taijutsu",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Naruto surge",
+      "source": "canonical",
+      "name": "jump",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "Naruto surge",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Naruto surge",
+      "source": "canonical",
+      "name": "alternate form only; no separate deployment",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "modification",
+        "deployment restriction"
+      ]
+    },
+    {
+      "profile": "Starfleet security",
+      "source": "canonical",
+      "name": "phaser",
+      "trigger": "action",
+      "range": 24,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Starfleet security",
+      "source": "canonical",
+      "name": "unarmed",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 0,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Starfleet security",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Starfleet security",
+      "source": "canonical",
+      "name": "stun",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "restriction"
+      ]
+    },
+    {
+      "profile": "Starfleet security",
+      "source": "canonical",
+      "name": "retune",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "modification: signature"
+      ]
+    },
+    {
+      "profile": "Worf TNG",
+      "source": "canonical",
+      "name": "phaser",
+      "trigger": "action",
+      "range": 24,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Worf TNG",
+      "source": "canonical",
+      "name": "unarmed",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Worf TNG",
+      "source": "canonical",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Worf TNG",
+      "source": "canonical",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Worf TNG",
+      "source": "canonical",
+      "name": "stun",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "restriction"
+      ]
+    },
+    {
+      "profile": "Worf TNG",
+      "source": "canonical",
+      "name": "retune",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "modification: signature"
+      ]
+    },
+    {
+      "profile": "Borg initial",
+      "source": "canonical",
+      "name": "grapple",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Borg initial",
+      "source": "canonical",
+      "name": "adaptation",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "conditional protection"
+      ]
+    },
+    {
+      "profile": "Borg initial",
+      "source": "canonical",
+      "name": "assimilation",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "restriction",
+        "ownership change"
+      ]
+    },
+    {
+      "profile": "Borg adapted",
+      "source": "canonical",
+      "name": "grapple",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Borg adapted",
+      "source": "canonical",
+      "name": "conditional DEF 5 vs learned signature; not active",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "conditional modification"
+      ]
+    },
+    {
+      "profile": "Footman",
+      "source": "canonical",
+      "name": "sword",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Footman",
+      "source": "canonical",
+      "name": "block",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Footman",
+      "source": "canonical",
+      "name": "Defend toggle",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "protection",
+        "movement restriction"
+      ]
+    },
+    {
+      "profile": "Grunt",
+      "source": "canonical",
+      "name": "axe",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Grunt",
+      "source": "canonical",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Knight",
+      "source": "canonical",
+      "name": "sword",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Knight",
+      "source": "canonical",
+      "name": "block",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Arthas pre-merger",
+      "source": "canonical",
+      "name": "Frostmourne",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 5,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 5,
+          "multiplier": 2
+        },
+        {
+          "type": "modification",
+          "piercing": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Arthas pre-merger",
+      "source": "canonical",
+      "name": "Death Coil",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Arthas pre-merger",
+      "source": "canonical",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Arthas pre-merger",
+      "source": "canonical",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Arthas pre-merger",
+      "source": "canonical",
+      "name": "Death Coil target polarity",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "alternative damage or recovery",
+        "target predicate"
+      ]
+    },
+    {
+      "profile": "Arthas pre-merger",
+      "source": "canonical",
+      "name": "aura",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "area modification"
+      ]
+    },
+    {
+      "profile": "Arthas pre-merger",
+      "source": "canonical",
+      "name": "Death Pact",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "sacrifice",
+        "recovery"
+      ]
+    },
+    {
+      "profile": "Arthas pre-merger",
+      "source": "canonical",
+      "name": "finale spell availability",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "verification only"
+      ]
+    },
+    {
+      "profile": "Illidan finale",
+      "source": "canonical",
+      "name": "warglaives",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 5,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Illidan finale",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "protection"
+    },
+    {
+      "profile": "Illidan finale",
+      "source": "canonical",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Illidan finale",
+      "source": "canonical",
+      "name": "extra",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Illidan finale",
+      "source": "canonical",
+      "name": "Mana Burn",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "restriction",
+        "resource modification"
+      ]
+    },
+    {
+      "profile": "Illidan finale",
+      "source": "canonical",
+      "name": "Metamorphosis",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "conditional modification"
+      ]
+    },
+    {
+      "profile": "Illidan finale",
+      "source": "canonical",
+      "name": "finale spell availability",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "verification only"
+      ]
+    },
+    {
+      "profile": "Moon early",
+      "source": "canonical",
+      "name": "Tiara",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Moon early",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Mercury early",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Mercury early",
+      "source": "canonical",
+      "name": "Shabon Spray; utility only, no damage",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "area perception"
+      ]
+    },
+    {
+      "profile": "Mars early",
+      "source": "canonical",
+      "name": "Fire Soul",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Mars early",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Mars early",
+      "source": "canonical",
+      "name": "area",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "area delivery"
+      ]
+    },
+    {
+      "profile": "Mars early",
+      "source": "canonical",
+      "name": "Akuryo Taisan",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "restriction",
+        "removal"
+      ]
+    },
+    {
+      "profile": "Jadeite",
+      "source": "canonical",
+      "name": "energy attack",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Jadeite",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Jadeite",
+      "source": "canonical",
+      "name": "aircraft control",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "environmental movement",
+        "object control"
+      ]
+    },
+    {
+      "profile": "Jadeite",
+      "source": "canonical",
+      "name": "scene loadout verification",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "verification only"
+      ]
+    },
+    {
+      "profile": "Yoma ordinary",
+      "source": "canonical",
+      "name": "claws",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Yoma ordinary",
+      "source": "canonical",
+      "name": "regen",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "recovery"
+    },
+    {
+      "profile": "Clare Pieta",
+      "source": "canonical",
+      "name": "sword",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Clare Pieta",
+      "source": "canonical",
+      "name": "Quick Sword",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Clare Pieta",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Clare Pieta",
+      "source": "canonical",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Clare Pieta",
+      "source": "canonical",
+      "name": "regen",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "recovery"
+    },
+    {
+      "profile": "Clare Pieta",
+      "source": "canonical",
+      "name": "weapon-specific extra attack",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "action permission",
+        "damage"
+      ]
+    },
+    {
+      "profile": "Clare Pieta",
+      "source": "canonical",
+      "name": "partial awakening",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "conditional modification"
+      ]
+    },
+    {
+      "profile": "Miria Pieta",
+      "source": "canonical",
+      "name": "sword",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Miria Pieta",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "protection"
+    },
+    {
+      "profile": "Miria Pieta",
+      "source": "canonical",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Miria Pieta",
+      "source": "canonical",
+      "name": "regen",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "recovery"
+    },
+    {
+      "profile": "Miria Pieta",
+      "source": "canonical",
+      "name": "Phantom burst fatigue",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "movement modification",
+        "delayed restriction"
+      ]
+    },
+    {
+      "profile": "Rigaldo",
+      "source": "canonical",
+      "name": "claws",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 5,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 5,
+          "multiplier": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Rigaldo",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "protection"
+    },
+    {
+      "profile": "Rigaldo",
+      "source": "canonical",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Rigaldo",
+      "source": "canonical",
+      "name": "extra",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Rigaldo",
+      "source": "canonical",
+      "name": "regen",
+      "trigger": "see component catalogue",
+      "value": 6,
+      "effects": "recovery"
+    },
+    {
+      "profile": "Clare partial",
+      "source": "canonical",
+      "name": "sword",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 5,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 5,
+          "multiplier": 2
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Clare partial",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "protection"
+    },
+    {
+      "profile": "Clare partial",
+      "source": "canonical",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Clare partial",
+      "source": "canonical",
+      "name": "regen",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "recovery"
+    },
+    {
+      "profile": "Clare partial",
+      "source": "canonical",
+      "name": "alternate form only; no separate deployment",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "modification",
+        "deployment restriction"
+      ]
+    },
+    {
+      "profile": "Pikachu first",
+      "source": "canonical",
+      "name": "Thunder Shock",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Pikachu first",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Pikachu first",
+      "source": "canonical",
+      "name": "electric resistance",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "conditional protection"
+      ]
+    },
+    {
+      "profile": "Pikachu rematch",
+      "source": "canonical",
+      "name": "Thunder Shock",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Pikachu rematch",
+      "source": "canonical",
+      "name": "Quick Attack",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Pikachu rematch",
+      "source": "canonical",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "protection"
+    },
+    {
+      "profile": "Pikachu rematch",
+      "source": "canonical",
+      "name": "electric resistance",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "conditional protection"
+      ]
+    },
+    {
+      "profile": "Pikachu rematch",
+      "source": "canonical",
+      "name": "Agility",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "movement modification"
+      ]
+    },
+    {
+      "profile": "Pikachu rematch",
+      "source": "canonical",
+      "name": "rapid approach",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "movement"
+      ]
+    },
+    {
+      "profile": "Raichu Surge",
+      "source": "canonical",
+      "name": "Thunder Shock",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 5,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Raichu Surge",
+      "source": "canonical",
+      "name": "Thunderbolt",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 5,
+          "multiplier": 2
+        }
+      ],
+      "uses": null,
+      "single": true
+    },
+    {
+      "profile": "Raichu Surge",
+      "source": "canonical",
+      "name": "Body Slam",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Raichu Surge",
+      "source": "canonical",
+      "name": "block",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Raichu Surge",
+      "source": "canonical",
+      "name": "electric resistance",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "conditional protection"
+      ]
+    },
+    {
+      "profile": "Raichu Surge",
+      "source": "canonical",
+      "name": "displacement",
+      "status": "pending; no implemented behavior assumed",
+      "effects": [
+        "forced movement"
+      ]
+    },
+    {
+      "profile": "Marine",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Marine",
+      "source": "legacy",
+      "name": "knife",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Assault Marine",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Assault Marine",
+      "source": "legacy",
+      "name": "pistol",
+      "trigger": "action",
+      "range": 6,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Assault Marine",
+      "source": "legacy",
+      "name": "jump",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "Assault Marine",
+      "source": "legacy",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Captain",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Captain",
+      "source": "legacy",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Captain",
+      "source": "legacy",
+      "name": "extra",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Security",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        },
+        {
+          "type": "restriction",
+          "kind": "suppression"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Security",
+      "source": "legacy",
+      "name": "suppress",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "restriction"
+    },
+    {
+      "profile": "Vulcan officer",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Vulcan officer",
+      "source": "legacy",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Medical officer",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Medical officer",
+      "source": "legacy",
+      "name": "heal",
+      "trigger": "action",
+      "effects": [
+        "recovery"
+      ],
+      "value": 3
+    },
+    {
+      "profile": "Warrior",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Warrior",
+      "source": "legacy",
+      "name": "block",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Warrior",
+      "source": "legacy",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Mage",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Priest",
+      "source": "legacy",
+      "name": "mind blast",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        },
+        {
+          "type": "targeting",
+          "defense": "Resolve"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Priest",
+      "source": "legacy",
+      "name": "heal",
+      "trigger": "action",
+      "effects": [
+        "recovery"
+      ],
+      "value": 3
+    },
+    {
+      "profile": "Paladin",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Paladin",
+      "source": "legacy",
+      "name": "heal",
+      "trigger": "action",
+      "effects": [
+        "recovery"
+      ],
+      "value": 3
+    },
+    {
+      "profile": "Paladin",
+      "source": "legacy",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Paladin",
+      "source": "legacy",
+      "name": "block",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Moon",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 24,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Moon",
+      "source": "legacy",
+      "name": "purification",
+      "trigger": "action",
+      "range": 12,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        },
+        {
+          "type": "targeting",
+          "defense": "Resolve"
+        }
+      ],
+      "uses": 2,
+      "single": false
+    },
+    {
+      "profile": "Moon",
+      "source": "legacy",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Mercury",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        },
+        {
+          "type": "restriction",
+          "kind": "suppression"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Mercury",
+      "source": "legacy",
+      "name": "suppress",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "restriction"
+    },
+    {
+      "profile": "Mars",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Jupiter",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Jupiter",
+      "source": "legacy",
+      "name": "strike",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Venus",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Mobile suit",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 24,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": true
+    },
+    {
+      "profile": "Mobile suit",
+      "source": "legacy",
+      "name": "beam saber",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Mobile suit",
+      "source": "legacy",
+      "name": "fly",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "Mobile suit",
+      "source": "legacy",
+      "name": "breach",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "modification"
+    },
+    {
+      "profile": "Beam saber suit",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Beam saber suit",
+      "source": "legacy",
+      "name": "jump",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "Beam saber suit",
+      "source": "legacy",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Beam saber suit",
+      "source": "legacy",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Claymore warrior",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Claymore warrior",
+      "source": "legacy",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Claymore warrior",
+      "source": "legacy",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Claymore warrior",
+      "source": "legacy",
+      "name": "regen",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "recovery"
+    },
+    {
+      "profile": "Awakened being",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 5,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Awakened being",
+      "source": "legacy",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Awakened being",
+      "source": "legacy",
+      "name": "extra",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Awakened being",
+      "source": "legacy",
+      "name": "regen",
+      "trigger": "see component catalogue",
+      "value": 6,
+      "effects": "recovery"
+    },
+    {
+      "profile": "Ninja",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Ninja",
+      "source": "legacy",
+      "name": "kunai",
+      "trigger": "action",
+      "range": 12,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Ninja",
+      "source": "legacy",
+      "name": "sub",
+      "trigger": "reaction",
+      "effects": [
+        "dodge trigger",
+        "movement",
+        "teleport path",
+        "free damage dummy",
+        "redirection"
+      ],
+      "value": 1
+    },
+    {
+      "profile": "Ninja",
+      "source": "legacy",
+      "name": "jump",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "Ninja",
+      "source": "legacy",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Ninja",
+      "source": "legacy",
+      "name": "extra",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Space-time ninja",
+      "source": "legacy",
+      "name": "Rasengan",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 5,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": true
+    },
+    {
+      "profile": "Space-time ninja",
+      "source": "legacy",
+      "name": "kunai",
+      "trigger": "action",
+      "range": 12,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Space-time ninja",
+      "source": "legacy",
+      "name": "teleport",
+      "trigger": "action",
+      "effects": [
+        "movement",
+        "teleport path"
+      ],
+      "value": true
+    },
+    {
+      "profile": "Space-time ninja",
+      "source": "legacy",
+      "name": "sub",
+      "trigger": "reaction",
+      "effects": [
+        "dodge trigger",
+        "movement",
+        "teleport path",
+        "free damage dummy",
+        "redirection"
+      ],
+      "value": 2
+    },
+    {
+      "profile": "Space-time ninja",
+      "source": "legacy",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Ninjutsu specialist",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        },
+        {
+          "type": "restriction",
+          "kind": "suppression"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Ninjutsu specialist",
+      "source": "legacy",
+      "name": "genjutsu",
+      "trigger": "action",
+      "range": 12,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 0,
+          "multiplier": 1
+        },
+        {
+          "type": "targeting",
+          "defense": "Resolve"
+        },
+        {
+          "type": "restriction",
+          "kind": "suppression"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Ninjutsu specialist",
+      "source": "legacy",
+      "name": "suppress",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "restriction"
+    },
+    {
+      "profile": "Electric creature",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        },
+        {
+          "type": "restriction",
+          "kind": "suppression"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Electric creature",
+      "source": "legacy",
+      "name": "suppress",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "restriction"
+    },
+    {
+      "profile": "Flame flyer",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Flame flyer",
+      "source": "legacy",
+      "name": "fly",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "Water guardian",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Water guardian",
+      "source": "legacy",
+      "name": "block",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "Fighting creature",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "Fighting creature",
+      "source": "legacy",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "Fighting creature",
+      "source": "legacy",
+      "name": "extra",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "inf",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "rifle",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "guard",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "jump",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "jump",
+      "source": "legacy",
+      "name": "jump",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "wing",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "wing",
+      "source": "legacy",
+      "name": "fly",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "sky",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "sky",
+      "source": "legacy",
+      "name": "fly",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "duel",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 3,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 3,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "duel",
+      "source": "legacy",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "duel",
+      "source": "legacy",
+      "name": "parry",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "duel",
+      "source": "legacy",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "duel",
+      "source": "legacy",
+      "name": "extra",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "titan",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 24,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 4,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": true
+    },
+    {
+      "profile": "titan",
+      "source": "legacy",
+      "name": "fly",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "movement"
+    },
+    {
+      "profile": "titan",
+      "source": "legacy",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "titan",
+      "source": "legacy",
+      "name": "extra",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "titan",
+      "source": "legacy",
+      "name": "regen",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "recovery"
+    },
+    {
+      "profile": "titan",
+      "source": "legacy",
+      "name": "breach",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "modification"
+    },
+    {
+      "profile": "horror",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 0,
+      "accuracy": 4,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 5,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "horror",
+      "source": "legacy",
+      "name": "dodge",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "protection"
+    },
+    {
+      "profile": "horror",
+      "source": "legacy",
+      "name": "counter",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "horror",
+      "source": "legacy",
+      "name": "extra",
+      "trigger": "see component catalogue",
+      "value": 3,
+      "effects": "damage/action permission"
+    },
+    {
+      "profile": "horror",
+      "source": "legacy",
+      "name": "regen",
+      "trigger": "see component catalogue",
+      "value": 6,
+      "effects": "recovery"
+    },
+    {
+      "profile": "hunter",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 2,
+          "multiplier": 1
+        },
+        {
+          "type": "modification",
+          "piercing": 2
+        },
+        {
+          "type": "restriction",
+          "kind": "suppression"
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "hunter",
+      "source": "legacy",
+      "name": "suppress",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "restriction"
+    },
+    {
+      "profile": "hunter",
+      "source": "legacy",
+      "name": "pierce",
+      "trigger": "see component catalogue",
+      "value": 2,
+      "effects": "modification"
+    },
+    {
+      "profile": "hunter",
+      "source": "legacy",
+      "name": "breach",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "modification"
+    },
+    {
+      "profile": "sentinel",
+      "source": "legacy",
+      "name": "primary",
+      "trigger": "action",
+      "range": 18,
+      "accuracy": 1,
+      "effects": [
+        {
+          "type": "damage",
+          "modifier": 1,
+          "multiplier": 1
+        }
+      ],
+      "uses": null,
+      "single": false
+    },
+    {
+      "profile": "sentinel",
+      "source": "legacy",
+      "name": "block",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "protection"
+    },
+    {
+      "profile": "sentinel",
+      "source": "legacy",
+      "name": "watch",
+      "trigger": "see component catalogue",
+      "value": 1,
+      "effects": "damage/action permission"
+    }
+  ]
+}

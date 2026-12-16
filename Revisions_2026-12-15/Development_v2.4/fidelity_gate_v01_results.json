@@ -1,0 +1,632 @@
+{
+  "audit": "Fidelity gate 0.1",
+  "canonical_profiles": 31,
+  "grade_counts": {
+    "baseline": 9,
+    "blocked": 19,
+    "partial": 3
+  },
+  "profile_audit": [
+    {
+      "name": "Cadian",
+      "grade": "baseline",
+      "blocking": [],
+      "secondary": []
+    },
+    {
+      "name": "Intercessor",
+      "grade": "baseline",
+      "blocking": [],
+      "secondary": []
+    },
+    {
+      "name": "Terminator",
+      "grade": "blocked",
+      "blocking": [
+        "weapon-specific Extra Attack"
+      ],
+      "secondary": [
+        "deployment teleport"
+      ]
+    },
+    {
+      "name": "Leman Russ",
+      "grade": "blocked",
+      "blocking": [
+        "area",
+        "independent weapons"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Zaku II",
+      "grade": "partial",
+      "blocking": [],
+      "secondary": [
+        "space propulsion"
+      ]
+    },
+    {
+      "name": "RX-78-2 early",
+      "grade": "baseline",
+      "blocking": [],
+      "secondary": []
+    },
+    {
+      "name": "RX-78-2 later",
+      "grade": "baseline",
+      "blocking": [],
+      "secondary": []
+    },
+    {
+      "name": "Naruto finals",
+      "grade": "blocked",
+      "blocking": [
+        "clones",
+        "surge trigger"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Neji finals",
+      "grade": "blocked",
+      "blocking": [
+        "ability lock",
+        "Rotation",
+        "Byakugan"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Naruto surge",
+      "grade": "blocked",
+      "blocking": [
+        "alternate form only; no separate deployment"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Starfleet security",
+      "grade": "blocked",
+      "blocking": [
+        "stun",
+        "retune"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Worf TNG",
+      "grade": "blocked",
+      "blocking": [
+        "stun",
+        "retune"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Borg initial",
+      "grade": "blocked",
+      "blocking": [
+        "adaptation",
+        "assimilation"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Borg adapted",
+      "grade": "blocked",
+      "blocking": [
+        "conditional DEF 5 vs learned signature; not active"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Footman",
+      "grade": "blocked",
+      "blocking": [
+        "Defend toggle"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Grunt",
+      "grade": "baseline",
+      "blocking": [],
+      "secondary": []
+    },
+    {
+      "name": "Knight",
+      "grade": "baseline",
+      "blocking": [],
+      "secondary": []
+    },
+    {
+      "name": "Arthas pre-merger",
+      "grade": "blocked",
+      "blocking": [
+        "Death Coil target polarity",
+        "aura",
+        "Death Pact"
+      ],
+      "secondary": [
+        "finale spell availability"
+      ]
+    },
+    {
+      "name": "Illidan finale",
+      "grade": "blocked",
+      "blocking": [
+        "Mana Burn",
+        "Metamorphosis"
+      ],
+      "secondary": [
+        "finale spell availability"
+      ]
+    },
+    {
+      "name": "Moon early",
+      "grade": "baseline",
+      "blocking": [],
+      "secondary": []
+    },
+    {
+      "name": "Mercury early",
+      "grade": "partial",
+      "blocking": [],
+      "secondary": [
+        "S",
+        "h",
+        "a",
+        "b",
+        "o",
+        "n",
+        " ",
+        "S",
+        "p",
+        "r",
+        "a",
+        "y",
+        ";",
+        " ",
+        "u",
+        "t",
+        "i",
+        "l",
+        "i",
+        "t",
+        "y",
+        " ",
+        "o",
+        "n",
+        "l",
+        "y",
+        ",",
+        " ",
+        "n",
+        "o",
+        " ",
+        "d",
+        "a",
+        "m",
+        "a",
+        "g",
+        "e"
+      ]
+    },
+    {
+      "name": "Mars early",
+      "grade": "blocked",
+      "blocking": [
+        "area",
+        "Akuryo Taisan"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Jadeite",
+      "grade": "blocked",
+      "blocking": [
+        "aircraft control"
+      ],
+      "secondary": [
+        "scene loadout verification"
+      ]
+    },
+    {
+      "name": "Yoma ordinary",
+      "grade": "baseline",
+      "blocking": [],
+      "secondary": []
+    },
+    {
+      "name": "Clare Pieta",
+      "grade": "blocked",
+      "blocking": [
+        "weapon-specific extra attack"
+      ],
+      "secondary": [
+        "partial awakening"
+      ]
+    },
+    {
+      "name": "Miria Pieta",
+      "grade": "partial",
+      "blocking": [],
+      "secondary": [
+        "Phantom burst fatigue"
+      ]
+    },
+    {
+      "name": "Rigaldo",
+      "grade": "baseline",
+      "blocking": [],
+      "secondary": []
+    },
+    {
+      "name": "Clare partial",
+      "grade": "blocked",
+      "blocking": [
+        "alternate form only; no separate deployment"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Pikachu first",
+      "grade": "blocked",
+      "blocking": [
+        "electric resistance"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Pikachu rematch",
+      "grade": "blocked",
+      "blocking": [
+        "electric resistance",
+        "Agility",
+        "rapid approach"
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Raichu Surge",
+      "grade": "blocked",
+      "blocking": [
+        "electric resistance"
+      ],
+      "secondary": [
+        "displacement"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "match": "40K Cadian vs Intercessor",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 120,
+      "b_wins": 0,
+      "draws": 0,
+      "mean_rounds": 1.19,
+      "attacks": 286,
+      "hits_critical": 51,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "40K Cadian vs Intercessor",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 118,
+      "b_wins": 1,
+      "draws": 1,
+      "mean_rounds": 2.92,
+      "attacks": 356,
+      "hits_critical": 65,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Warcraft Grunt vs Footman",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 104,
+      "b_wins": 16,
+      "draws": 0,
+      "mean_rounds": 2.69,
+      "attacks": 749,
+      "hits_critical": 132,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Warcraft Grunt vs Footman",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 60,
+      "b_wins": 60,
+      "draws": 0,
+      "mean_rounds": 6.0,
+      "attacks": 0,
+      "hits_critical": 0,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Warcraft Knight vs Footman",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 115,
+      "b_wins": 5,
+      "draws": 0,
+      "mean_rounds": 2.87,
+      "attacks": 757,
+      "hits_critical": 136,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Warcraft Knight vs Footman",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 120,
+      "b_wins": 0,
+      "draws": 0,
+      "mean_rounds": 4.74,
+      "attacks": 365,
+      "hits_critical": 65,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Gundam early RX-78-2 vs two Zaku",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 0,
+      "b_wins": 19,
+      "draws": 101,
+      "mean_rounds": 5.88,
+      "attacks": 3748,
+      "hits_critical": 599,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Gundam early RX-78-2 vs two Zaku",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 12,
+      "b_wins": 65,
+      "draws": 43,
+      "mean_rounds": 5.73,
+      "attacks": 3088,
+      "hits_critical": 475,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Naruto Neji vs Naruto",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 107,
+      "b_wins": 13,
+      "draws": 0,
+      "mean_rounds": 2.27,
+      "attacks": 679,
+      "hits_critical": 120,
+      "substitutions": 107,
+      "area_attacks": 0,
+      "other_status": {
+        "locks": 88
+      }
+    },
+    {
+      "match": "Naruto Neji vs Naruto",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 109,
+      "b_wins": 11,
+      "draws": 0,
+      "mean_rounds": 3.02,
+      "attacks": 753,
+      "hits_critical": 121,
+      "substitutions": 79,
+      "area_attacks": 0,
+      "other_status": {
+        "locks": 91
+      }
+    },
+    {
+      "match": "Pokemon first bout Raichu vs Pikachu",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 111,
+      "b_wins": 5,
+      "draws": 4,
+      "mean_rounds": 2.33,
+      "attacks": 685,
+      "hits_critical": 129,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Pokemon first bout Raichu vs Pikachu",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 100,
+      "b_wins": 19,
+      "draws": 1,
+      "mean_rounds": 2.77,
+      "attacks": 625,
+      "hits_critical": 100,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Pokemon rematch Pikachu vs Raichu",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 5,
+      "b_wins": 111,
+      "draws": 4,
+      "mean_rounds": 2.33,
+      "attacks": 685,
+      "hits_critical": 129,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Pokemon rematch Pikachu vs Raichu",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 17,
+      "b_wins": 103,
+      "draws": 0,
+      "mean_rounds": 2.72,
+      "attacks": 622,
+      "hits_critical": 97,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Claymore Rigaldo vs base Clare",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 120,
+      "b_wins": 0,
+      "draws": 0,
+      "mean_rounds": 1.31,
+      "attacks": 357,
+      "hits_critical": 75,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Claymore Rigaldo vs base Clare",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 120,
+      "b_wins": 0,
+      "draws": 0,
+      "mean_rounds": 1.9,
+      "attacks": 320,
+      "hits_critical": 60,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Trek phaser security vs initial Borg",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 107,
+      "b_wins": 13,
+      "draws": 0,
+      "mean_rounds": 2.08,
+      "attacks": 394,
+      "hits_critical": 71,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Trek phaser security vs initial Borg",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 92,
+      "b_wins": 28,
+      "draws": 0,
+      "mean_rounds": 5.41,
+      "attacks": 152,
+      "hits_critical": 21,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Trek phaser security vs adapted Borg",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 107,
+      "b_wins": 13,
+      "draws": 0,
+      "mean_rounds": 2.08,
+      "attacks": 394,
+      "hits_critical": 71,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Trek phaser security vs adapted Borg",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 92,
+      "b_wins": 28,
+      "draws": 0,
+      "mean_rounds": 5.41,
+      "attacks": 152,
+      "hits_critical": 21,
+      "substitutions": 0,
+      "area_attacks": 0,
+      "other_status": {}
+    },
+    {
+      "match": "Sailor Moon early vs Jadeite",
+      "mode": "open_group",
+      "n": 120,
+      "a_wins": 49,
+      "b_wins": 52,
+      "draws": 19,
+      "mean_rounds": 4.11,
+      "attacks": 2029,
+      "hits_critical": 355,
+      "substitutions": 0,
+      "area_attacks": 585,
+      "other_status": {}
+    },
+    {
+      "match": "Sailor Moon early vs Jadeite",
+      "mode": "strategic_group",
+      "n": 120,
+      "a_wins": 59,
+      "b_wins": 59,
+      "draws": 2,
+      "mean_rounds": 4.05,
+      "attacks": 1657,
+      "hits_critical": 279,
+      "substitutions": 0,
+      "area_attacks": 581,
+      "other_status": {}
+    }
+  ],
+  "trials": 2640,
+  "veils": {
+    "Levy": "Simple spear and small skeletal cultivation represented; equipment replacement not simulated.",
+    "Spinecaster": "Projector represented as ordinary ranged attack; ammunition production/biological switching not simulated.",
+    "Graft Tender": "Active 3 HP healing available; tissue graft material/resupply and select different grafts missing.",
+    "Ribguard": "Regeneration and melee reaction present; targeted tissue hardening or shedding forms missing.",
+    "Siege Husk": "Area and limited cannon present; independently functioning biological subsystems, pressure cycles and function loss missing.",
+    "Bulwark Husk": "HP/DEF/regeneration present; core ally protection and cover emanation missing: role invalid for power judgment."
+  },
+  "gates": {
+    "can_analyze_raw_in_universe_duels": true,
+    "can_claim_canonical_fidelity": false,
+    "can_claim_cross_faction_point_balance": false,
+    "can_claim_complete_v2_4_rules": false
+  },
+  "method": "Frozen 31 file-backed source-version profiles; tested 11 in-universe matchups at two modes x120 trials, side swapping and paired seeds. Legacy AI and partial v2.0 area/lock/leech. Qualitative smoke only."
+}

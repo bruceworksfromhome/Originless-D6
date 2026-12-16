@@ -1,0 +1,412 @@
+{
+  "candidate": "Combo marginal 3/5/8; equal roster total via HP reinvestment",
+  "trials": 1440,
+  "cases": [
+    {
+      "case": "Blade mid-price Combo1 vs Extra1",
+      "mode": "open_group",
+      "params": {},
+      "wins": [
+        51,
+        69,
+        0
+      ],
+      "n": 120,
+      "rounds": 422,
+      "stats": {
+        "commands": 2430,
+        "moves": 2040,
+        "teleports": 0,
+        "attack:standard": 2744,
+        "attacks": 3810,
+        "dice": 6754,
+        "critical": 605,
+        "hp_removed": 15383,
+        "roots": 3518,
+        "max_chain": 2,
+        "chain_hist:1": 3226,
+        "extra": 774,
+        "attack:extra": 774,
+        "combo": 292,
+        "attack:combo": 292,
+        "chain_hist:2": 292,
+        "combo_cancelled": 65
+      }
+    },
+    {
+      "case": "Blade mid-price Combo3 vs Extra3",
+      "mode": "open_group",
+      "params": {
+        "partners": 1
+      },
+      "wins": [
+        38,
+        82,
+        0
+      ],
+      "n": 120,
+      "rounds": 390,
+      "stats": {
+        "commands": 2191,
+        "moves": 2043,
+        "teleports": 0,
+        "attack:standard": 2263,
+        "attacks": 4525,
+        "dice": 8058,
+        "critical": 730,
+        "hp_removed": 18808,
+        "roots": 4181,
+        "max_chain": 2,
+        "chain_hist:1": 3837,
+        "extra": 1918,
+        "attack:extra": 1918,
+        "combo": 344,
+        "attack:combo": 344,
+        "chain_hist:2": 344,
+        "combo_cancelled": 59
+      }
+    },
+    {
+      "case": "Blade mid-price Combo3 vs Extra3",
+      "mode": "open_group",
+      "params": {
+        "partners": 5
+      },
+      "wins": [
+        41,
+        79,
+        0
+      ],
+      "n": 120,
+      "rounds": 388,
+      "stats": {
+        "commands": 2183,
+        "moves": 2043,
+        "teleports": 0,
+        "attack:standard": 2249,
+        "attacks": 4515,
+        "dice": 8049,
+        "critical": 738,
+        "hp_removed": 18771,
+        "roots": 4149,
+        "max_chain": 3,
+        "chain_hist:1": 3809,
+        "extra": 1900,
+        "attack:extra": 1900,
+        "combo": 366,
+        "attack:combo": 366,
+        "chain_hist:3": 26,
+        "combo_cancelled": 87,
+        "chain_hist:2": 314
+      }
+    },
+    {
+      "case": "Blade mid-price Combo1 vs Extra1",
+      "mode": "strategic_group",
+      "params": {},
+      "wins": [
+        57,
+        62,
+        1
+      ],
+      "n": 120,
+      "rounds": 623,
+      "stats": {
+        "commands": 3512,
+        "moves": 2900,
+        "teleports": 0,
+        "attack:standard": 2507,
+        "attacks": 3552,
+        "dice": 7266,
+        "critical": 556,
+        "combo": 313,
+        "attack:combo": 313,
+        "hp_removed": 14762,
+        "roots": 3239,
+        "max_chain": 2,
+        "chain_hist:2": 313,
+        "chain_hist:1": 2926,
+        "extra": 732,
+        "attack:extra": 732,
+        "wall_attacks": 428,
+        "walls": 163,
+        "combo_cancelled": 66
+      }
+    },
+    {
+      "case": "Blade mid-price Combo3 vs Extra3",
+      "mode": "strategic_group",
+      "params": {
+        "partners": 1
+      },
+      "wins": [
+        31,
+        85,
+        4
+      ],
+      "n": 120,
+      "rounds": 623,
+      "stats": {
+        "commands": 3391,
+        "moves": 2944,
+        "teleports": 0,
+        "attack:standard": 2267,
+        "attacks": 4510,
+        "dice": 8994,
+        "critical": 704,
+        "combo": 342,
+        "attack:combo": 342,
+        "hp_removed": 18805,
+        "roots": 4168,
+        "max_chain": 2,
+        "chain_hist:2": 342,
+        "chain_hist:1": 3826,
+        "extra": 1901,
+        "attack:extra": 1901,
+        "wall_attacks": 452,
+        "walls": 166,
+        "combo_cancelled": 72
+      }
+    },
+    {
+      "case": "Blade mid-price Combo3 vs Extra3",
+      "mode": "strategic_group",
+      "params": {
+        "partners": 5
+      },
+      "wins": [
+        32,
+        83,
+        5
+      ],
+      "n": 120,
+      "rounds": 625,
+      "stats": {
+        "commands": 3380,
+        "moves": 2952,
+        "teleports": 0,
+        "attack:standard": 2254,
+        "attacks": 4510,
+        "dice": 8989,
+        "critical": 705,
+        "combo": 372,
+        "attack:combo": 372,
+        "hp_removed": 18880,
+        "roots": 4138,
+        "max_chain": 3,
+        "chain_hist:2": 300,
+        "chain_hist:1": 3802,
+        "extra": 1884,
+        "attack:extra": 1884,
+        "wall_attacks": 445,
+        "walls": 164,
+        "combo_cancelled": 96,
+        "chain_hist:3": 36
+      }
+    },
+    {
+      "case": "Rifle mid-price Combo1 vs Extra1",
+      "mode": "open_group",
+      "params": {},
+      "wins": [
+        66,
+        53,
+        1
+      ],
+      "n": 120,
+      "rounds": 468,
+      "stats": {
+        "commands": 2600,
+        "moves": 959,
+        "teleports": 0,
+        "attack:standard": 4173,
+        "attacks": 6227,
+        "dice": 9267,
+        "critical": 1034,
+        "roots": 5381,
+        "max_chain": 2,
+        "chain_hist:1": 4535,
+        "extra": 1208,
+        "attack:extra": 1208,
+        "combo": 846,
+        "attack:combo": 846,
+        "chain_hist:2": 846,
+        "hp_removed": 15980,
+        "combo_cancelled": 116
+      }
+    },
+    {
+      "case": "Rifle mid-price Combo3 vs Extra3",
+      "mode": "open_group",
+      "params": {
+        "partners": 1
+      },
+      "wins": [
+        66,
+        54,
+        0
+      ],
+      "n": 120,
+      "rounds": 409,
+      "stats": {
+        "commands": 2186,
+        "moves": 950,
+        "teleports": 0,
+        "attack:standard": 3361,
+        "attacks": 7449,
+        "dice": 11050,
+        "critical": 1189,
+        "roots": 6395,
+        "max_chain": 2,
+        "chain_hist:1": 5341,
+        "extra": 3034,
+        "attack:extra": 3034,
+        "hp_removed": 19596,
+        "combo": 1054,
+        "attack:combo": 1054,
+        "chain_hist:2": 1054,
+        "combo_cancelled": 120
+      }
+    },
+    {
+      "case": "Rifle mid-price Combo3 vs Extra3",
+      "mode": "open_group",
+      "params": {
+        "partners": 5
+      },
+      "wins": [
+        72,
+        47,
+        1
+      ],
+      "n": 120,
+      "rounds": 405,
+      "stats": {
+        "commands": 2115,
+        "moves": 952,
+        "teleports": 0,
+        "attack:standard": 3206,
+        "attacks": 7446,
+        "dice": 11025,
+        "critical": 1192,
+        "roots": 6077,
+        "max_chain": 4,
+        "chain_hist:1": 5094,
+        "extra": 2871,
+        "attack:extra": 2871,
+        "hp_removed": 19177,
+        "combo": 1369,
+        "attack:combo": 1369,
+        "chain_hist:2": 645,
+        "chain_hist:3": 290,
+        "combo_cancelled": 269,
+        "chain_hist:4": 48
+      }
+    },
+    {
+      "case": "Rifle mid-price Combo1 vs Extra1",
+      "mode": "strategic_group",
+      "params": {},
+      "wins": [
+        78,
+        42,
+        0
+      ],
+      "n": 120,
+      "rounds": 521,
+      "stats": {
+        "commands": 2929,
+        "moves": 1539,
+        "teleports": 0,
+        "attack:standard": 4090,
+        "attacks": 6172,
+        "dice": 9194,
+        "critical": 1014,
+        "roots": 5208,
+        "max_chain": 2,
+        "chain_hist:1": 4244,
+        "extra": 1118,
+        "attack:extra": 1118,
+        "hp_removed": 14765,
+        "combo": 964,
+        "attack:combo": 964,
+        "chain_hist:2": 964,
+        "combo_cancelled": 116,
+        "wall_attacks": 106,
+        "walls": 57
+      }
+    },
+    {
+      "case": "Rifle mid-price Combo3 vs Extra3",
+      "mode": "strategic_group",
+      "params": {
+        "partners": 1
+      },
+      "wins": [
+        59,
+        61,
+        0
+      ],
+      "n": 120,
+      "rounds": 457,
+      "stats": {
+        "commands": 2509,
+        "moves": 1538,
+        "teleports": 0,
+        "attack:standard": 3283,
+        "attacks": 7220,
+        "dice": 10808,
+        "critical": 1188,
+        "roots": 6130,
+        "max_chain": 2,
+        "chain_hist:1": 5040,
+        "extra": 2847,
+        "attack:extra": 2847,
+        "hp_removed": 18393,
+        "combo": 1090,
+        "attack:combo": 1090,
+        "chain_hist:2": 1090,
+        "combo_cancelled": 117,
+        "wall_attacks": 80,
+        "walls": 42
+      }
+    },
+    {
+      "case": "Rifle mid-price Combo3 vs Extra3",
+      "mode": "strategic_group",
+      "params": {
+        "partners": 5
+      },
+      "wins": [
+        77,
+        43,
+        0
+      ],
+      "n": 120,
+      "rounds": 454,
+      "stats": {
+        "commands": 2447,
+        "moves": 1570,
+        "teleports": 0,
+        "attack:standard": 3118,
+        "attacks": 7399,
+        "dice": 11023,
+        "critical": 1229,
+        "roots": 5802,
+        "max_chain": 4,
+        "chain_hist:1": 4726,
+        "extra": 2684,
+        "attack:extra": 2684,
+        "hp_removed": 18316,
+        "combo": 1597,
+        "attack:combo": 1597,
+        "chain_hist:2": 638,
+        "chain_hist:3": 355,
+        "combo_cancelled": 304,
+        "chain_hist:4": 83,
+        "wall_attacks": 95,
+        "walls": 46
+      }
+    }
+  ]
+}

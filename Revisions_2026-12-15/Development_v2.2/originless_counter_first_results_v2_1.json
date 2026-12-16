@@ -1,0 +1,138 @@
+{
+  "candidate": "Counter marginal 3/6/10; equal roster costs; 1-charge identical to prior reduced price",
+  "trials": 480,
+  "cases": [
+    {
+      "case": "Counter3 first-only discount vs Blade Extra3 targeted",
+      "mode": "open_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        86,
+        34,
+        0
+      ],
+      "n": 120,
+      "rounds": 334,
+      "stats": {
+        "commands": 1879,
+        "moves": 1962,
+        "teleports": 0,
+        "attack:standard": 1558,
+        "attacks": 3881,
+        "dice": 6909,
+        "critical": 625,
+        "hp_removed": 15596,
+        "counter": 1242,
+        "attack:counter": 1242,
+        "roots": 2639,
+        "max_chain": 2,
+        "chain_hist:2": 1242,
+        "extra": 1081,
+        "attack:extra": 1081,
+        "chain_hist:1": 1397
+      }
+    },
+    {
+      "case": "Counter3 first-only discount vs Blade Extra3 damage",
+      "mode": "open_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        58,
+        62,
+        0
+      ],
+      "n": 120,
+      "rounds": 336,
+      "stats": {
+        "commands": 1930,
+        "moves": 2001,
+        "teleports": 0,
+        "attack:standard": 1655,
+        "attacks": 3977,
+        "dice": 7087,
+        "critical": 641,
+        "hp_removed": 16139,
+        "counter": 1016,
+        "attack:counter": 1016,
+        "roots": 2961,
+        "max_chain": 2,
+        "chain_hist:2": 1016,
+        "extra": 1306,
+        "attack:extra": 1306,
+        "chain_hist:1": 1945
+      }
+    },
+    {
+      "case": "Counter3 first-only discount vs Blade Extra3 targeted",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "targeted"
+      },
+      "wins": [
+        88,
+        28,
+        4
+      ],
+      "n": 120,
+      "rounds": 556,
+      "stats": {
+        "commands": 2990,
+        "moves": 2794,
+        "teleports": 0,
+        "attack:standard": 1469,
+        "attacks": 3642,
+        "dice": 7370,
+        "critical": 587,
+        "roots": 2487,
+        "max_chain": 2,
+        "chain_hist:1": 1332,
+        "hp_removed": 14804,
+        "counter": 1155,
+        "attack:counter": 1155,
+        "chain_hist:2": 1155,
+        "extra": 1018,
+        "attack:extra": 1018,
+        "wall_attacks": 418,
+        "walls": 163
+      }
+    },
+    {
+      "case": "Counter3 first-only discount vs Blade Extra3 damage",
+      "mode": "strategic_group",
+      "params": {
+        "trigger": "damage"
+      },
+      "wins": [
+        69,
+        47,
+        4
+      ],
+      "n": 120,
+      "rounds": 603,
+      "stats": {
+        "commands": 3112,
+        "moves": 2838,
+        "teleports": 0,
+        "attack:standard": 1657,
+        "attacks": 3878,
+        "dice": 7802,
+        "critical": 609,
+        "roots": 2905,
+        "max_chain": 2,
+        "chain_hist:1": 1932,
+        "hp_removed": 15473,
+        "counter": 973,
+        "attack:counter": 973,
+        "chain_hist:2": 973,
+        "extra": 1248,
+        "attack:extra": 1248,
+        "wall_attacks": 443,
+        "walls": 175
+      }
+    }
+  ]
+}

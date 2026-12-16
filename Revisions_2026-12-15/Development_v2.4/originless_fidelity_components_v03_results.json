@@ -1,0 +1,88 @@
+{
+  "checks": {
+    "borg_adaptation_and_retune": "PASS",
+    "clones_uses_surges": "PASS",
+    "agility_costs_action": "PASS",
+    "concealment_blocks_eligible_los": "PASS",
+    "bulwark_area_protection": "PASS",
+    "coil_alternative_branches": "PASS",
+    "rotation_reaction": "PASS"
+  },
+  "mechanics": {
+    "Borg adaptation": [
+      "perception",
+      "modification",
+      "protection"
+    ],
+    "Phaser retune": [
+      "modification"
+    ],
+    "Naruto shadow clone": [
+      "creation"
+    ],
+    "Naruto chakra surge": [
+      "modification",
+      "recovery",
+      "restriction"
+    ],
+    "Neji Rotation": [
+      "protection",
+      "movement"
+    ],
+    "Pikachu Agility": [
+      "modification"
+    ],
+    "Mercury Shabon Spray": [
+      "perception",
+      "restriction"
+    ],
+    "Warcraft Death Coil": [
+      "damage",
+      "recovery"
+    ],
+    "Veil Bulwark field": [
+      "protection"
+    ],
+    "Veil tissue hardening": [
+      "modification",
+      "protection"
+    ],
+    "Veil graft repair": [
+      "recovery"
+    ],
+    "Veil siege artillery": [
+      "damage",
+      "restriction"
+    ]
+  },
+  "borg_probability": {
+    "adapt=False;retune=False": {
+      "n": 600,
+      "hit_rate": 0.638,
+      "mean_damage": 5.16
+    },
+    "adapt=False;retune=True": {
+      "n": 600,
+      "hit_rate": 0.638,
+      "mean_damage": 5.16
+    },
+    "adapt=True;retune=False": {
+      "n": 600,
+      "hit_rate": 0.14,
+      "mean_damage": 1.14
+    },
+    "adapt=True;retune=True": {
+      "n": 600,
+      "hit_rate": 0.638,
+      "mean_damage": 5.16
+    }
+  },
+  "limitations": [
+    "Isolated mechanics module, not integrated movement or source-accurate entire battle",
+    "One-dimensional locations and simple visibility test",
+    "Neji Rotation uses guaranteed protection as illustrative prototype, not balanced/canonical timing",
+    "Agility grants extra dodge capacity; main legacy engine may not enforce same reactions",
+    "Ability timers and geometry need further tests",
+    "No invented tenth property; trigger/target/availability remain card metadata."
+  ]
+}

@@ -1,0 +1,1927 @@
+{
+  "Cadian": {
+    "physical": {
+      "name": "Cadian",
+      "hp": 6,
+      "mov": 6,
+      "a": 2,
+      "d": 1,
+      "dmg": 1,
+      "rng": 24,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "lasgun",
+          "accuracy": 2,
+          "damage": 1,
+          "range": 24,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "bayonet",
+          "accuracy": 1,
+          "damage": 0,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 2,
+      "scale": 2,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [],
+    "offense_cost_only": {
+      "highest_base": 13,
+      "full_base": 14,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Intercessor": {
+    "physical": {
+      "name": "Intercessor",
+      "hp": 24,
+      "mov": 9,
+      "a": 4,
+      "d": 3,
+      "dmg": 4,
+      "rng": 24,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 1,
+      "parry": 1,
+      "block": 0,
+      "counter": 1,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "bolt rifle",
+          "accuracy": 4,
+          "damage": 4,
+          "range": 24,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "bolt pistol",
+          "accuracy": 3,
+          "damage": 3,
+          "range": 12,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "knife",
+          "accuracy": 4,
+          "damage": 3,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 5,
+      "scale": 2,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [],
+    "offense_cost_only": {
+      "highest_base": 24,
+      "full_base": 47,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Terminator": {
+    "physical": {
+      "name": "Terminator",
+      "hp": 36,
+      "mov": 6,
+      "a": 4,
+      "d": 5,
+      "dmg": 4,
+      "rng": 24,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 0,
+      "block": 1,
+      "counter": 1,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "storm bolter",
+          "accuracy": 4,
+          "damage": 4,
+          "range": 24,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "power fist",
+          "accuracy": 3,
+          "damage": 5,
+          "range": 0,
+          "multiplier": 2,
+          "piercing": 2,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 6,
+      "scale": 3,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "weapon-specific Extra Attack",
+      "deployment teleport"
+    ],
+    "offense_cost_only": {
+      "highest_base": 24,
+      "full_base": 38,
+      "known_effects": 7,
+      "unpriced_multiplier": true
+    }
+  },
+  "Leman Russ": {
+    "physical": {
+      "name": "Leman Russ",
+      "hp": 90,
+      "mov": 9,
+      "a": 3,
+      "d": 5,
+      "dmg": 5,
+      "rng": 36,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "battle cannon",
+          "accuracy": 3,
+          "damage": 5,
+          "range": 36,
+          "multiplier": 3,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "heavy bolter",
+          "accuracy": 3,
+          "damage": 4,
+          "range": 24,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 3,
+      "scale": 4,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [
+        "battle cannon"
+      ],
+      "suppress": [
+        "heavy bolter"
+      ]
+    },
+    "pending": [
+      "area",
+      "independent weapons"
+    ],
+    "offense_cost_only": {
+      "highest_base": 28,
+      "full_base": 49,
+      "known_effects": 0,
+      "unpriced_multiplier": true
+    }
+  },
+  "Zaku II": {
+    "physical": {
+      "name": "Zaku II",
+      "hp": 72,
+      "mov": 12,
+      "a": 3,
+      "d": 3,
+      "dmg": 4,
+      "rng": 36,
+      "fly": 0,
+      "jump": 1,
+      "dodge": 0,
+      "parry": 0,
+      "block": 1,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "machine gun",
+          "accuracy": 3,
+          "damage": 4,
+          "range": 36,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "heat hawk",
+          "accuracy": 3,
+          "damage": 4,
+          "range": 0,
+          "multiplier": 3,
+          "piercing": 2,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 3,
+      "scale": 5,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": [
+        "machine gun"
+      ]
+    },
+    "pending": [
+      "space propulsion"
+    ],
+    "offense_cost_only": {
+      "highest_base": 25,
+      "full_base": 36,
+      "known_effects": 7,
+      "unpriced_multiplier": true
+    }
+  },
+  "RX-78-2 early": {
+    "physical": {
+      "name": "RX-78-2 early",
+      "hp": 96,
+      "mov": 12,
+      "a": 2,
+      "d": 5,
+      "dmg": 6,
+      "rng": 0,
+      "fly": 0,
+      "jump": 1,
+      "dodge": 0,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "beam saber",
+          "accuracy": 2,
+          "damage": 6,
+          "range": 0,
+          "multiplier": 4,
+          "piercing": 2,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "vulcans",
+          "accuracy": 2,
+          "damage": 3,
+          "range": 18,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 2,
+      "scale": 5,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": [
+        "vulcans"
+      ]
+    },
+    "pending": [],
+    "offense_cost_only": {
+      "highest_base": 16,
+      "full_base": 29,
+      "known_effects": 7,
+      "unpriced_multiplier": true
+    }
+  },
+  "RX-78-2 later": {
+    "physical": {
+      "name": "RX-78-2 later",
+      "hp": 96,
+      "mov": 12,
+      "a": 5,
+      "d": 5,
+      "dmg": 6,
+      "rng": 0,
+      "fly": 0,
+      "jump": 1,
+      "dodge": 1,
+      "parry": 1,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "beam saber",
+          "accuracy": 5,
+          "damage": 6,
+          "range": 0,
+          "multiplier": 4,
+          "piercing": 2,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "vulcans",
+          "accuracy": 4,
+          "damage": 3,
+          "range": 18,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "beam rifle",
+          "accuracy": 4,
+          "damage": 6,
+          "range": 36,
+          "multiplier": 4,
+          "piercing": 2,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 5,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": [
+        "vulcans"
+      ]
+    },
+    "pending": [],
+    "offense_cost_only": {
+      "highest_base": 35,
+      "full_base": 77,
+      "known_effects": 14,
+      "unpriced_multiplier": true
+    }
+  },
+  "Naruto finals": {
+    "physical": {
+      "name": "Naruto finals",
+      "hp": 12,
+      "mov": 12,
+      "a": 2,
+      "d": 2,
+      "dmg": 2,
+      "rng": 0,
+      "fly": 0,
+      "jump": 1,
+      "dodge": 1,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "taijutsu",
+          "accuracy": 2,
+          "damage": 2,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "kunai",
+          "accuracy": 2,
+          "damage": 1,
+          "range": 12,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 5,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 1,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "clones",
+      "surge trigger"
+    ],
+    "offense_cost_only": {
+      "highest_base": 7,
+      "full_base": 11,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Neji finals": {
+    "physical": {
+      "name": "Neji finals",
+      "hp": 12,
+      "mov": 12,
+      "a": 4,
+      "d": 3,
+      "dmg": 2,
+      "rng": 0,
+      "fly": 0,
+      "jump": 1,
+      "dodge": 1,
+      "parry": 2,
+      "block": 0,
+      "counter": 1,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "Gentle Fist",
+          "accuracy": 4,
+          "damage": 2,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 2,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "64 Palms",
+          "accuracy": 5,
+          "damage": 3,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [
+        "64 Palms"
+      ],
+      "suppress": []
+    },
+    "pending": [
+      "ability lock",
+      "Rotation",
+      "Byakugan"
+    ],
+    "offense_cost_only": {
+      "highest_base": 14,
+      "full_base": 23,
+      "known_effects": 7,
+      "unpriced_multiplier": false
+    }
+  },
+  "Naruto surge": {
+    "physical": {
+      "name": "Naruto surge",
+      "hp": 18,
+      "mov": 15,
+      "a": 4,
+      "d": 3,
+      "dmg": 3,
+      "rng": 0,
+      "fly": 0,
+      "jump": 1,
+      "dodge": 1,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "taijutsu",
+          "accuracy": 4,
+          "damage": 3,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 6,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "alternate form only; no separate deployment"
+    ],
+    "offense_cost_only": {
+      "highest_base": 11,
+      "full_base": 11,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Starfleet security": {
+    "physical": {
+      "name": "Starfleet security",
+      "hp": 6,
+      "mov": 6,
+      "a": 3,
+      "d": 1,
+      "dmg": 4,
+      "rng": 24,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 1,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "phaser",
+          "accuracy": 3,
+          "damage": 4,
+          "range": 24,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "unarmed",
+          "accuracy": 2,
+          "damage": 0,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 3,
+      "scale": 2,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "stun",
+      "retune"
+    ],
+    "offense_cost_only": {
+      "highest_base": 21,
+      "full_base": 23,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Worf TNG": {
+    "physical": {
+      "name": "Worf TNG",
+      "hp": 12,
+      "mov": 6,
+      "a": 4,
+      "d": 2,
+      "dmg": 4,
+      "rng": 24,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 1,
+      "block": 0,
+      "counter": 1,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "phaser",
+          "accuracy": 4,
+          "damage": 4,
+          "range": 24,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "unarmed",
+          "accuracy": 4,
+          "damage": 2,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "stun",
+      "retune"
+    ],
+    "offense_cost_only": {
+      "highest_base": 24,
+      "full_base": 33,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Borg initial": {
+    "physical": {
+      "name": "Borg initial",
+      "hp": 12,
+      "mov": 6,
+      "a": 2,
+      "d": 2,
+      "dmg": 3,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "grapple",
+          "accuracy": 2,
+          "damage": 3,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 5,
+      "scale": 2,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "adaptation",
+      "assimilation"
+    ],
+    "offense_cost_only": {
+      "highest_base": 6,
+      "full_base": 6,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Borg adapted": {
+    "physical": {
+      "name": "Borg adapted",
+      "hp": 12,
+      "mov": 6,
+      "a": 2,
+      "d": 2,
+      "dmg": 3,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "grapple",
+          "accuracy": 2,
+          "damage": 3,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 5,
+      "scale": 2,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "conditional DEF 5 vs learned signature; not active"
+    ],
+    "offense_cost_only": {
+      "highest_base": 6,
+      "full_base": 6,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Footman": {
+    "physical": {
+      "name": "Footman",
+      "hp": 12,
+      "mov": 6,
+      "a": 2,
+      "d": 2,
+      "dmg": 2,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 0,
+      "block": 1,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "sword",
+          "accuracy": 2,
+          "damage": 2,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 2,
+      "scale": 2,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "Defend toggle"
+    ],
+    "offense_cost_only": {
+      "highest_base": 4,
+      "full_base": 4,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Grunt": {
+    "physical": {
+      "name": "Grunt",
+      "hp": 18,
+      "mov": 6,
+      "a": 2,
+      "d": 2,
+      "dmg": 3,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 0,
+      "block": 0,
+      "counter": 1,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "axe",
+          "accuracy": 2,
+          "damage": 3,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 3,
+      "scale": 2,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [],
+    "offense_cost_only": {
+      "highest_base": 6,
+      "full_base": 6,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Knight": {
+    "physical": {
+      "name": "Knight",
+      "hp": 24,
+      "mov": 9,
+      "a": 3,
+      "d": 3,
+      "dmg": 4,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 0,
+      "block": 1,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "sword",
+          "accuracy": 3,
+          "damage": 4,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 3,
+      "scale": 3,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [],
+    "offense_cost_only": {
+      "highest_base": 11,
+      "full_base": 11,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Arthas pre-merger": {
+    "physical": {
+      "name": "Arthas pre-merger",
+      "hp": 36,
+      "mov": 9,
+      "a": 5,
+      "d": 4,
+      "dmg": 5,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 1,
+      "block": 0,
+      "counter": 1,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "Frostmourne",
+          "accuracy": 5,
+          "damage": 5,
+          "range": 0,
+          "multiplier": 2,
+          "piercing": 2,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "Death Coil",
+          "accuracy": 4,
+          "damage": 4,
+          "range": 18,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 5,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "Death Coil target polarity",
+      "aura",
+      "Death Pact",
+      "finale spell availability"
+    ],
+    "offense_cost_only": {
+      "highest_base": 21,
+      "full_base": 41,
+      "known_effects": 7,
+      "unpriced_multiplier": true
+    }
+  },
+  "Illidan finale": {
+    "physical": {
+      "name": "Illidan finale",
+      "hp": 36,
+      "mov": 12,
+      "a": 5,
+      "d": 3,
+      "dmg": 4,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 2,
+      "parry": 1,
+      "block": 0,
+      "counter": 0,
+      "extra": 1,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "warglaives",
+          "accuracy": 5,
+          "damage": 4,
+          "range": 0,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 5,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "Mana Burn",
+      "Metamorphosis",
+      "finale spell availability"
+    ],
+    "offense_cost_only": {
+      "highest_base": 17,
+      "full_base": 17,
+      "known_effects": 0,
+      "unpriced_multiplier": true
+    }
+  },
+  "Moon early": {
+    "physical": {
+      "name": "Moon early",
+      "hp": 12,
+      "mov": 9,
+      "a": 3,
+      "d": 2,
+      "dmg": 4,
+      "rng": 18,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 1,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "Tiara",
+          "accuracy": 3,
+          "damage": 4,
+          "range": 18,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [],
+    "offense_cost_only": {
+      "highest_base": 18,
+      "full_base": 18,
+      "known_effects": 0,
+      "unpriced_multiplier": true
+    }
+  },
+  "Mercury early": {
+    "physical": {
+      "name": "Mercury early",
+      "hp": 12,
+      "mov": 9,
+      "a": 0,
+      "d": 2,
+      "dmg": 0,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 1,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [],
+      "resolve": 4,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "S",
+      "h",
+      "a",
+      "b",
+      "o",
+      "n",
+      " ",
+      "S",
+      "p",
+      "r",
+      "a",
+      "y",
+      ";",
+      " ",
+      "u",
+      "t",
+      "i",
+      "l",
+      "i",
+      "t",
+      "y",
+      " ",
+      "o",
+      "n",
+      "l",
+      "y",
+      ",",
+      " ",
+      "n",
+      "o",
+      " ",
+      "d",
+      "a",
+      "m",
+      "a",
+      "g",
+      "e"
+    ],
+    "offense_cost_only": {
+      "highest_base": 0,
+      "full_base": 0,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Mars early": {
+    "physical": {
+      "name": "Mars early",
+      "hp": 12,
+      "mov": 9,
+      "a": 3,
+      "d": 2,
+      "dmg": 4,
+      "rng": 18,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 1,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "Fire Soul",
+          "accuracy": 3,
+          "damage": 4,
+          "range": 18,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "area",
+      "Akuryo Taisan"
+    ],
+    "offense_cost_only": {
+      "highest_base": 18,
+      "full_base": 18,
+      "known_effects": 0,
+      "unpriced_multiplier": true
+    }
+  },
+  "Jadeite": {
+    "physical": {
+      "name": "Jadeite",
+      "hp": 24,
+      "mov": 9,
+      "a": 3,
+      "d": 4,
+      "dmg": 4,
+      "rng": 18,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 1,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "energy attack",
+          "accuracy": 3,
+          "damage": 4,
+          "range": 18,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "aircraft control",
+      "scene loadout verification"
+    ],
+    "offense_cost_only": {
+      "highest_base": 18,
+      "full_base": 18,
+      "known_effects": 0,
+      "unpriced_multiplier": true
+    }
+  },
+  "Yoma ordinary": {
+    "physical": {
+      "name": "Yoma ordinary",
+      "hp": 12,
+      "mov": 9,
+      "a": 2,
+      "d": 2,
+      "dmg": 2,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 2,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "claws",
+          "accuracy": 2,
+          "damage": 2,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 2,
+      "scale": 2,
+      "hero": false,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [],
+    "offense_cost_only": {
+      "highest_base": 4,
+      "full_base": 4,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Clare Pieta": {
+    "physical": {
+      "name": "Clare Pieta",
+      "hp": 18,
+      "mov": 12,
+      "a": 3,
+      "d": 3,
+      "dmg": 3,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 1,
+      "parry": 1,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 2,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "sword",
+          "accuracy": 3,
+          "damage": 3,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "Quick Sword",
+          "accuracy": 4,
+          "damage": 4,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "weapon-specific extra attack",
+      "partial awakening"
+    ],
+    "offense_cost_only": {
+      "highest_base": 14,
+      "full_base": 22,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Miria Pieta": {
+    "physical": {
+      "name": "Miria Pieta",
+      "hp": 24,
+      "mov": 15,
+      "a": 4,
+      "d": 3,
+      "dmg": 4,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 2,
+      "parry": 1,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 2,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "sword",
+          "accuracy": 4,
+          "damage": 4,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 5,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "Phantom burst fatigue"
+    ],
+    "offense_cost_only": {
+      "highest_base": 14,
+      "full_base": 14,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Rigaldo": {
+    "physical": {
+      "name": "Rigaldo",
+      "hp": 60,
+      "mov": 15,
+      "a": 5,
+      "d": 4,
+      "dmg": 5,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 2,
+      "parry": 0,
+      "block": 0,
+      "counter": 1,
+      "extra": 2,
+      "regen": 6,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "claws",
+          "accuracy": 5,
+          "damage": 5,
+          "range": 0,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 3,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [],
+    "offense_cost_only": {
+      "highest_base": 20,
+      "full_base": 20,
+      "known_effects": 0,
+      "unpriced_multiplier": true
+    }
+  },
+  "Clare partial": {
+    "physical": {
+      "name": "Clare partial",
+      "hp": 18,
+      "mov": 18,
+      "a": 5,
+      "d": 4,
+      "dmg": 5,
+      "rng": 0,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 2,
+      "parry": 1,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 2,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "sword",
+          "accuracy": 5,
+          "damage": 5,
+          "range": 0,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 2,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "alternate form only; no separate deployment"
+    ],
+    "offense_cost_only": {
+      "highest_base": 20,
+      "full_base": 20,
+      "known_effects": 0,
+      "unpriced_multiplier": true
+    }
+  },
+  "Pikachu first": {
+    "physical": {
+      "name": "Pikachu first",
+      "hp": 12,
+      "mov": 9,
+      "a": 3,
+      "d": 2,
+      "dmg": 3,
+      "rng": 18,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 1,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "Thunder Shock",
+          "accuracy": 3,
+          "damage": 3,
+          "range": 18,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 1,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "electric resistance"
+    ],
+    "offense_cost_only": {
+      "highest_base": 15,
+      "full_base": 15,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Pikachu rematch": {
+    "physical": {
+      "name": "Pikachu rematch",
+      "hp": 12,
+      "mov": 12,
+      "a": 3,
+      "d": 2,
+      "dmg": 3,
+      "rng": 18,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 2,
+      "parry": 0,
+      "block": 0,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "Thunder Shock",
+          "accuracy": 3,
+          "damage": 3,
+          "range": 18,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "Quick Attack",
+          "accuracy": 4,
+          "damage": 2,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 4,
+      "scale": 1,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [],
+      "suppress": []
+    },
+    "pending": [
+      "electric resistance",
+      "Agility",
+      "rapid approach"
+    ],
+    "offense_cost_only": {
+      "highest_base": 15,
+      "full_base": 24,
+      "known_effects": 0,
+      "unpriced_multiplier": false
+    }
+  },
+  "Raichu Surge": {
+    "physical": {
+      "name": "Raichu Surge",
+      "hp": 18,
+      "mov": 9,
+      "a": 3,
+      "d": 3,
+      "dmg": 5,
+      "rng": 18,
+      "fly": 0,
+      "jump": 0,
+      "dodge": 0,
+      "parry": 0,
+      "block": 1,
+      "counter": 0,
+      "extra": 0,
+      "regen": 0,
+      "watch": 0,
+      "suppress": 0,
+      "pierce": 0,
+      "breach": 0
+    },
+    "abilities": {
+      "weapons": [
+        {
+          "name": "Thunder Shock",
+          "accuracy": 3,
+          "damage": 5,
+          "range": 18,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "Thunderbolt",
+          "accuracy": 3,
+          "damage": 5,
+          "range": 18,
+          "multiplier": 2,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        },
+        {
+          "name": "Body Slam",
+          "accuracy": 3,
+          "damage": 4,
+          "range": 0,
+          "multiplier": 1,
+          "piercing": 0,
+          "mental": false,
+          "uses": null
+        }
+      ],
+      "resolve": 3,
+      "scale": 1,
+      "hero": true,
+      "teleport": false,
+      "heal": 0,
+      "sub": 0,
+      "subrange": 3,
+      "single": [
+        "Thunderbolt"
+      ],
+      "suppress": []
+    },
+    "pending": [
+      "electric resistance",
+      "displacement"
+    ],
+    "offense_cost_only": {
+      "highest_base": 21,
+      "full_base": 53,
+      "known_effects": 0,
+      "unpriced_multiplier": true
+    }
+  }
+}

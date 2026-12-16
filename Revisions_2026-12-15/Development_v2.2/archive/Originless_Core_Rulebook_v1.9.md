@@ -1,0 +1,68 @@
+# ORIGINLESS — Core Rulebook
+Player-facing development edition 1.9 • 15 December 2026
+
+*Easy to learn, difficult to exhaust, and capable of representing almost any character its players can imagine.*
+
+This is a readable companion to the active codex, not a final competitive release. Experimental rules are identified. Construction calculations are not required when using a completed card.
+
+## I. Introduction
+Use six-sided dice, representative miniatures or tokens, an inch measure, terrain, character and ability cards, and markers for HP, charges and effects. Originless is setting-independent. Characters need not possess equal power.
+
+## II. Game modes
+| Mode | Control | Default duration | Default activations per side per round |
+|---|---|---|---|
+| Adventure | One character per player; GM controls NPCs | Scenario | Scenario-defined |
+| Expedition | Small group of individual characters | Six rounds | Six |
+| War | Individuals and formations | Six rounds | Twelve |
+
+Expedition bridges narrative Adventure and large-scale War. It supports resource competition, relic recovery, extraction, rescue, escort and skirmishes. Cooperative and scenario-directed formats are proposed. Agree on scenario objectives before deployment; elimination is not necessarily victory. Grand War (18 activations) remains optional proposal.
+
+## III. Characters
+HP = health; MOV = movement in inches; DEF = physical defense; RES = Resolve. ACC, DMG and range are listed per attack. Cards specify reactions, traits, abilities and charges. Physical size is independent of power.
+
+| Classification | War formation maximum |
+|---|---:|
+| Minor | 6 |
+| Standard | 5 |
+| Heavy | 4 |
+| Massive, Colossal, Strategic, or Hero | 1 |
+
+Example: Veteran Swordsman, HP18, MOV9, DEF+2, RES+3, Standard; longsword ACC+3 DMG+3 contact; pistol ACC+2 DMG+2 range12; Parry twice, Dodge once, Counter once per round. Sweeping Strike (experimental area attack) twice per battle. Illustrative, not priced.
+
+## IV. Dice
+Roll one D6. Each natural six adds another roll, without limit. Example: 6+6+4=16. An initial six automatically hits passive Defense if the attack is physically eligible. Damage is rolled separately; reactions still apply. No automatic natural-one miss.
+
+## V. Activations
+Alternate activations. Each character activates once per round and gets two actions: Move, Attack, Aim, Interact, Recover, Prepare. Repeat an action unless restricted. Aim gives +1 to the next ranged attack this activation, does not stack. Unactivated units may react and hold objectives. Extra actions and attacks require purchased permission.
+
+## VI. Movement and terrain
+Move up to MOV. Jump bypasses terrain and lands; Flight permits sustained 3D movement but no free retreat after melee. Climb, Swim, Burrow and Teleport require applicable properties; teleport ignores intervening terrain but must end legally. Measure actual 3D distances. Light cover +1 DEF, heavy +2; full obstruction prevents direct attack. Experimental elevation: +1 ranged ACC at least 3 inches above, -1 at least 3 inches below. Cover bypass requires actual exposure. Adventure uses GM terrain; Expedition alternates neutral terrain placement; War establishes strategic geography and fortifications. Destructible structures use HP and DEF.
+
+## VII. Attacks
+Declare attack and target; verify range, line of sight and restrictions; pre-attack reactions; accuracy; Substitution/Dodge/Parry; damage; Block; apply effects; post-attack reactions. Hit if exploding D6 + ACC >= 4 + effective DEF, or initial natural six. Damage = exploding D6 + DMG. Experimental destructive scale multiplies damage by fixed ×1–×6. At zero HP the character is defeated. Combined positive roll modifier max +6, DEF max +5, RES max +6. Explosions and total damage uncapped.
+
+Experimental range bands: first half / next quarter / last quarter: Standard 0/-1/-2; Precision 0/0/-1; Dispersing 0/-2/-3. Weapon restrictions are printed on cards.
+
+## VIII. Reactions
+Dodge and melee Parry: roll exploding D6 + DEF; strictly exceed accumulated accuracy result to negate. Block: opposed DEF test against incoming damage; strictly higher halves damage (round up provisional). Counter and Overwatch spend their own charges and may trigger further reactions; no refresh mid-chain. Extra Attack charges refresh per activation, ordinary reaction charges per round. Substitution uses battle charges: on an ordinary eligible hit, teleport to a vacant legal destination within purchased distance, leave a free nonacting dummy, redirect damage to it and remove it. No additional Dodge roll; unavailable against initial six. No prepared object needed or recursive redirection.
+
+## IX. War formations
+Predeclare formations; move together at slowest speed, using smallest applicable capacity. Each member retains HP, attacks, reactions and two actions. Heroes activate independently. Proposed cohesion: adjacent members within 3 inches, no voluntary splitting; exact procedure unresolved.
+
+## X. Abilities
+Nine effects: damage, recovery, protection, redirection, movement, modification, restriction, creation, perception. Cards define trigger, delivery, targets, resolution, magnitude, duration, availability and restrictions. Combined effects all resolve; conditional effects depend on a specified result; alternative branches are mutually exclusive. Life leech recovers a proportion of actual enemy HP removed, excluding overkill, after protection; round down and cap at missing HP. Shared charge pools prevent renamed abilities multiplying uses. Example Blood Strike: action, contact, ACC+3, damage (exploding D6+4)×2, recover 50% actual HP removed, three battle uses (experimental). Advanced mechanics remain incomplete. See Skill Reference v1.8.
+
+## XI. Strategies
+Commit predefined cards face down before battle, reveal when trigger is met, reveal unused cards afterward. Examples: Last Signal (beacon control calls paid reserve), Hidden Reserve (ambush), Ascension (conditional alternate profile), Prepared Position (conditional defense). Costs and strategic assets remain provisional.
+
+## XII. Victory
+Select elimination, domination, territory, extraction, breakthrough, sabotage, survival, narrative, or an agreed Expedition scenario. Territory test: more eligible ground units within 3 inches controls objective; one point per round. Generic elimination victory is overridden by explicitly agreed mission rules. Expedition scenario proposals are in the active codex; detailed logistics not standardized.
+
+## XIII. Construction (experimental)
+Body + Actions + Reactions + Traits. Universal rank costs 0/1/2/4/7/10/14 for ranks 0–6. Highest complete mutually exclusive action cost; pay independent capabilities and additional capacity separately. Compare battle-use discounts 25/50/75/100% with 40/60/80/100% for one/two/three/unlimited uses. Preferred printed deployment cost rounds completed internal cost divided by two upward. Exact internal budget retained for testing. Full tariffs and limitations in codex and skill reference.
+
+## Publication structure (proposed)
+Play: core gameplay. Create: complete construction. Command: formations, strategies, scenarios and terrain. All rules and non-sales supplements free; original miniature products sold separately.
+
+## Development limits
+This edition saves the substance of the previous player-facing preview in portable text; interactive dice, charge controls and illustrative graphics are not embedded. Area delivery, damage multipliers, range profiles, pricing, formation cohesion, strategic and Adventure progression rules remain experimental or incomplete. No new simulations conducted for revision 1.9.

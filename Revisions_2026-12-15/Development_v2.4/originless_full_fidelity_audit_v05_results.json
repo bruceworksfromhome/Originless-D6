@@ -1,0 +1,808 @@
+{
+  "audit": "all 37 unit concepts; twelve roots; fidelity first",
+  "unit_count": 37,
+  "groups": {
+    "canonical": 31,
+    "Veil": 6
+  },
+  "doctrine_roles": {
+    "ranged": 10,
+    "assault": 15,
+    "artillery": 2,
+    "hybrid": 3,
+    "grapple": 3,
+    "support": 2,
+    "skirmish": 1,
+    "bulwark": 1
+  },
+  "spatial_smoke_passes": 37,
+  "spatial_smoke_failures": [],
+  "rows": [
+    {
+      "name": "Cadian",
+      "source": "Canonical fan compatibility",
+      "role": "Ranged ordinary infantry",
+      "doctrine": "ranged",
+      "fidelity_requirements": "lasgun and bayonet; no powered marine reactions",
+      "effect_roots": [
+        "damage"
+      ],
+      "spatial_behaviors": "basic attack/LOS/movement",
+      "open_gaps": [],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Intercessor",
+      "source": "Canonical fan compatibility",
+      "role": "Mobile armored ranged warrior",
+      "doctrine": "ranged",
+      "fidelity_requirements": "bolt rifle with knife and reaction defenses",
+      "effect_roots": [
+        "damage",
+        "protection"
+      ],
+      "spatial_behaviors": "basic attacks, existing Dodge/Parry/Counter",
+      "open_gaps": [],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Terminator",
+      "source": "Canonical fan compatibility",
+      "role": "Armored assault gunner",
+      "doctrine": "assault",
+      "fidelity_requirements": "storm bolter independent extra shot; power fist; deployment-only teleport",
+      "effect_roots": [
+        "damage",
+        "protection",
+        "movement"
+      ],
+      "spatial_behaviors": "basic weapons, Block and Counter; extra shot missing",
+      "open_gaps": [
+        "weapon-specific Extra Attack",
+        "deployment teleport"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Leman Russ",
+      "source": "Canonical fan compatibility",
+      "role": "Armored fire-support vehicle",
+      "doctrine": "artillery",
+      "fidelity_requirements": "large-area battle cannon and independent suppressive hull weapon",
+      "effect_roots": [
+        "damage",
+        "restriction",
+        "protection"
+      ],
+      "spatial_behaviors": "cannon area and suppression partially modeled; hull autonomy missing",
+      "open_gaps": [
+        "area",
+        "independent weapons"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Zaku II",
+      "source": "Canonical fan compatibility",
+      "role": "Trained mobile-suit gunner",
+      "doctrine": "ranged",
+      "fidelity_requirements": "machine gun primary, heat hawk close; terrain-dependent propulsion",
+      "effect_roots": [
+        "damage",
+        "movement",
+        "protection"
+      ],
+      "spatial_behaviors": "ranged weapon doctrine, heat hawk available",
+      "open_gaps": [
+        "space propulsion"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "RX-78-2 early",
+      "source": "Canonical fan compatibility",
+      "role": "Inexperienced close-assault mobile-suit pilot",
+      "doctrine": "assault",
+      "fidelity_requirements": "beam saber decisive; vulcans for opportunistic suppression; no beam rifle",
+      "effect_roots": [
+        "damage",
+        "movement",
+        "protection"
+      ],
+      "spatial_behaviors": "melee-primary pursuit and beam saber use",
+      "open_gaps": [],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": true,
+      "fidelity_level": "F3_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "RX-78-2 later",
+      "source": "Canonical fan compatibility",
+      "role": "Skilled hybrid mobile-suit pilot",
+      "doctrine": "hybrid",
+      "fidelity_requirements": "beam rifle, beam saber, evasive reactions",
+      "effect_roots": [
+        "damage",
+        "movement",
+        "protection"
+      ],
+      "spatial_behaviors": "hybrid assault primary; advanced reactions in legacy engine",
+      "open_gaps": [],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Naruto finals",
+      "source": "Canonical fan compatibility",
+      "role": "Unpredictable close-range ninja",
+      "doctrine": "assault",
+      "fidelity_requirements": "clones, substitution and conditional chakra surge",
+      "effect_roots": [
+        "creation",
+        "redirection",
+        "movement",
+        "modification",
+        "recovery",
+        "protection"
+      ],
+      "spatial_behaviors": "substitution legacy, but clones and surge not integrated",
+      "open_gaps": [
+        "clones",
+        "surge trigger"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Neji finals",
+      "source": "Canonical fan compatibility",
+      "role": "Precise defensive hand-to-hand specialist",
+      "doctrine": "assault",
+      "fidelity_requirements": "Byakugan perception, Rotation reaction, 64 Palms ability lock",
+      "effect_roots": [
+        "damage",
+        "perception",
+        "protection",
+        "restriction"
+      ],
+      "spatial_behaviors": "ability lock legacy, Rotation and Byakugan missing",
+      "open_gaps": [
+        "ability lock",
+        "Rotation",
+        "Byakugan"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Naruto surge",
+      "source": "Canonical fan compatibility",
+      "role": "Alternate form of Naruto; not deployable separately",
+      "doctrine": "assault",
+      "fidelity_requirements": "changes stats, removes lock and heals limited HP",
+      "effect_roots": [
+        "modification",
+        "recovery",
+        "purification"
+      ],
+      "spatial_behaviors": "separate reference profile but integration as state missing",
+      "open_gaps": [
+        "alternate form only; no separate deployment"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Starfleet security",
+      "source": "Canonical fan compatibility",
+      "role": "Adjustable-phaser ranged officer",
+      "doctrine": "ranged",
+      "fidelity_requirements": "stun setting, retuning learned Borg frequency",
+      "effect_roots": [
+        "damage",
+        "restriction",
+        "modification"
+      ],
+      "spatial_behaviors": "phaser adaptation countermeasure and retune in-battle, stun missing",
+      "open_gaps": [
+        "stun",
+        "retune"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": true,
+      "fidelity_level": "F3_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Worf TNG",
+      "source": "Canonical fan compatibility",
+      "role": "Hybrid security commander",
+      "doctrine": "hybrid",
+      "fidelity_requirements": "stronger unarmed/fighting, ranged phaser; learned-signature retuning",
+      "effect_roots": [
+        "damage",
+        "restriction",
+        "modification",
+        "protection"
+      ],
+      "spatial_behaviors": "phaser retune and baseline melee/ranged, stun missing",
+      "open_gaps": [
+        "stun",
+        "retune"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": true,
+      "fidelity_level": "F3_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Borg initial",
+      "source": "Canonical fan compatibility",
+      "role": "Collective close-range assimilator",
+      "doctrine": "grapple",
+      "fidelity_requirements": "grapple; mark/convert living target through Control without automatic instantaneous conversion",
+      "effect_roots": [
+        "damage",
+        "control",
+        "modification",
+        "perception",
+        "protection"
+      ],
+      "spatial_behaviors": "melee grapple, two-contact Control and shared signature learning",
+      "open_gaps": [
+        "adaptation",
+        "assimilation"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": true,
+      "fidelity_level": "F3_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Borg adapted",
+      "source": "Canonical fan compatibility",
+      "role": "Learned-signature resistant assimilator",
+      "doctrine": "grapple",
+      "fidelity_requirements": "collective shares adaptation by phaser signature; still vulnerable to retune",
+      "effect_roots": [
+        "perception",
+        "protection",
+        "modification",
+        "control"
+      ],
+      "spatial_behaviors": "conditional +3 DEF for learned hive signature, Control; source proof incomplete",
+      "open_gaps": [
+        "conditional DEF 5 vs learned signature; not active"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": true,
+      "fidelity_level": "F3_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Footman",
+      "source": "Canonical fan compatibility",
+      "role": "Defensive infantry",
+      "doctrine": "assault",
+      "fidelity_requirements": "sword, shield block, Prepare Defend stance slows speed",
+      "effect_roots": [
+        "damage",
+        "protection",
+        "modification"
+      ],
+      "spatial_behaviors": "shield Block; Defend toggle missing",
+      "open_gaps": [
+        "Defend toggle"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Grunt",
+      "source": "Canonical fan compatibility",
+      "role": "Stronger melee infantry",
+      "doctrine": "assault",
+      "fidelity_requirements": "powerful axe and counter reactions",
+      "effect_roots": [
+        "damage",
+        "protection"
+      ],
+      "spatial_behaviors": "counter and assault doctrine",
+      "open_gaps": [],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Knight",
+      "source": "Canonical fan compatibility",
+      "role": "Mobile armored melee cavalry",
+      "doctrine": "assault",
+      "fidelity_requirements": "high speed and stronger endurance, shield block",
+      "effect_roots": [
+        "damage",
+        "movement",
+        "protection"
+      ],
+      "spatial_behaviors": "melee doctrine and Block",
+      "open_gaps": [],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Arthas pre-merger",
+      "source": "Canonical fan compatibility",
+      "role": "Death knight hybrid",
+      "doctrine": "hybrid",
+      "fidelity_requirements": "Frostmourne; Death Coil damages living OR heals undead; aura and pact",
+      "effect_roots": [
+        "damage",
+        "recovery",
+        "modification",
+        "protection"
+      ],
+      "spatial_behaviors": "Frostmourne; Death Coil healing polarity not in spatial combat",
+      "open_gaps": [
+        "Death Coil target polarity",
+        "aura",
+        "Death Pact",
+        "finale spell availability"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Illidan finale",
+      "source": "Canonical fan compatibility",
+      "role": "Fast warglaive fighter",
+      "doctrine": "assault",
+      "fidelity_requirements": "extra attacks, agility; Mana Burn disrupts abilities without mana economy; form proposal",
+      "effect_roots": [
+        "damage",
+        "restriction",
+        "modification",
+        "protection"
+      ],
+      "spatial_behaviors": "warglaives, extra attack partly; Mana Burn and form missing",
+      "open_gaps": [
+        "Mana Burn",
+        "Metamorphosis",
+        "finale spell availability"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Moon early",
+      "source": "Canonical fan compatibility",
+      "role": "Early ranged Guardian",
+      "doctrine": "ranged",
+      "fidelity_requirements": "Tiara, evasion; no late-era purification",
+      "effect_roots": [
+        "damage",
+        "protection"
+      ],
+      "spatial_behaviors": "Tiara and Dodge",
+      "open_gaps": [],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Mercury early",
+      "source": "Canonical fan compatibility",
+      "role": "Pure support / concealment",
+      "doctrine": "support",
+      "fidelity_requirements": "Shabon Spray blocks LOS; deliberately no damaging attack",
+      "effect_roots": [
+        "perception",
+        "restriction",
+        "creation"
+      ],
+      "spatial_behaviors": "support role, but concealment cloud entirely missing",
+      "open_gaps": [
+        "S",
+        "h",
+        "a",
+        "b",
+        "o",
+        "n",
+        " ",
+        "S",
+        "p",
+        "r",
+        "a",
+        "y",
+        ";",
+        " ",
+        "u",
+        "t",
+        "i",
+        "l",
+        "i",
+        "t",
+        "y",
+        " ",
+        "o",
+        "n",
+        "l",
+        "y",
+        ",",
+        " ",
+        "n",
+        "o",
+        " ",
+        "d",
+        "a",
+        "m",
+        "a",
+        "g",
+        "e"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Mars early",
+      "source": "Canonical fan compatibility",
+      "role": "Ranged fire and binding Guardian",
+      "doctrine": "ranged",
+      "fidelity_requirements": "Fire Soul area; Akuryo Taisan non-damage lock",
+      "effect_roots": [
+        "damage",
+        "restriction",
+        "purification"
+      ],
+      "spatial_behaviors": "Fire Soul area partial; talisman lock missing",
+      "open_gaps": [
+        "area",
+        "Akuryo Taisan"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Jadeite",
+      "source": "Canonical fan compatibility",
+      "role": "Ranged antagonist/airfield manipulation",
+      "doctrine": "ranged",
+      "fidelity_requirements": "energy attack; scene-limited aircraft environmental control",
+      "effect_roots": [
+        "damage",
+        "control",
+        "movement"
+      ],
+      "spatial_behaviors": "ranged energy; aircraft control missing",
+      "open_gaps": [
+        "aircraft control",
+        "scene loadout verification"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Yoma ordinary",
+      "source": "Canonical fan compatibility",
+      "role": "Regenerating melee predator",
+      "doctrine": "grapple",
+      "fidelity_requirements": "claws and regeneration",
+      "effect_roots": [
+        "damage",
+        "recovery"
+      ],
+      "spatial_behaviors": "passive regeneration and claws",
+      "open_gaps": [],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Clare Pieta",
+      "source": "Canonical fan compatibility",
+      "role": "Mobile melee warrior",
+      "doctrine": "assault",
+      "fidelity_requirements": "Quick Sword extra shots; recovery; conditional partial awakening",
+      "effect_roots": [
+        "damage",
+        "recovery",
+        "modification",
+        "protection"
+      ],
+      "spatial_behaviors": "base blade, heal; extra Quick Sword missing",
+      "open_gaps": [
+        "weapon-specific extra attack",
+        "partial awakening"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Miria Pieta",
+      "source": "Canonical fan compatibility",
+      "role": "Burst-speed melee warrior",
+      "doctrine": "assault",
+      "fidelity_requirements": "Phantom acceleration and fatigue, evasion",
+      "effect_roots": [
+        "damage",
+        "movement",
+        "modification",
+        "restriction"
+      ],
+      "spatial_behaviors": "fast melee; Phantom fatigue missing",
+      "open_gaps": [
+        "Phantom burst fatigue"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Rigaldo",
+      "source": "Canonical fan compatibility",
+      "role": "Overwhelming multi-attack awakened predator",
+      "doctrine": "assault",
+      "fidelity_requirements": "claws + two purchased extra attacks + regeneration",
+      "effect_roots": [
+        "damage",
+        "recovery",
+        "protection"
+      ],
+      "spatial_behaviors": "claws and regenerative body, extra-attack engine partial",
+      "open_gaps": [],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Clare partial",
+      "source": "Canonical fan compatibility",
+      "role": "Conditional alternate form of Clare",
+      "doctrine": "assault",
+      "fidelity_requirements": "increased MOV/ACC/DMG with same identity and risk",
+      "effect_roots": [
+        "modification",
+        "damage",
+        "recovery"
+      ],
+      "spatial_behaviors": "standalone reference but state transformation missing",
+      "open_gaps": [
+        "alternate form only; no separate deployment"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Pikachu first",
+      "source": "Canonical fan compatibility",
+      "role": "Agile but inexperienced ranged fighter",
+      "doctrine": "ranged",
+      "fidelity_requirements": "Thunder Shock, weaker than Raichu in first encounter",
+      "effect_roots": [
+        "damage",
+        "protection"
+      ],
+      "spatial_behaviors": "Thunder Shock and Dodge; electric resistance missing",
+      "open_gaps": [
+        "electric resistance"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Pikachu rematch",
+      "source": "Canonical fan compatibility",
+      "role": "Speed-focused close/ranged fighter",
+      "doctrine": "skirmish",
+      "fidelity_requirements": "Agility/Quick Attack must improve reach and evasion",
+      "effect_roots": [
+        "damage",
+        "movement",
+        "modification",
+        "protection"
+      ],
+      "spatial_behaviors": "Quick Attack pursuit policy, but Agility and electric resistance missing",
+      "open_gaps": [
+        "electric resistance",
+        "Agility",
+        "rapid approach"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Raichu Surge",
+      "source": "Canonical fan compatibility",
+      "role": "Powerful electric ranged duelist",
+      "doctrine": "ranged",
+      "fidelity_requirements": "Thunderbolt, electric resistance and displacement",
+      "effect_roots": [
+        "damage",
+        "protection",
+        "movement"
+      ],
+      "spatial_behaviors": "Thunderbolt + push modeled; electric resistance missing",
+      "open_gaps": [
+        "electric resistance",
+        "displacement"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Veil Levy",
+      "source": "Veil original concept",
+      "role": "Human-like baseline infantry",
+      "doctrine": "assault",
+      "fidelity_requirements": "detachable cultivated spear; near-zero membranes",
+      "effect_roots": [
+        "damage",
+        "creation"
+      ],
+      "spatial_behaviors": "basic cultivated spear only",
+      "open_gaps": [
+        "Complete printed original lore ability definition, gameplay and finite-use certification"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Veil Spinecaster",
+      "source": "Veil original concept",
+      "role": "Biological ranged infantry",
+      "doctrine": "ranged",
+      "fidelity_requirements": "detachable/grown projection organ, not a conventional gun",
+      "effect_roots": [
+        "damage",
+        "creation",
+        "modification"
+      ],
+      "spatial_behaviors": "ranged spine attack; projectile organ semantics missing",
+      "open_gaps": [
+        "Complete printed original lore ability definition, gameplay and finite-use certification"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Veil Graft Tender",
+      "source": "Veil original concept",
+      "role": "Biological combat medic",
+      "doctrine": "support",
+      "fidelity_requirements": "repair, graft alteration, Purification of unwanted effects",
+      "effect_roots": [
+        "recovery",
+        "modification",
+        "purification"
+      ],
+      "spatial_behaviors": "healing through existing heal stat; purification not integrated",
+      "open_gaps": [
+        "Complete printed original lore ability definition, gameplay and finite-use certification"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Veil Ribguard",
+      "source": "Veil original concept",
+      "role": "Flesh-reforming heavy assault",
+      "doctrine": "assault",
+      "fidelity_requirements": "enhanced strut protection, local membrane, regeneration",
+      "effect_roots": [
+        "damage",
+        "protection",
+        "recovery",
+        "modification"
+      ],
+      "spatial_behaviors": "cleaver, Block, Counter, passive regeneration",
+      "open_gaps": [
+        "Complete printed original lore ability definition, gameplay and finite-use certification"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Veil Siege Husk",
+      "source": "Veil original concept",
+      "role": "Choir artillery organism",
+      "doctrine": "artillery",
+      "fidelity_requirements": "integrated pressure weapon; living subsystems, costly AoE",
+      "effect_roots": [
+        "damage",
+        "creation",
+        "restriction"
+      ],
+      "spatial_behaviors": "limited-use area pressure lance; subsystem behavior missing",
+      "open_gaps": [
+        "Complete printed original lore ability definition, gameplay and finite-use certification"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": false,
+      "fidelity_level": "F1_F2_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    },
+    {
+      "name": "Veil Bulwark Husk",
+      "source": "Veil original concept",
+      "role": "Choir allied-protection organism",
+      "doctrine": "bulwark",
+      "fidelity_requirements": "living cover that vanishes if body defeated; regeneration",
+      "effect_roots": [
+        "protection",
+        "recovery",
+        "modification"
+      ],
+      "spatial_behaviors": "conditional live +1 DEF aura within 6in, passive regeneration",
+      "open_gaps": [
+        "Complete printed original lore ability definition, gameplay and finite-use certification"
+      ],
+      "spatial_smoke": "PASS",
+      "isolated_signature_integration": true,
+      "fidelity_level": "F3_partial",
+      "full_source_benchmark_F4": "NOT CERTIFIED"
+    }
+  ],
+  "no_generic_resource_economy": true,
+  "full_source_fidelity_verified": 0,
+  "grading": "F0 source version, F1 12-effect composition, F2 isolated, F3 spatial, F4 source-scene fidelity. Smoke pass != F4"
+}

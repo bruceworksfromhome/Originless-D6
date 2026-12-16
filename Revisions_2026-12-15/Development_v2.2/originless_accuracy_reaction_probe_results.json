@@ -1,0 +1,62 @@
+[
+  {
+    "acc": 1,
+    "defense": 5,
+    "n": 200000,
+    "hit": 33409,
+    "critical": 33409,
+    "old_cancel": 7497,
+    "new_cancel": 22388,
+    "single_cancel": 22388,
+    "old_critical_cancel": 7497,
+    "new_critical_cancel": 22388
+  },
+  {
+    "acc": 3,
+    "defense": 2,
+    "n": 200000,
+    "hit": 133081,
+    "critical": 32989,
+    "old_cancel": 23947,
+    "new_cancel": 26777,
+    "single_cancel": 16714,
+    "old_critical_cancel": 1650,
+    "new_critical_cancel": 4480
+  },
+  {
+    "acc": 3,
+    "defense": 3,
+    "n": 200000,
+    "hit": 99888,
+    "critical": 33408,
+    "old_cancel": 18929,
+    "new_cancel": 22041,
+    "single_cancel": 16479,
+    "old_critical_cancel": 2450,
+    "new_critical_cancel": 5562
+  },
+  {
+    "acc": 5,
+    "defense": 2,
+    "n": 200000,
+    "hit": 200000,
+    "critical": 33413,
+    "old_cancel": 31514,
+    "new_cancel": 33369,
+    "single_cancel": 16894,
+    "old_critical_cancel": 889,
+    "new_critical_cancel": 2744
+  },
+  {
+    "acc": 6,
+    "defense": 5,
+    "n": 200000,
+    "hit": 133382,
+    "critical": 33248,
+    "old_cancel": 23848,
+    "new_cancel": 26703,
+    "single_cancel": 16469,
+    "old_critical_cancel": 1726,
+    "new_critical_cancel": 4581
+  }
+]

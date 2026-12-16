@@ -1,0 +1,58 @@
+[
+  {
+    "mode": "open_group",
+    "close_assault": false,
+    "win": [
+      0,
+      35,
+      205
+    ],
+    "mean_rounds": 5.87,
+    "saber_use": 0,
+    "vulcan_use": 2016,
+    "policy_moves": 0,
+    "attacks": 7438
+  },
+  {
+    "mode": "open_group",
+    "close_assault": true,
+    "win": [
+      98,
+      131,
+      11
+    ],
+    "mean_rounds": 4.17,
+    "saber_use": 1024,
+    "vulcan_use": 0,
+    "policy_moves": 639,
+    "attacks": 3925
+  },
+  {
+    "mode": "strategic_group",
+    "close_assault": false,
+    "win": [
+      23,
+      143,
+      74
+    ],
+    "mean_rounds": 5.62,
+    "saber_use": 115,
+    "vulcan_use": 1655,
+    "policy_moves": 0,
+    "attacks": 6025
+  },
+  {
+    "mode": "strategic_group",
+    "close_assault": true,
+    "win": [
+      85,
+      152,
+      3
+    ],
+    "mean_rounds": 4.12,
+    "saber_use": 997,
+    "vulcan_use": 0,
+    "policy_moves": 648,
+    "attacks": 3475
+  }
+]

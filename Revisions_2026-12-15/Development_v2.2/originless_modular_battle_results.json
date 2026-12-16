@@ -1,0 +1,1262 @@
+{
+  "checks": 6,
+  "trials": 1840,
+  "results": [
+    {
+      "case": "basic vs guard",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        16,
+        17,
+        7
+      ],
+      "stats": {
+        "commands": 631,
+        "moves": 99,
+        "teleports": 0,
+        "attacks": 1145,
+        "weapon:lasgun": 877,
+        "dice": 1763,
+        "critical": 195,
+        "weapon:fallback": 268,
+        "hp_removed": 1451
+      },
+      "n": 40
+    },
+    {
+      "case": "basic vs guard",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        16,
+        17,
+        7
+      ],
+      "stats": {
+        "commands": 631,
+        "moves": 99,
+        "teleports": 0,
+        "attacks": 1145,
+        "weapon:lasgun": 877,
+        "dice": 1763,
+        "critical": 195,
+        "weapon:fallback": 268,
+        "hp_removed": 1451
+      },
+      "n": 40
+    },
+    {
+      "case": "basic vs guard",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        24,
+        16,
+        0
+      ],
+      "stats": {
+        "commands": 717,
+        "moves": 298,
+        "teleports": 0,
+        "attacks": 851,
+        "weapon:lasgun": 582,
+        "dice": 1591,
+        "critical": 139,
+        "weapon:fallback": 269,
+        "hp_removed": 1299,
+        "wall_attacks": 104,
+        "walls": 38
+      },
+      "n": 40
+    },
+    {
+      "case": "basic vs guard",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        24,
+        16,
+        0
+      ],
+      "stats": {
+        "commands": 717,
+        "moves": 298,
+        "teleports": 0,
+        "attacks": 851,
+        "weapon:lasgun": 582,
+        "dice": 1591,
+        "critical": 139,
+        "weapon:fallback": 269,
+        "hp_removed": 1299,
+        "wall_attacks": 104,
+        "walls": 38
+      },
+      "n": 40
+    },
+    {
+      "case": "burst vs guard",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        16,
+        17,
+        7
+      ],
+      "stats": {
+        "commands": 631,
+        "moves": 99,
+        "teleports": 0,
+        "attacks": 1145,
+        "weapon:lasgun": 877,
+        "dice": 1763,
+        "critical": 195,
+        "weapon:fallback": 268,
+        "hp_removed": 1451
+      },
+      "n": 40
+    },
+    {
+      "case": "burst vs guard",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        28,
+        11,
+        1
+      ],
+      "stats": {
+        "commands": 413,
+        "moves": 98,
+        "teleports": 0,
+        "attacks": 708,
+        "weapon:lasgun": 523,
+        "dice": 1260,
+        "critical": 142,
+        "weapon:nova0": 68,
+        "area_attacks": 68,
+        "area_targets": 142,
+        "hp_removed": 1337,
+        "weapon:fallback": 117
+      },
+      "n": 40
+    },
+    {
+      "case": "burst vs guard",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        24,
+        16,
+        0
+      ],
+      "stats": {
+        "commands": 717,
+        "moves": 298,
+        "teleports": 0,
+        "attacks": 851,
+        "weapon:lasgun": 582,
+        "dice": 1591,
+        "critical": 139,
+        "weapon:fallback": 269,
+        "hp_removed": 1299,
+        "wall_attacks": 104,
+        "walls": 38
+      },
+      "n": 40
+    },
+    {
+      "case": "burst vs guard",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        27,
+        13,
+        0
+      ],
+      "stats": {
+        "commands": 612,
+        "moves": 295,
+        "teleports": 0,
+        "attacks": 662,
+        "weapon:lasgun": 436,
+        "dice": 1476,
+        "critical": 137,
+        "weapon:fallback": 173,
+        "hp_removed": 1309,
+        "weapon:nova0": 53,
+        "area_attacks": 53,
+        "area_targets": 127,
+        "wall_attacks": 107,
+        "walls": 41
+      },
+      "n": 40
+    },
+    {
+      "case": "leech vs guard",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        16,
+        17,
+        7
+      ],
+      "stats": {
+        "commands": 631,
+        "moves": 99,
+        "teleports": 0,
+        "attacks": 1145,
+        "weapon:lasgun": 877,
+        "dice": 1763,
+        "critical": 195,
+        "weapon:fallback": 268,
+        "hp_removed": 1451
+      },
+      "n": 40
+    },
+    {
+      "case": "leech vs guard",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        28,
+        9,
+        3
+      ],
+      "stats": {
+        "commands": 437,
+        "moves": 99,
+        "teleports": 0,
+        "attacks": 754,
+        "weapon:lasgun": 552,
+        "dice": 1310,
+        "critical": 147,
+        "weapon:nova0": 80,
+        "area_attacks": 80,
+        "area_targets": 144,
+        "leech_hp": 86,
+        "hp_removed": 1391,
+        "weapon:fallback": 122
+      },
+      "n": 40
+    },
+    {
+      "case": "leech vs guard",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        24,
+        16,
+        0
+      ],
+      "stats": {
+        "commands": 717,
+        "moves": 298,
+        "teleports": 0,
+        "attacks": 851,
+        "weapon:lasgun": 582,
+        "dice": 1591,
+        "critical": 139,
+        "weapon:fallback": 269,
+        "hp_removed": 1299,
+        "wall_attacks": 104,
+        "walls": 38
+      },
+      "n": 40
+    },
+    {
+      "case": "leech vs guard",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        31,
+        9,
+        0
+      ],
+      "stats": {
+        "commands": 622,
+        "moves": 296,
+        "teleports": 0,
+        "attacks": 686,
+        "weapon:lasgun": 453,
+        "dice": 1509,
+        "critical": 137,
+        "weapon:fallback": 158,
+        "hp_removed": 1359,
+        "weapon:nova0": 75,
+        "area_attacks": 75,
+        "area_targets": 149,
+        "leech_hp": 133,
+        "wall_attacks": 108,
+        "walls": 41
+      },
+      "n": 40
+    },
+    {
+      "case": "aliases vs guard",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        16,
+        17,
+        7
+      ],
+      "stats": {
+        "commands": 631,
+        "moves": 99,
+        "teleports": 0,
+        "attacks": 1145,
+        "weapon:lasgun": 877,
+        "dice": 1763,
+        "critical": 195,
+        "weapon:fallback": 268,
+        "hp_removed": 1451
+      },
+      "n": 40
+    },
+    {
+      "case": "aliases vs guard",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        28,
+        9,
+        3
+      ],
+      "stats": {
+        "commands": 437,
+        "moves": 99,
+        "teleports": 0,
+        "attacks": 754,
+        "weapon:lasgun": 552,
+        "dice": 1310,
+        "critical": 147,
+        "weapon:nova0": 80,
+        "area_attacks": 80,
+        "area_targets": 144,
+        "leech_hp": 86,
+        "hp_removed": 1391,
+        "weapon:fallback": 122
+      },
+      "n": 40
+    },
+    {
+      "case": "aliases vs guard",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        24,
+        16,
+        0
+      ],
+      "stats": {
+        "commands": 717,
+        "moves": 298,
+        "teleports": 0,
+        "attacks": 851,
+        "weapon:lasgun": 582,
+        "dice": 1591,
+        "critical": 139,
+        "weapon:fallback": 269,
+        "hp_removed": 1299,
+        "wall_attacks": 104,
+        "walls": 38
+      },
+      "n": 40
+    },
+    {
+      "case": "aliases vs guard",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        31,
+        9,
+        0
+      ],
+      "stats": {
+        "commands": 622,
+        "moves": 296,
+        "teleports": 0,
+        "attacks": 686,
+        "weapon:lasgun": 453,
+        "dice": 1509,
+        "critical": 137,
+        "weapon:fallback": 158,
+        "hp_removed": 1359,
+        "weapon:nova0": 75,
+        "area_attacks": 75,
+        "area_targets": 149,
+        "leech_hp": 133,
+        "wall_attacks": 108,
+        "walls": 41
+      },
+      "n": 40
+    },
+    {
+      "case": "unlimited vs guard",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        16,
+        17,
+        7
+      ],
+      "stats": {
+        "commands": 631,
+        "moves": 99,
+        "teleports": 0,
+        "attacks": 1145,
+        "weapon:lasgun": 877,
+        "dice": 1763,
+        "critical": 195,
+        "weapon:fallback": 268,
+        "hp_removed": 1451
+      },
+      "n": 40
+    },
+    {
+      "case": "unlimited vs guard",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        35,
+        5,
+        0
+      ],
+      "stats": {
+        "commands": 401,
+        "moves": 101,
+        "teleports": 0,
+        "attacks": 684,
+        "weapon:lasgun": 504,
+        "dice": 1241,
+        "critical": 140,
+        "weapon:nova0": 154,
+        "area_attacks": 154,
+        "area_targets": 238,
+        "leech_hp": 232,
+        "hp_removed": 1399,
+        "weapon:fallback": 26
+      },
+      "n": 40
+    },
+    {
+      "case": "unlimited vs guard",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        24,
+        16,
+        0
+      ],
+      "stats": {
+        "commands": 717,
+        "moves": 298,
+        "teleports": 0,
+        "attacks": 851,
+        "weapon:lasgun": 582,
+        "dice": 1591,
+        "critical": 139,
+        "weapon:fallback": 269,
+        "hp_removed": 1299,
+        "wall_attacks": 104,
+        "walls": 38
+      },
+      "n": 40
+    },
+    {
+      "case": "unlimited vs guard",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        34,
+        6,
+        0
+      ],
+      "stats": {
+        "commands": 575,
+        "moves": 301,
+        "teleports": 0,
+        "attacks": 596,
+        "weapon:lasgun": 391,
+        "dice": 1393,
+        "critical": 129,
+        "weapon:fallback": 72,
+        "hp_removed": 1347,
+        "weapon:nova0": 133,
+        "area_attacks": 133,
+        "area_targets": 217,
+        "leech_hp": 222,
+        "wall_attacks": 103,
+        "walls": 41
+      },
+      "n": 40
+    },
+    {
+      "case": "marine vs guard",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        25,
+        14,
+        1
+      ],
+      "stats": {
+        "commands": 622,
+        "moves": 104,
+        "teleports": 0,
+        "attacks": 1124,
+        "weapon:bolt rifle": 283,
+        "dice": 1883,
+        "critical": 198,
+        "hp_removed": 1696,
+        "weapon:lasgun": 841,
+        "dodge": 97
+      },
+      "n": 40
+    },
+    {
+      "case": "marine vs guard",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        25,
+        14,
+        1
+      ],
+      "stats": {
+        "commands": 622,
+        "moves": 104,
+        "teleports": 0,
+        "attacks": 1124,
+        "weapon:bolt rifle": 283,
+        "dice": 1883,
+        "critical": 198,
+        "hp_removed": 1696,
+        "weapon:lasgun": 841,
+        "dodge": 97
+      },
+      "n": 40
+    },
+    {
+      "case": "marine vs guard",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        34,
+        5,
+        1
+      ],
+      "stats": {
+        "commands": 706,
+        "moves": 377,
+        "teleports": 0,
+        "attacks": 732,
+        "weapon:lasgun": 463,
+        "dice": 1625,
+        "critical": 129,
+        "dodge": 69,
+        "weapon:bolt rifle": 268,
+        "wall_attacks": 132,
+        "walls": 52,
+        "hp_removed": 1481,
+        "counter": 1,
+        "weapon:knife": 1
+      },
+      "n": 40
+    },
+    {
+      "case": "marine vs guard",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        34,
+        5,
+        1
+      ],
+      "stats": {
+        "commands": 706,
+        "moves": 377,
+        "teleports": 0,
+        "attacks": 732,
+        "weapon:lasgun": 463,
+        "dice": 1625,
+        "critical": 129,
+        "dodge": 69,
+        "weapon:bolt rifle": 268,
+        "wall_attacks": 132,
+        "walls": 52,
+        "hp_removed": 1481,
+        "counter": 1,
+        "weapon:knife": 1
+      },
+      "n": 40
+    },
+    {
+      "case": "tank vs guard",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        13,
+        0,
+        27
+      ],
+      "stats": {
+        "commands": 1024,
+        "moves": 303,
+        "teleports": 0,
+        "attacks": 1505,
+        "weapon:lasgun": 1265,
+        "dice": 2331,
+        "critical": 264,
+        "aims": 240,
+        "weapon:battle cannon": 240,
+        "hp_removed": 2379
+      },
+      "n": 40
+    },
+    {
+      "case": "tank vs guard",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        39,
+        0,
+        1
+      ],
+      "stats": {
+        "commands": 533,
+        "moves": 241,
+        "teleports": 0,
+        "attacks": 654,
+        "weapon:lasgun": 483,
+        "dice": 1372,
+        "critical": 144,
+        "aims": 171,
+        "weapon:battle cannon": 171,
+        "area_attacks": 171,
+        "area_targets": 308,
+        "hp_removed": 1918
+      },
+      "n": 40
+    },
+    {
+      "case": "tank vs guard",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        6,
+        34,
+        0
+      ],
+      "stats": {
+        "commands": 1061,
+        "moves": 533,
+        "teleports": 0,
+        "attacks": 906,
+        "weapon:lasgun": 676,
+        "dice": 2077,
+        "critical": 168,
+        "hp_removed": 1841,
+        "aims": 196,
+        "weapon:battle cannon": 230,
+        "wall_attacks": 262,
+        "walls": 90
+      },
+      "n": 40
+    },
+    {
+      "case": "tank vs guard",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        33,
+        5,
+        2
+      ],
+      "stats": {
+        "commands": 662,
+        "moves": 419,
+        "teleports": 0,
+        "attacks": 447,
+        "weapon:lasgun": 270,
+        "dice": 1460,
+        "critical": 106,
+        "hp_removed": 1646,
+        "aims": 135,
+        "weapon:battle cannon": 177,
+        "area_attacks": 177,
+        "area_targets": 305,
+        "wall_attacks": 184,
+        "walls": 62
+      },
+      "n": 40
+    },
+    {
+      "case": "Naruto vs Neji",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        4,
+        36,
+        0
+      ],
+      "stats": {
+        "commands": 168,
+        "moves": 119,
+        "teleports": 0,
+        "attacks": 244,
+        "weapon:64 Palms": 80,
+        "dice": 568,
+        "critical": 33,
+        "substitution": 39,
+        "dummy_damage": 277,
+        "dodge": 63,
+        "hp_removed": 576,
+        "weapon:Gentle Fist": 58,
+        "weapon:taijutsu": 67,
+        "parry": 22,
+        "counter": 47,
+        "weapon:kunai": 39,
+        "sub_critical_blocked": 5
+      },
+      "n": 40
+    },
+    {
+      "case": "Naruto vs Neji",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        4,
+        36,
+        0
+      ],
+      "stats": {
+        "commands": 166,
+        "moves": 118,
+        "teleports": 0,
+        "attacks": 240,
+        "weapon:64 Palms": 88,
+        "dice": 559,
+        "critical": 33,
+        "substitution": 38,
+        "dummy_damage": 267,
+        "dodge": 61,
+        "hp_removed": 576,
+        "locks": 33,
+        "weapon:Gentle Fist": 48,
+        "weapon:taijutsu": 67,
+        "parry": 22,
+        "counter": 47,
+        "weapon:kunai": 37,
+        "sub_critical_blocked": 5
+      },
+      "n": 40
+    },
+    {
+      "case": "Naruto vs Neji",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        9,
+        31,
+        0
+      ],
+      "stats": {
+        "commands": 214,
+        "moves": 182,
+        "teleports": 0,
+        "attacks": 233,
+        "weapon:64 Palms": 64,
+        "dice": 596,
+        "critical": 46,
+        "substitution": 26,
+        "dummy_damage": 175,
+        "weapon:kunai": 78,
+        "dodge": 85,
+        "hp_removed": 626,
+        "weapon:taijutsu": 47,
+        "counter": 33,
+        "wall_attacks": 8,
+        "parry": 21,
+        "weapon:Gentle Fist": 44,
+        "sub_critical_blocked": 9
+      },
+      "n": 40
+    },
+    {
+      "case": "Naruto vs Neji",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        10,
+        30,
+        0
+      ],
+      "stats": {
+        "commands": 212,
+        "moves": 181,
+        "teleports": 0,
+        "attacks": 231,
+        "weapon:64 Palms": 75,
+        "dice": 596,
+        "critical": 48,
+        "substitution": 25,
+        "dummy_damage": 168,
+        "weapon:kunai": 73,
+        "dodge": 83,
+        "hp_removed": 632,
+        "locks": 27,
+        "weapon:taijutsu": 50,
+        "counter": 34,
+        "wall_attacks": 8,
+        "parry": 23,
+        "weapon:Gentle Fist": 33,
+        "sub_critical_blocked": 9
+      },
+      "n": 40
+    },
+    {
+      "case": "Gundam vs Zaku",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        0,
+        10,
+        30
+      ],
+      "stats": {
+        "commands": 672,
+        "attacks": 1167,
+        "weapon:machine gun": 846,
+        "dice": 2016,
+        "critical": 216,
+        "hp_removed": 3440,
+        "suppression": 177,
+        "moves": 40,
+        "teleports": 0,
+        "weapon:vulcans": 321,
+        "block": 59
+      },
+      "n": 40
+    },
+    {
+      "case": "Gundam vs Zaku",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        0,
+        10,
+        30
+      ],
+      "stats": {
+        "commands": 672,
+        "attacks": 1167,
+        "weapon:machine gun": 846,
+        "dice": 2016,
+        "critical": 216,
+        "hp_removed": 3440,
+        "suppression": 177,
+        "moves": 40,
+        "teleports": 0,
+        "weapon:vulcans": 321,
+        "block": 59
+      },
+      "n": 40
+    },
+    {
+      "case": "Gundam vs Zaku",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        3,
+        23,
+        14
+      ],
+      "stats": {
+        "commands": 653,
+        "moves": 144,
+        "teleports": 0,
+        "attacks": 1004,
+        "weapon:machine gun": 672,
+        "dice": 1928,
+        "critical": 178,
+        "weapon:vulcans": 267,
+        "block": 87,
+        "hp_removed": 4594,
+        "suppression": 197,
+        "wall_attacks": 11,
+        "walls": 6,
+        "weapon:heat hawk": 33,
+        "weapon:beam saber": 32
+      },
+      "n": 40
+    },
+    {
+      "case": "Gundam vs Zaku",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        3,
+        23,
+        14
+      ],
+      "stats": {
+        "commands": 653,
+        "moves": 144,
+        "teleports": 0,
+        "attacks": 1004,
+        "weapon:machine gun": 672,
+        "dice": 1928,
+        "critical": 178,
+        "weapon:vulcans": 267,
+        "block": 87,
+        "hp_removed": 4594,
+        "suppression": 197,
+        "wall_attacks": 11,
+        "walls": 6,
+        "weapon:heat hawk": 33,
+        "weapon:beam saber": 32
+      },
+      "n": 40
+    },
+    {
+      "case": "Guardians vs Jadeite",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        17,
+        19,
+        4
+      ],
+      "stats": {
+        "commands": 424,
+        "moves": 193,
+        "teleports": 0,
+        "attacks": 601,
+        "weapon:energy attack": 256,
+        "dice": 1081,
+        "critical": 104,
+        "weapon:Tiara": 162,
+        "dodge": 150,
+        "hp_removed": 1624,
+        "weapon:Fire Soul": 183
+      },
+      "n": 40
+    },
+    {
+      "case": "Guardians vs Jadeite",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        17,
+        20,
+        3
+      ],
+      "stats": {
+        "commands": 415,
+        "moves": 200,
+        "teleports": 0,
+        "attacks": 577,
+        "weapon:energy attack": 254,
+        "dice": 1064,
+        "critical": 100,
+        "weapon:Tiara": 161,
+        "dodge": 148,
+        "hp_removed": 1648,
+        "weapon:Fire Soul": 162,
+        "area_attacks": 162,
+        "area_targets": 175
+      },
+      "n": 40
+    },
+    {
+      "case": "Guardians vs Jadeite",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        23,
+        17,
+        0
+      ],
+      "stats": {
+        "commands": 481,
+        "moves": 273,
+        "teleports": 0,
+        "attacks": 527,
+        "weapon:energy attack": 233,
+        "dice": 1003,
+        "critical": 91,
+        "dodge": 139,
+        "hp_removed": 1486,
+        "wall_attacks": 18,
+        "walls": 14,
+        "weapon:Fire Soul": 195,
+        "weapon:Tiara": 99
+      },
+      "n": 40
+    },
+    {
+      "case": "Guardians vs Jadeite",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        23,
+        17,
+        0
+      ],
+      "stats": {
+        "commands": 475,
+        "moves": 272,
+        "teleports": 0,
+        "attacks": 516,
+        "weapon:energy attack": 225,
+        "dice": 1011,
+        "critical": 92,
+        "dodge": 144,
+        "hp_removed": 1510,
+        "wall_attacks": 18,
+        "walls": 14,
+        "weapon:Fire Soul": 194,
+        "area_attacks": 194,
+        "area_targets": 208,
+        "weapon:Tiara": 97
+      },
+      "n": 40
+    },
+    {
+      "case": "Pikachu vs Raichu",
+      "mode": "open_group",
+      "modular": false,
+      "wins": [
+        0,
+        40,
+        0
+      ],
+      "stats": {
+        "commands": 175,
+        "moves": 40,
+        "teleports": 0,
+        "attacks": 231,
+        "weapon:Thunder Shock": 133,
+        "dice": 423,
+        "critical": 33,
+        "aims": 79,
+        "weapon:Thunderbolt": 98,
+        "dodge": 50,
+        "hp_removed": 559,
+        "block": 18
+      },
+      "n": 40
+    },
+    {
+      "case": "Pikachu vs Raichu",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        0,
+        40,
+        0
+      ],
+      "stats": {
+        "commands": 175,
+        "moves": 40,
+        "teleports": 0,
+        "attacks": 231,
+        "weapon:Thunder Shock": 133,
+        "dice": 423,
+        "critical": 33,
+        "aims": 79,
+        "weapon:Thunderbolt": 98,
+        "dodge": 50,
+        "hp_removed": 559,
+        "block": 18
+      },
+      "n": 40
+    },
+    {
+      "case": "Pikachu vs Raichu",
+      "mode": "strategic_group",
+      "modular": false,
+      "wins": [
+        2,
+        38,
+        0
+      ],
+      "stats": {
+        "commands": 181,
+        "moves": 126,
+        "teleports": 0,
+        "attacks": 167,
+        "weapon:Thunder Shock": 97,
+        "dice": 382,
+        "critical": 24,
+        "block": 25,
+        "hp_removed": 611,
+        "aims": 58,
+        "weapon:Thunderbolt": 70,
+        "dodge": 43,
+        "wall_attacks": 11,
+        "walls": 3
+      },
+      "n": 40
+    },
+    {
+      "case": "Pikachu vs Raichu",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        2,
+        38,
+        0
+      ],
+      "stats": {
+        "commands": 181,
+        "moves": 126,
+        "teleports": 0,
+        "attacks": 167,
+        "weapon:Thunder Shock": 97,
+        "dice": 382,
+        "critical": 24,
+        "block": 25,
+        "hp_removed": 611,
+        "aims": 58,
+        "weapon:Thunderbolt": 70,
+        "dodge": 43,
+        "wall_attacks": 11,
+        "walls": 3
+      },
+      "n": 40
+    },
+    {
+      "case": "aliases independent exploit",
+      "mode": "open_group",
+      "modular": true,
+      "wins": [
+        34,
+        6,
+        0
+      ],
+      "stats": {
+        "commands": 399,
+        "moves": 101,
+        "teleports": 0,
+        "attacks": 680,
+        "weapon:lasgun": 502,
+        "dice": 1235,
+        "critical": 140,
+        "weapon:nova0": 80,
+        "area_attacks": 142,
+        "area_targets": 226,
+        "leech_hp": 214,
+        "hp_removed": 1392,
+        "weapon:nova1": 45,
+        "weapon:nova2": 17,
+        "weapon:fallback": 36
+      },
+      "n": 40
+    },
+    {
+      "case": "aliases independent exploit",
+      "mode": "strategic_group",
+      "modular": true,
+      "wins": [
+        34,
+        6,
+        0
+      ],
+      "stats": {
+        "commands": 576,
+        "moves": 300,
+        "teleports": 0,
+        "attacks": 599,
+        "weapon:lasgun": 393,
+        "dice": 1399,
+        "critical": 130,
+        "weapon:fallback": 78,
+        "hp_removed": 1349,
+        "weapon:nova0": 75,
+        "area_attacks": 128,
+        "area_targets": 212,
+        "leech_hp": 215,
+        "weapon:nova1": 39,
+        "weapon:nova2": 14,
+        "wall_attacks": 103,
+        "walls": 41
+      },
+      "n": 40
+    }
+  ],
+  "prices": {
+    "Test basic": {
+      "aggressive": {
+        "internal": 36,
+        "half": 18,
+        "third": 12,
+        "fifth": 8
+      },
+      "conservative": {
+        "internal": 36,
+        "half": 18,
+        "third": 12,
+        "fifth": 8
+      }
+    },
+    "Test burst": {
+      "aggressive": {
+        "internal": 40,
+        "half": 20,
+        "third": 14,
+        "fifth": 8
+      },
+      "conservative": {
+        "internal": 44,
+        "half": 22,
+        "third": 15,
+        "fifth": 9
+      }
+    },
+    "Test leech": {
+      "aggressive": {
+        "internal": 44,
+        "half": 22,
+        "third": 15,
+        "fifth": 9
+      },
+      "conservative": {
+        "internal": 49,
+        "half": 25,
+        "third": 17,
+        "fifth": 10
+      }
+    },
+    "Test aliases": {
+      "aggressive": {
+        "internal": 44,
+        "half": 22,
+        "third": 15,
+        "fifth": 9
+      },
+      "conservative": {
+        "internal": 49,
+        "half": 25,
+        "third": 17,
+        "fifth": 10
+      }
+    },
+    "Test unlimited": {
+      "aggressive": {
+        "internal": 67,
+        "half": 34,
+        "third": 23,
+        "fifth": 14
+      },
+      "conservative": {
+        "internal": 67,
+        "half": 34,
+        "third": 23,
+        "fifth": 14
+      }
+    }
+  }
+}
